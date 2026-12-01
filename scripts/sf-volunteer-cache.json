@@ -1,29 +1,6 @@
 {
   "entries": [
     {
-      "id": "vol-a074U00001UJGuJQAX",
-      "source": "sfrpd-volunteer",
-      "name": "Tree Fern Dell Volunteer Workparty",
-      "category": "philanthropy",
-      "tags": [
-        "nature"
-      ],
-      "location": "GGP Sec 2 Tree Fern Dell",
-      "when": "Tue · 12:30 PM - 2:30 PM",
-      "dropIn": false,
-      "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": 14,
-      "unlimited": false,
-      "start": "2026-12-01",
-      "end": "2027-05-04",
-      "instructor": "Friends of the Tree Fern Dell",
-      "activity": "Habitat Restoration",
-      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin the Friends of the Tree Fern Dell and the RPD Gardeners in a weekly volunteer workparty. Enjoy this historic site in Golden Gate Park while delivering care to extraordinary horticultural specimens that date back 200 million years. All tools and gloves provided.\n\nMeet at the entrance to the Tree Fern Dell at Conservatory Drive West and JFK Drive.",
-      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
-    },
-    {
       "id": "vol-a07Pi00003zJscrIAC",
       "source": "sfrpd-volunteer",
       "name": "GGP Conservatory Valley Volunteer Workparty",
@@ -44,31 +21,6 @@
       "instructor": "Friends of Conservatory Valley",
       "activity": "Habitat Restoration",
       "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin the RPD gardeners in a weekly recurring volunteer workparty at the Valley of the Conservatory of Flowers. Volunteer tasks include the maintenance of ornamental planting beds. All tools provided by RPD. Children 13 years and older accompanied by an adult are welcome. No school groups.\n\nMeet on the steps of the Conservatory of Flowers, 100 JFK Drive.",
-      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
-    },
-    {
-      "id": "vol-a07Pi00003xn9F3IAI",
-      "source": "sfrpd-volunteer",
-      "name": "Heron's Head Park Volunteer Workparty",
-      "category": "philanthropy",
-      "tags": [
-        "nature"
-      ],
-      "location": "Heron's Head Park",
-      "when": "Wed · 10:00 AM - 12:00 PM",
-      "dropIn": false,
-      "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": 30,
-      "unlimited": false,
-      "start": "2026-12-02",
-      "end": "2027-05-05",
-      "instructor": "Golden Gate Bird Alliance",
-      "activity": "Habitat Restoration",
-      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group. You can only sign-up a group of 4. If you have a group size of 5 or more, please email us at recparkvolunteer@sfgov.org.\n\nJoin the San Francisco Recreation and Parks Department, the Port of San Francisco and Golden Gate Bird Alliance in our joint stewardship of Heron's Head Park! Heron's Head Park is home to over 100 species of birds and an off-the grid sustainable learning center. Join us every 1st Wednesday of the month and learn about the EcoCenter and Park's robust ecosystem. Volunteer tasks include non-native invasive plant removal, mulch application, watering and planting (seasonally). Come prepared with closed-toe shoes and dress in layers. No experience necessary.\n\nAll tools and materials provided.  Please wear close-toe shoes, long pants, long-sleeve shirts and bring a water bottle and sun hat. Minimum volunteer age of 6 years old. Children under 12 years old must be accompanied by an adult chaperone. \n\nIf you are a teacher interested in organizing a volunteer workparty for your school group, please submit your request by completing the Group Project Request Form: https://sfrpd.my.salesforce-sites.com/CaseIntakeForm. Alternatively, you may contact the RPD Volunteer Services Office by email at recparkvolunteer@sfgov.org.\n\nMeet at the entrance front porch of the EcoCenter",
-      "lat": 37.73832,
-      "lng": -122.37481,
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
@@ -93,6 +45,31 @@
       "desc": "Join us for volunteering at the Golden Gate Park Rhododendron Dell every 1st and 3rd Wednesday of the month! Come spend the morning with some light weeding, mulching, or pruning.Please RSVP by selecting group sign-up even when you are not registering as a group. We limit to four people per group sign-up, if you have more than four people, please email us at Recparkvolunteer@sfgov.org. Thank you!",
       "lat": 37.7699,
       "lng": -122.46429,
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
+      "id": "vol-a07Pi00003xn9F3IAI",
+      "source": "sfrpd-volunteer",
+      "name": "Heron's Head Park Volunteer Workparty",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "Heron's Head Park",
+      "when": "Wed · 10:00 AM - 12:00 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 29,
+      "unlimited": false,
+      "start": "2026-12-02",
+      "end": "2027-05-05",
+      "instructor": "Golden Gate Bird Alliance",
+      "activity": "Habitat Restoration",
+      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group. You can only sign-up a group of 4. If you have a group size of 5 or more, please email us at recparkvolunteer@sfgov.org.\n\nJoin the San Francisco Recreation and Parks Department, the Port of San Francisco and Golden Gate Bird Alliance in our joint stewardship of Heron's Head Park! Heron's Head Park is home to over 100 species of birds and an off-the grid sustainable learning center. Join us every 1st Wednesday of the month and learn about the EcoCenter and Park's robust ecosystem. Volunteer tasks include non-native invasive plant removal, mulch application, watering and planting (seasonally). Come prepared with closed-toe shoes and dress in layers. No experience necessary.\n\nAll tools and materials provided.  Please wear close-toe shoes, long pants, long-sleeve shirts and bring a water bottle and sun hat. Minimum volunteer age of 6 years old. Children under 12 years old must be accompanied by an adult chaperone. \n\nIf you are a teacher interested in organizing a volunteer workparty for your school group, please submit your request by completing the Group Project Request Form: https://sfrpd.my.salesforce-sites.com/CaseIntakeForm. Alternatively, you may contact the RPD Volunteer Services Office by email at recparkvolunteer@sfgov.org.\n\nMeet at the entrance front porch of the EcoCenter",
+      "lat": 37.73832,
+      "lng": -122.37481,
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
@@ -203,27 +180,6 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
-      "id": "vol-a07Pi00006o3JxvIAE",
-      "source": "sfrpd-volunteer",
-      "name": "Backstage Cocoa and Cookies Host",
-      "category": "philanthropy",
-      "location": "Golden Gate Park",
-      "when": "Thu · 6:00 PM - 9:00 PM",
-      "dropIn": false,
-      "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2026-12-03",
-      "end": "2026-12-03",
-      "oneDay": true,
-      "instructor": "Recreation Division",
-      "activity": "Community/Special Event",
-      "desc": "This volunteer will help replenish hot chocolate and cookies and engage with event entertainers. Volunteer must be aware of surrounding and proactively keep area clean and welcoming for all. Volunteers will work alongside staff to clean-up when event is over.\n\nPlease use the Group Sign-Up link on the right, even if you are a party of one.",
-      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
-    },
-    {
       "id": "vol-a07Pi00006o4RHuIAM",
       "source": "sfrpd-volunteer",
       "name": "Rockwall Climbing Area",
@@ -242,6 +198,27 @@
       "instructor": "Recreation Division",
       "activity": "Community/Special Event",
       "desc": "Volunteers will help staff with equipping guests with climbing safety gear and coaching and cheering them through their Rockwall experience.\n\nPlease use the Group Sign-Up link on the right, even if you are a party of one.",
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
+      "id": "vol-a07Pi00006o3JxvIAE",
+      "source": "sfrpd-volunteer",
+      "name": "Backstage Cocoa and Cookies Host",
+      "category": "philanthropy",
+      "location": "Golden Gate Park",
+      "when": "Thu · 6:00 PM - 9:00 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2026-12-03",
+      "end": "2026-12-03",
+      "oneDay": true,
+      "instructor": "Recreation Division",
+      "activity": "Community/Special Event",
+      "desc": "This volunteer will help replenish hot chocolate and cookies and engage with event entertainers. Volunteer must be aware of surrounding and proactively keep area clean and welcoming for all. Volunteers will work alongside staff to clean-up when event is over.\n\nPlease use the Group Sign-Up link on the right, even if you are a party of one.",
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
@@ -267,6 +244,28 @@
       "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nPlease join the Friends of Lafayette Park for a \"Cleaning and Greening\" workday on the first Saturday of the month. Help to maintain the park and get to know your neighbors. We install new plants, weed, sweep and more. We meet beforehand for coffee and pastries, lively conversation, and then head-out with the SFRPD gardeners to help beautify our park.  Please wear closed-toe shoes, long pants and a long-sleeve shirt. All tools and gloves provided. (NOTE: If the first Saturday of the month is a major holiday, then the workday will happen on the following Saturday.)\n\nMeet at the picnic tables at the south end of the Children's Playground",
       "lat": 37.791378,
       "lng": -122.427006,
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
+      "id": "vol-a07Pi00006YJG2lIAH",
+      "source": "sfrpd-volunteer",
+      "name": "Candlestick Point State Recreation Area Volunteer Workparty",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "Candlestick Point State Recreation Area",
+      "when": "Sat · 10:00 AM - 12:00 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2026-12-05",
+      "end": "2027-05-01",
+      "activity": "Horticultural Maintenance",
+      "desc": "Please disregard the message that the volunteer shifts are full.\n\nTo sign-up for this volunteer opportunity, please click on the following link to the CA State Parks Foundation:\n\nhttps://volunteer.calparks.org/opportunity/a3tJw000002le8vIAA/candlestick-point-state-recreation-area\n\nOffering panoramic views of the San Francisco Bay, Candlestick Point State Recreation Area is the first park developed to bring state park values into the urban setting and offers various recreational opportunities for visitors. Rabbits, hawks, brown pelicans, and other native wildlife call this place home. During World War II, the United States Navy filled the tidelands to create the nearby Naval Shipyard. Today, the park sits on part of this former landfill and demonstrates how major land changes affect ecologically sensitive areas.\n\nHelp keep the park clean and support ongoing habitat restoration! Participants can choose to pick up micro-trash and debris from the park or remove an invasive species. On select dates, we will also plant native species to help ongoing restoration work! We will provide volunteers with tools and nitrile gloves. We recommend wearing long sleeved shirts and a hat. Ages 10 and older are welcome (minors must be accompanied by an adult and bring a waiver signed by their guardian).\n\nFull opportunity address and directions will be sent to you by e-mail after you sign up.",
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
@@ -317,28 +316,6 @@
       "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin the SFRPD gardeners in a recurring habitat restoration volunteer project at Palou Phelps Park. Volunteer tasks include litter pick-up, weeding, mulching, habitat restoration and occasional planting. Please wear closed-toed shoes, long pants and layers. The event will occur rain or shine.\n\nMeet on Palou Ave at the intersection with Phelps St",
       "lat": 37.73395,
       "lng": -122.38995,
-      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
-    },
-    {
-      "id": "vol-a07Pi00006YJG2lIAH",
-      "source": "sfrpd-volunteer",
-      "name": "Candlestick Point State Recreation Area Volunteer Workparty",
-      "category": "philanthropy",
-      "tags": [
-        "nature"
-      ],
-      "location": "Candlestick Point State Recreation Area",
-      "when": "Sat · 10:00 AM - 12:00 PM",
-      "dropIn": false,
-      "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2026-12-05",
-      "end": "2027-05-01",
-      "activity": "Horticultural Maintenance",
-      "desc": "Please disregard the message that the volunteer shifts are full.\n\nTo sign-up for this volunteer opportunity, please click on the following link to the CA State Parks Foundation:\n\nhttps://volunteer.calparks.org/opportunity/a3tJw000002le8vIAA/candlestick-point-state-recreation-area\n\nOffering panoramic views of the San Francisco Bay, Candlestick Point State Recreation Area is the first park developed to bring state park values into the urban setting and offers various recreational opportunities for visitors. Rabbits, hawks, brown pelicans, and other native wildlife call this place home. During World War II, the United States Navy filled the tidelands to create the nearby Naval Shipyard. Today, the park sits on part of this former landfill and demonstrates how major land changes affect ecologically sensitive areas.\n\nHelp keep the park clean and support ongoing habitat restoration! Participants can choose to pick up micro-trash and debris from the park or remove an invasive species. On select dates, we will also plant native species to help ongoing restoration work! We will provide volunteers with tools and nitrile gloves. We recommend wearing long sleeved shirts and a hat. Ages 10 and older are welcome (minors must be accompanied by an adult and bring a waiver signed by their guardian).\n\nFull opportunity address and directions will be sent to you by e-mail after you sign up.",
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
@@ -417,30 +394,6 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
-      "id": "vol-a07Pi00002cekUQIAY",
-      "source": "sfrpd-volunteer",
-      "name": "Dorothy Erskine Pk",
-      "category": "philanthropy",
-      "tags": [
-        "nature"
-      ],
-      "location": "Dorothy Erskine Park",
-      "when": "Sat · 9:30 AM - 12:00 PM",
-      "dropIn": false,
-      "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": 6,
-      "unlimited": false,
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "oneDay": true,
-      "instructor": "Friends of Dorothy Erskine Park",
-      "activity": "Habitat Restoration",
-      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin SF Recreation and Parks’ Natural Resources Division gardeners and the Friends of Dorothy Erskine Park in a volunteer workparty. Please wear closed-toed shoes and dress in appropriate clothing for physical work. Everyone 14 years old and older is invited; anyone under 14 yo must be accompanied by a guardian. Tools and gloves will be provided. Please be punctual. \n\nmeet at the end of Martha Ave at Baden Street across from (25 Martha Ave)",
-      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
-    },
-    {
       "id": "vol-a074U00001AcPEcQAN",
       "source": "sfrpd-volunteer",
       "name": "Oak Woodlands Habitat Restoration Volunteer Project",
@@ -463,6 +416,30 @@
       "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin this knowledgeable group of volunteers and San Francisco Recreation and Park Natural Resource Division in restoring Golden Gate Park’s native oak woodlands. Learn about the importance of our oak woodlands, the wildlife they support and meet some of the oldest trees in the city. Please wear closed-toed shoes and dress in appropriate clothing for physical work. Everyone 14 years old and older is invited; anyone under 14 yo must be accompanied by a guardian. Tools and gloves will be provided. Please be punctual.  \n\n(For more information regarding the volunteer project please contact Friends of Oak Woodlands site steward Robert Bakewell at 415-710-9617 or rcbakewell@gmail.com)\n\nmeet at the Horseshoe Courts entrance on East Conservatory Drive\n\nMeet: at the intersection of Arguello Blvd. and Conservatory Drive",
       "lat": 37.77132,
       "lng": -122.4655,
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
+      "id": "vol-a07Pi00002cekUQIAY",
+      "source": "sfrpd-volunteer",
+      "name": "Dorothy Erskine Pk",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "Dorothy Erskine Park",
+      "when": "Sat · 9:30 AM - 12:00 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 6,
+      "unlimited": false,
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "oneDay": true,
+      "instructor": "Friends of Dorothy Erskine Park",
+      "activity": "Habitat Restoration",
+      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin SF Recreation and Parks’ Natural Resources Division gardeners and the Friends of Dorothy Erskine Park in a volunteer workparty. Please wear closed-toed shoes and dress in appropriate clothing for physical work. Everyone 14 years old and older is invited; anyone under 14 yo must be accompanied by a guardian. Tools and gloves will be provided. Please be punctual. \n\nmeet at the end of Martha Ave at Baden Street across from (25 Martha Ave)",
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
@@ -492,31 +469,6 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
-      "id": "vol-a074U00001AcWx1QAF",
-      "source": "sfrpd-volunteer",
-      "name": "Alta Plaza Volunteer Workparty",
-      "category": "philanthropy",
-      "tags": [
-        "nature"
-      ],
-      "location": "Alta Plaza Park",
-      "when": "Sat · 10:00 AM - 12:00 PM",
-      "dropIn": false,
-      "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": 11,
-      "unlimited": false,
-      "start": "2026-12-12",
-      "end": "2027-02-20",
-      "instructor": "Friends of Alta Plaza Park",
-      "activity": "Horticultural Maintenance",
-      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin the Friends of Alta Plaza Park and RPD gardeners in beautifying one of The City’s most beautiful and well-loved neighborhood parks. We offer spectacular views and many recreational amenities: children's playground, sports and tennis courts, expansive green lawns, and donors circle overlook bench. Volunteer gardening tasks include plant restoration and maintenance, invasive weeds eradication, mulching, and litter abatement. Tools and gloves are provided. Please wear closed-toed shoes, long pants and layers. The event will occur rain or shine. Meet at the Children’s Playground accessible from the Jackson and Scott Sts entrance.\n\nMeet: at the Children’s Playground accessible from the Jackson and Scott Sts entrance",
-      "lat": 37.791367,
-      "lng": -122.43703,
-      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
-    },
-    {
       "id": "vol-a074U00001AcPFYQA3",
       "source": "sfrpd-volunteer",
       "name": "Strawberry Hill Butterfly Habitat Restoration Project",
@@ -542,28 +494,28 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
-      "id": "vol-a07Pi00003zjg0EIAQ",
+      "id": "vol-a074U00001AcWx1QAF",
       "source": "sfrpd-volunteer",
-      "name": "White Crowned Sparrow Habitat Restoration at the Bison Paddock",
+      "name": "Alta Plaza Volunteer Workparty",
       "category": "philanthropy",
       "tags": [
         "nature"
       ],
-      "location": "GGP Sec 5 Bison Paddock",
-      "when": "Sat · 9:00 AM - 12:00 PM",
+      "location": "Alta Plaza Park",
+      "when": "Sat · 10:00 AM - 12:00 PM",
       "dropIn": false,
       "cost": "Free",
       "ages": "",
       "minAge": 0,
       "spots": 11,
       "unlimited": false,
-      "start": "2026-12-19",
-      "end": "2027-05-15",
-      "instructor": "Golden Gate Bird Alliance",
-      "activity": "Habitat Restoration",
-      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nVolunteer with the Golden Gate Bird Alliance at the Bison Paddock of Golden Gate Park and help to restore the habitat of the White-crowned sparrow. Lend a hand with weeding and tending a garden of native plants that comprise a critical nesting and feeding area for this sparrow. Please wear appropriate attire: closed-toe shoes, long pants and layers of clothing.\n\nMeet at the middle of the Bison Paddock fence located on John F Kennedy Drive between 36th Avenue and Chain of Lakes Drive East.",
-      "lat": 37.7702,
-      "lng": -122.4917,
+      "start": "2026-12-12",
+      "end": "2027-02-20",
+      "instructor": "Friends of Alta Plaza Park",
+      "activity": "Horticultural Maintenance",
+      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin the Friends of Alta Plaza Park and RPD gardeners in beautifying one of The City’s most beautiful and well-loved neighborhood parks. We offer spectacular views and many recreational amenities: children's playground, sports and tennis courts, expansive green lawns, and donors circle overlook bench. Volunteer gardening tasks include plant restoration and maintenance, invasive weeds eradication, mulching, and litter abatement. Tools and gloves are provided. Please wear closed-toed shoes, long pants and layers. The event will occur rain or shine. Meet at the Children’s Playground accessible from the Jackson and Scott Sts entrance.\n\nMeet: at the Children’s Playground accessible from the Jackson and Scott Sts entrance",
+      "lat": 37.791367,
+      "lng": -122.43703,
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
@@ -588,6 +540,31 @@
       "instructor": "Griffin Household",
       "activity": "Horticultural Maintenance",
       "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin the RPD Gardeners and the 14th Avenue Neighbors in a volunteer workparty at Park Presidio Boulevard. Please wear closed-toed shoes, long pants and layers. All supplies, tools, and gloves are provided by RPD. \n\nMeet at Park Presidio and14th Ave.",
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
+      "id": "vol-a07Pi00003zjg0EIAQ",
+      "source": "sfrpd-volunteer",
+      "name": "White Crowned Sparrow Habitat Restoration at the Bison Paddock",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "GGP Sec 5 Bison Paddock",
+      "when": "Sat · 9:00 AM - 12:00 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 11,
+      "unlimited": false,
+      "start": "2026-12-19",
+      "end": "2027-05-15",
+      "instructor": "Golden Gate Bird Alliance",
+      "activity": "Habitat Restoration",
+      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nVolunteer with the Golden Gate Bird Alliance at the Bison Paddock of Golden Gate Park and help to restore the habitat of the White-crowned sparrow. Lend a hand with weeding and tending a garden of native plants that comprise a critical nesting and feeding area for this sparrow. Please wear appropriate attire: closed-toe shoes, long pants and layers of clothing.\n\nMeet at the middle of the Bison Paddock fence located on John F Kennedy Drive between 36th Avenue and Chain of Lakes Drive East.",
+      "lat": 37.7702,
+      "lng": -122.4917,
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
@@ -712,6 +689,29 @@
       "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin the members of the Golden Gate Bird Alliance and the SFRPD gardeners in a recurring volunteer workparty at North Lake in Golden Gate Park focusing on habitat restoration. Lend a hand with weeding and tending native plants that comprise a vital wildlife habitat. Please wear closed toed shoes, long pants and layers of clothing. \n\nMeet at the corner of JFK Drive and Chain of Lakes Drive East",
       "lat": 37.7715,
       "lng": -122.50252,
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
+      "id": "vol-a074U00001UJGuJQAX",
+      "source": "sfrpd-volunteer",
+      "name": "Tree Fern Dell Volunteer Workparty",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "GGP Sec 2 Tree Fern Dell",
+      "when": "Tue · 12:30 PM - 2:30 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 14,
+      "unlimited": false,
+      "start": "2027-01-05",
+      "end": "2027-05-04",
+      "instructor": "Friends of the Tree Fern Dell",
+      "activity": "Habitat Restoration",
+      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin the Friends of the Tree Fern Dell and the RPD Gardeners in a weekly volunteer workparty. Enjoy this historic site in Golden Gate Park while delivering care to extraordinary horticultural specimens that date back 200 million years. All tools and gloves provided.\n\nMeet at the entrance to the Tree Fern Dell at Conservatory Drive West and JFK Drive.",
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
@@ -888,5 +888,5 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     }
   ],
-  "fetchedAt": "2026-11-30T06:09:57.963Z"
+  "fetchedAt": "2026-12-01T01:02:04.532Z"
 }
