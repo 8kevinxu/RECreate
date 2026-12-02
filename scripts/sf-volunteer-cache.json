@@ -73,6 +73,32 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
+      "id": "vol-a074U00001PquvNQAR",
+      "source": "sfrpd-volunteer",
+      "name": "CNPS Mount Davidson- Memorial Cross",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "Mt. Davidson Park",
+      "when": "Wed · 12:00 PM - 2:30 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 15,
+      "unlimited": false,
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "oneDay": true,
+      "instructor": "California Native Plant Society",
+      "activity": "Habitat Restoration",
+      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin SF Recreation and Parks’ Natural Resources Division and the California Native Plant Society for their weekly Wednesday habitat restoration project. Mount Davidson is the highest peak in San Francisco offering spectacular views of San Francisco’s skyline, bay, and the surrounding coastal mountains. This park offers habitat for numerous resident and migratory birds, butterflies, and insects - awe inspiring all year. Please wear closed-toed shoes and dress in appropriate clothing for physical work. Everyone 14 years old and older is invited; anyone under 14 yo must be accompanied by a guardian. Tools and gloves will be provided. Please be punctual. \n\nMeet at top of mountain at the memorial cross",
+      "lat": 37.7383,
+      "lng": -122.45437,
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
       "id": "vol-a07Pi00006LcvZ4IAJ",
       "source": "sfrpd-volunteer",
       "name": "Rhododendron Dell Volunteer Workparty",
@@ -138,6 +164,27 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
+      "id": "vol-a07Pi00006p45j5IAA",
+      "source": "sfrpd-volunteer",
+      "name": "Wreath Making with DeYoung Museum",
+      "category": "philanthropy",
+      "location": "Golden Gate Park",
+      "when": "Thu · 4:00 PM - 8:00 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 0,
+      "unlimited": false,
+      "start": "2026-12-03",
+      "end": "2026-12-03",
+      "oneDay": true,
+      "instructor": "Recreation Division",
+      "activity": "Community/Special Event",
+      "desc": "Volunteers will prepare materials and assist participant's in making holiday wreaths. Volunteers should enjoy working with people and children.\n\nPlease use the Group Sign-Up link on the right, even if you are a party of one.",
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
       "id": "vol-a07Pi00006p67LLIAY",
       "source": "sfrpd-volunteer",
       "name": "SF Library Bookmobile",
@@ -156,27 +203,6 @@
       "instructor": "Recreation Division",
       "activity": "Community/Special Event",
       "desc": "Volunteers will assist staff in engaging crowds with Bookmobile activities to ensure the station runs smoothly.\n\nPlease use the Group Sign-Up link on the right, even if you are a party of one.",
-      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
-    },
-    {
-      "id": "vol-a07Pi00006p45j5IAA",
-      "source": "sfrpd-volunteer",
-      "name": "Wreath Making with DeYoung Museum",
-      "category": "philanthropy",
-      "location": "Golden Gate Park",
-      "when": "Thu · 4:00 PM - 8:00 PM",
-      "dropIn": false,
-      "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": 1,
-      "unlimited": false,
-      "start": "2026-12-03",
-      "end": "2026-12-03",
-      "oneDay": true,
-      "instructor": "Recreation Division",
-      "activity": "Community/Special Event",
-      "desc": "Volunteers will prepare materials and assist participant's in making holiday wreaths. Volunteers should enjoy working with people and children.\n\nPlease use the Group Sign-Up link on the right, even if you are a party of one.",
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
@@ -371,6 +397,32 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
+      "id": "vol-a074U00001PQCT5QAP",
+      "source": "sfrpd-volunteer",
+      "name": "CNPS  Glen Canyon",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "Glen Canyon Park",
+      "when": "Wed · 12:00 PM - 2:30 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 15,
+      "unlimited": false,
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "oneDay": true,
+      "instructor": "California Native Plant Society",
+      "activity": "Habitat Restoration",
+      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin SF Recreation and Parks’ Natural Resources Division and the California Native Plant Society for their weekly Wednesday habitat restoration project. Learn from our staff naturalists about the ecology of the canyon while helping to preserve its diverse habitats. We will be restoring portions of Islais Creek, riparian, scrub, or grassland communities. Please wear closed-toed shoes and dress in appropriate clothing for physical work. Everyone 14 years old and older is invited; anyone under 14 yo must be accompanied by a guardian. Tools and gloves will be provided. Please be punctual. \n\n \n\nMeet the gardeners across the creek from Glenridge Cooperative Nursery, 1500 feet (approx. 7-minute walk) north of the Glen Canyon Recreation Center. For help with locating the project, the recreation center is at 70 Elk Street.",
+      "lat": 37.735996,
+      "lng": -122.440573,
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
       "id": "vol-a07Pi00006o4K0fIAE",
       "source": "sfrpd-volunteer",
       "name": "San Francisco Marina Holiday Event",
@@ -381,7 +433,7 @@
       "cost": "Free",
       "ages": "",
       "minAge": 0,
-      "spots": 1,
+      "spots": 0,
       "unlimited": false,
       "start": "2026-12-11",
       "end": "2026-12-11",
@@ -391,55 +443,6 @@
       "desc": "Volunteers will help with a variety of activities listed below. Volunteers should bring happy and positive energy and be comfortable working with large intergenerational crowds. Volunteers should also be prepared for colder weather and dress in layers as it can become cold with the wind, etc.\n\nPlease use the Group Sign-Up button on the right even if you are a party of one.\n\nDescription of volunteer duties:\n\n• Cutting and serving cake\n\n• Heating hot water to make hot coco or hot cider\n\n• Helping Marina Assistants to set up for the event, such as set up of table and chairs, tablecloths, putting forks, napkins out etc.\n\n• Assisting the Marina Assistants to clean up for the event, helping with trash collection, stacking chairs and breaking down tables, putting away extra supplies not used.\n\n• Helping with the Toys for Tots collection barrels making sure trash is not put in the collection barrels\n\n• Help guiding families for the train rides, and or boat rides.\n\n• Helping with loading kids and families on the train\n\n• Help the music band players (older folks) take instruments back to their cars.\n\n• Misc. help with kids in line for seeing Santa.\n\n• Help with taking photos of kids/families with Santa using the family camera or camera phone provided.",
       "lat": 37.806649,
       "lng": -122.436099,
-      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
-    },
-    {
-      "id": "vol-a074U00001AcPEcQAN",
-      "source": "sfrpd-volunteer",
-      "name": "Oak Woodlands Habitat Restoration Volunteer Project",
-      "category": "philanthropy",
-      "tags": [
-        "nature"
-      ],
-      "location": "Golden Gate Park Oak Woodlands",
-      "when": "Sat · 9:30 AM - 12:00 PM",
-      "dropIn": false,
-      "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": 29,
-      "unlimited": false,
-      "start": "2026-12-12",
-      "end": "2027-05-08",
-      "instructor": "Friends of the Oak Woodlands",
-      "activity": "Habitat Restoration",
-      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin this knowledgeable group of volunteers and San Francisco Recreation and Park Natural Resource Division in restoring Golden Gate Park’s native oak woodlands. Learn about the importance of our oak woodlands, the wildlife they support and meet some of the oldest trees in the city. Please wear closed-toed shoes and dress in appropriate clothing for physical work. Everyone 14 years old and older is invited; anyone under 14 yo must be accompanied by a guardian. Tools and gloves will be provided. Please be punctual.  \n\n(For more information regarding the volunteer project please contact Friends of Oak Woodlands site steward Robert Bakewell at 415-710-9617 or rcbakewell@gmail.com)\n\nmeet at the Horseshoe Courts entrance on East Conservatory Drive\n\nMeet: at the intersection of Arguello Blvd. and Conservatory Drive",
-      "lat": 37.77132,
-      "lng": -122.4655,
-      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
-    },
-    {
-      "id": "vol-a07Pi00002cekUQIAY",
-      "source": "sfrpd-volunteer",
-      "name": "Dorothy Erskine Pk",
-      "category": "philanthropy",
-      "tags": [
-        "nature"
-      ],
-      "location": "Dorothy Erskine Park",
-      "when": "Sat · 9:30 AM - 12:00 PM",
-      "dropIn": false,
-      "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": 6,
-      "unlimited": false,
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "oneDay": true,
-      "instructor": "Friends of Dorothy Erskine Park",
-      "activity": "Habitat Restoration",
-      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin SF Recreation and Parks’ Natural Resources Division gardeners and the Friends of Dorothy Erskine Park in a volunteer workparty. Please wear closed-toed shoes and dress in appropriate clothing for physical work. Everyone 14 years old and older is invited; anyone under 14 yo must be accompanied by a guardian. Tools and gloves will be provided. Please be punctual. \n\nmeet at the end of Martha Ave at Baden Street across from (25 Martha Ave)",
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
@@ -469,6 +472,80 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
+      "id": "vol-a07Pi00002cekUQIAY",
+      "source": "sfrpd-volunteer",
+      "name": "Dorothy Erskine Pk",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "Dorothy Erskine Park",
+      "when": "Sat · 9:30 AM - 12:00 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 6,
+      "unlimited": false,
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "oneDay": true,
+      "instructor": "Friends of Dorothy Erskine Park",
+      "activity": "Habitat Restoration",
+      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin SF Recreation and Parks’ Natural Resources Division gardeners and the Friends of Dorothy Erskine Park in a volunteer workparty. Please wear closed-toed shoes and dress in appropriate clothing for physical work. Everyone 14 years old and older is invited; anyone under 14 yo must be accompanied by a guardian. Tools and gloves will be provided. Please be punctual. \n\nmeet at the end of Martha Ave at Baden Street across from (25 Martha Ave)",
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
+      "id": "vol-a074U00001AcPEcQAN",
+      "source": "sfrpd-volunteer",
+      "name": "Oak Woodlands Habitat Restoration Volunteer Project",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "Golden Gate Park Oak Woodlands",
+      "when": "Sat · 9:30 AM - 12:00 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 29,
+      "unlimited": false,
+      "start": "2026-12-12",
+      "end": "2027-05-08",
+      "instructor": "Friends of the Oak Woodlands",
+      "activity": "Habitat Restoration",
+      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin this knowledgeable group of volunteers and San Francisco Recreation and Park Natural Resource Division in restoring Golden Gate Park’s native oak woodlands. Learn about the importance of our oak woodlands, the wildlife they support and meet some of the oldest trees in the city. Please wear closed-toed shoes and dress in appropriate clothing for physical work. Everyone 14 years old and older is invited; anyone under 14 yo must be accompanied by a guardian. Tools and gloves will be provided. Please be punctual.  \n\n(For more information regarding the volunteer project please contact Friends of Oak Woodlands site steward Robert Bakewell at 415-710-9617 or rcbakewell@gmail.com)\n\nmeet at the Horseshoe Courts entrance on East Conservatory Drive\n\nMeet: at the intersection of Arguello Blvd. and Conservatory Drive",
+      "lat": 37.77132,
+      "lng": -122.4655,
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
+      "id": "vol-a07Pi00003ysF3rIAE",
+      "source": "sfrpd-volunteer",
+      "name": "North Lake Volunteer Workparty",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "GGP Sec 6 North Lake",
+      "when": "Sat · 10:00 AM - 12:00 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 12,
+      "unlimited": false,
+      "start": "2026-12-12",
+      "end": "2027-05-22",
+      "instructor": "Golden Gate Bird Alliance",
+      "activity": "Habitat Restoration",
+      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin the members of the Golden Gate Bird Alliance and the SFRPD gardeners in a recurring volunteer workparty at North Lake in Golden Gate Park focusing on habitat restoration. Lend a hand with weeding and tending native plants that comprise a vital wildlife habitat. Please wear closed toed shoes, long pants and layers of clothing. \n\nMeet at the corner of JFK Drive and Chain of Lakes Drive East",
+      "lat": 37.7715,
+      "lng": -122.50252,
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
       "id": "vol-a074U00001AcPFYQA3",
       "source": "sfrpd-volunteer",
       "name": "Strawberry Hill Butterfly Habitat Restoration Project",
@@ -482,7 +559,7 @@
       "cost": "Free",
       "ages": "",
       "minAge": 0,
-      "spots": 24,
+      "spots": 23,
       "unlimited": false,
       "start": "2026-12-12",
       "end": "2027-05-08",
@@ -519,27 +596,29 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
-      "id": "vol-a07Pi00006px4ykIAA",
+      "id": "vol-a074U00001PVKFPQA5",
       "source": "sfrpd-volunteer",
-      "name": "Park Presidio 14th Avenue Neighbors",
+      "name": "CNPS John McLaren Park Volunteer Workparty- Jerry Garcia Amphitheater",
       "category": "philanthropy",
       "tags": [
         "nature"
       ],
-      "location": "Park Presidio Blvd",
-      "when": "Sat · 9:00 AM - 12:00 PM",
+      "location": "John McLaren Park",
+      "when": "Wed · 12:00 PM - 2:30 PM",
       "dropIn": false,
       "cost": "Free",
       "ages": "",
       "minAge": 0,
-      "spots": 10,
+      "spots": 15,
       "unlimited": false,
-      "start": "2026-12-19",
-      "end": "2026-12-19",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
       "oneDay": true,
-      "instructor": "Griffin Household",
-      "activity": "Horticultural Maintenance",
-      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin the RPD Gardeners and the 14th Avenue Neighbors in a volunteer workparty at Park Presidio Boulevard. Please wear closed-toed shoes, long pants and layers. All supplies, tools, and gloves are provided by RPD. \n\nMeet at Park Presidio and14th Ave.",
+      "instructor": "California Native Plant Society",
+      "activity": "Habitat Restoration",
+      "desc": "Join SF Recreation and Parks’ Natural Resources Division and the California Native Plant Society for their weekly Wednesday habitat restoration project. Explore the biological diversity of San Francisco’s second largest park. Get to know one of our favorite gems in the city. Please wear closed-toed shoes and dress in appropriate clothing for physical work. Everyone 14 years old and older is invited; anyone under 14 yo must be accompanied by a guardian. Tools and gloves will be provided. Please be punctual.",
+      "lat": 37.723599,
+      "lng": -122.423272,
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
@@ -593,6 +672,30 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
+      "id": "vol-a07Pi00006px4ykIAA",
+      "source": "sfrpd-volunteer",
+      "name": "Park Presidio 14th Avenue Neighbors",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "Park Presidio Blvd",
+      "when": "Sat · 9:00 AM - 12:00 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 10,
+      "unlimited": false,
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "oneDay": true,
+      "instructor": "Griffin Household",
+      "activity": "Horticultural Maintenance",
+      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin the RPD Gardeners and the 14th Avenue Neighbors in a volunteer workparty at Park Presidio Boulevard. Please wear closed-toed shoes, long pants and layers. All supplies, tools, and gloves are provided by RPD. \n\nMeet at Park Presidio and14th Ave.",
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
       "id": "vol-a074U00001AfnKGQAZ",
       "source": "sfrpd-volunteer",
       "name": "Glen Canyon Habitat Restoration",
@@ -643,6 +746,32 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
+      "id": "vol-a074U00001JrakCQAR",
+      "source": "sfrpd-volunteer",
+      "name": "CNPS Grand View Park",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "Grand View Open Space",
+      "when": "Wed · 12:00 PM - 2:30 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 15,
+      "unlimited": false,
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "oneDay": true,
+      "instructor": "California Native Plant Society",
+      "activity": "Habitat Restoration",
+      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin the SF Recreation and Parks Department Natural Resources Division, and the California Native Plant Society for their weekly Wednesday habitat restoration project. Help restore this important remnant dune community while enjoying amazing views of the Pacific Ocean, Golden Gate Park, the Outer Sunset, and the Marin Headlands. Grandview Park is also part of the Green Hairstreak Butterfly corridor! Please wear closed-toed shoes and dress in appropriate clothing for physical work. Everyone 14 years old and older is invited; anyone under 14 yo must be accompanied by a guardian. Tools and gloves will be provided. Please be punctual. \n\nMeet at the stairs on Noriega St. near 748 Noriega St.",
+      "lat": 37.75609,
+      "lng": -122.4744,
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
       "id": "vol-a07Pi00003ys1mGIAQ",
       "source": "sfrpd-volunteer",
       "name": "Mount Davidson Volunteer Workparty",
@@ -667,28 +796,29 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
-      "id": "vol-a07Pi00003ysF3rIAE",
+      "id": "vol-a074U00001PquwaQAB",
       "source": "sfrpd-volunteer",
-      "name": "North Lake Volunteer Workparty",
+      "name": "CNPS GGP Oak Woodlands",
       "category": "philanthropy",
       "tags": [
         "nature"
       ],
-      "location": "GGP Sec 6 North Lake",
-      "when": "Sat · 10:00 AM - 12:00 PM",
+      "location": "Golden Gate Park Oak Woodlands",
+      "when": "Wed · 12:00 PM - 2:30 PM",
       "dropIn": false,
       "cost": "Free",
       "ages": "",
       "minAge": 0,
-      "spots": 11,
+      "spots": 15,
       "unlimited": false,
-      "start": "2026-12-26",
-      "end": "2027-05-22",
-      "instructor": "Golden Gate Bird Alliance",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "oneDay": true,
+      "instructor": "California Native Plant Society",
       "activity": "Habitat Restoration",
-      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin the members of the Golden Gate Bird Alliance and the SFRPD gardeners in a recurring volunteer workparty at North Lake in Golden Gate Park focusing on habitat restoration. Lend a hand with weeding and tending native plants that comprise a vital wildlife habitat. Please wear closed toed shoes, long pants and layers of clothing. \n\nMeet at the corner of JFK Drive and Chain of Lakes Drive East",
-      "lat": 37.7715,
-      "lng": -122.50252,
+      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nJoin SF Recreation and Parks’ Natural Resources Division and the California Native Plant Society for their weekly Wednesday habitat restoration project. Explore the biological diversity of San Francisco’s remnant oak woodland. Get to know one of our gems in the city. Please wear closed-toed shoes and dress in appropriate clothing for physical work. Everyone 14 years old and older is invited; anyone under 14 years old must be accompanied by a guardian. Tools and gloves will be provided. Please be punctual. \n\nMeet at the Golden Gate Park Horseshoe Courts",
+      "lat": 37.77132,
+      "lng": -122.4655,
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
@@ -888,5 +1018,5 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     }
   ],
-  "fetchedAt": "2026-12-01T01:02:04.532Z"
+  "fetchedAt": "2026-12-02T01:12:45.901Z"
 }
