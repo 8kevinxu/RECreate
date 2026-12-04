@@ -361,13 +361,13 @@
       "borough": "Staten Island",
       "location": "Multi-Use Room (in Blood Root Valley)",
       "when": "Thu · 7:00 PM - 8:00 PM",
-      "dropIn": true,
-      "noOnlineReg": true,
+      "dropIn": false,
+      "noOnlineReg": false,
       "cost": "Free",
       "ages": "",
       "minAge": 0,
       "spots": 0,
-      "unlimited": true,
+      "unlimited": false,
       "sessions": {
         "count": 2,
         "first": "Dec 10",
@@ -901,7 +901,7 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 28,
+      "spots": 27,
       "unlimited": false,
       "regDeadline": "Registration ends on December 4th, 2026 at 06:00 PM",
       "start": "2026-12-04",
@@ -1572,7 +1572,7 @@
       "start": "2026-12-12",
       "end": "2026-12-12",
       "oneDay": true,
-      "desc": "Join NYC Parks and The Forest Park Trust for a Highland Park Clean Up and Bulb Planting! Volunteers will help us beautify the Upper Highland Playground area by cleaning and planting bulbs in some of the garden beds.\n\nRegistration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle.",
+      "desc": "Join NYC Parks and The Forest Park Trust for a Highland Park Spring Clean Up!Date: 12/12/2026 Location: Highland Park (Queens) (opens in new tab) Queens Phone: 7182354100 Description: Join NYC Parks and The Forest Park Trust for a Highland Park Spring Clean Up! Registration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle. ProgramsPrograms by TypeRecreation CentersUrban Park RangersTeen ProgramsSenior Programs and ResourcesComputer ClassesSwim ProgramsAfterschool ProgramsAccessible ProgramsShape Up NYCSummer ProgramsYouth Sports Programs & Clinics Was this information helpful? Thank you for your feedback. (Optional) Please tell us how we can make this page more helpful. If you need a response, please use the Contact the Commissioner form instead.",
       "lat": 40.683642,
       "lng": -73.893424,
       "url": "https://www.nycgovparks.org/reg/forest-highland/20965"
@@ -3196,7 +3196,7 @@
       "start": "2026-12-04",
       "end": "2026-12-04",
       "oneDay": true,
-      "desc": "Join NYC Parks and The Forest Park Trust for Highland Park Horticulture Helpers this fall to learn some basic gardening skills! Help us weed, water, cultivate and otherwise tend to various horticultural spaces in the park.\n\nRegistration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle.",
+      "desc": "Join NYC Parks and The Forest Park Trust for Highland Park Horticulture Helpers this fall to help beautify our gardens!Date: 12/04/2026 Location: Highland Park (Queens) (opens in new tab) Queens Phone: 7182354100 Description: Join NYC Parks and The Forest Park Trust for Highland Park Horticulture Helpers this fall to learn some basic gardening skills! Help us weed, water, cultivate and otherwise tend to various horticultural spaces in the park. Registration is required with the link here. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle. ProgramsPrograms by TypeRecreation CentersUrban Park RangersTeen ProgramsSenior Programs and ResourcesComputer ClassesSwim ProgramsAfterschool ProgramsAccessible ProgramsShape Up NYCSummer ProgramsYouth Sports Programs & Clinics Was this information helpful? Thank you for your feedback. (Optional) Please tell us how we can make this page more helpful. If you need a response, please use the Contact the Commissioner form instead.",
       "lat": 40.684293,
       "lng": -73.884857,
       "url": "https://www.nycgovparks.org/reg/forest-highland/20889"
@@ -5705,7 +5705,7 @@
       "start": "2026-12-04",
       "end": "2026-12-04",
       "oneDay": true,
-      "desc": "Join NYC Parks and The Forest Park Trust for Forest Restoration Fridays to engage in hands-on forest restoration work, including invasive species removal, trail restoration, and possible planting in our park.\n\nRegistration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle.",
+      "desc": "Join NYC Parks and The Forest Park Trust for Forest Restoration Fridays this fall to engage in hands-on forest restoration.Date: 12/04/2026 Location: Forest Park (Queens) (opens in new tab) Myrtle Ave, Union Tpke, Park Lane S, Queens Phone: 7182354100 Description: Join NYC Parks and The Forest Park Trust for Forest Restoration Fridays this fall to engage in hands-on forest restoration work, including invasive species removal, trail restoration, and possible planting in our park. Registration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle. ProgramsPrograms by TypeRecreation CentersUrban Park RangersTeen ProgramsSenior Programs and ResourcesComputer ClassesSwim ProgramsAfterschool ProgramsAccessible ProgramsShape Up NYCSummer ProgramsYouth Sports Programs & Clinics Was this information helpful? Thank you for your feedback. (Optional) Please tell us how we can make this page more helpful. If you need a response, please use the Contact the Commissioner form instead.",
       "lat": 40.701336,
       "lng": -73.841577,
       "url": "https://www.nycgovparks.org/reg/forest-highland/20967"
@@ -5736,7 +5736,7 @@
       "start": "2026-12-11",
       "end": "2026-12-18",
       "oneDay": false,
-      "desc": "Join NYC Parks and The Forest Park Trust for Forest Restoration Fridays to engage in hands-on forest restoration work, including invasive species removal, trail restoration, and possible planting in our park.\n\nRegistration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle.",
+      "desc": "Join NYC Parks and The Forest Park Trust for Forest Restoration Fridays this fall to engage in hands-on forest restoration.Date: 12/11/2026 Location: Forest Park (Queens) (opens in new tab) Myrtle Ave, Union Tpke, Park Lane S, Queens Phone: 7182354100 Description: Join NYC Parks and The Forest Park Trust for Forest Restoration Fridays this fall to engage in hands-on forest restoration work, including invasive species removal, trail restoration, and possible planting in our park. Registration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle. ProgramsPrograms by TypeRecreation CentersUrban Park RangersTeen ProgramsSenior Programs and ResourcesComputer ClassesSwim ProgramsAfterschool ProgramsAccessible ProgramsShape Up NYCSummer ProgramsYouth Sports Programs & Clinics Was this information helpful? Thank you for your feedback. (Optional) Please tell us how we can make this page more helpful. If you need a response, please use the Contact the Commissioner form instead.",
       "lat": 40.703765,
       "lng": -73.839665,
       "url": "https://www.nycgovparks.org/reg/forest-highland/20968"
@@ -6794,7 +6794,7 @@
       "start": "2026-12-12",
       "end": "2026-12-12",
       "oneDay": true,
-      "desc": "Join NYC Parks and The Forest Park Trust for a trail restoration in Forest Park! Volunteers will help restore part of a trail while learning about the importance of trails and trail maintenance.\n\nRegistration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle.",
+      "desc": "Join NYC Parks and The Forest Park Trust for a trail restoration in Forest Park!Date: 12/12/2026 Location: Forest Park (Queens) (opens in new tab) Myrtle Ave, Union Tpke, Park Lane S, Queens Phone: 7182354100 Description: Join NYC Parks and The Forest Park Trust for a trail restoration in Forest Park! Volunteers will help restore part of a trail while learning about the importance of trails and trail maintenance. Registration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle. This program is full. You can sign up to be added to the waitlist. ProgramsPrograms by TypeRecreation CentersUrban Park RangersTeen ProgramsSenior Programs and ResourcesComputer ClassesSwim ProgramsAfterschool ProgramsAccessible ProgramsShape Up NYCSummer ProgramsYouth Sports Programs & Clinics Was this information helpful? Thank you for your feedback. (Optional) Please tell us how we can make this page more helpful. If you need a response, please use the Contact the Commissioner form instead.",
       "lat": 40.703765,
       "lng": -73.839665,
       "url": "https://www.nycgovparks.org/reg/forest-highland/20977"
@@ -6943,7 +6943,7 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 85,
+      "spots": 83,
       "unlimited": false,
       "regDeadline": "Registration ends on December 5th, 2026 at 09:00 AM",
       "start": "2026-12-05",
@@ -6967,7 +6967,7 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 190,
+      "spots": 189,
       "unlimited": false,
       "regDeadline": "Registration ends on December 7th, 2026 at 07:30 PM",
       "start": "2026-12-07",
@@ -8469,5 +8469,5 @@
       "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=d44cdc46-b00d-4b77-8509-dfbdf1fb9b50&occurrenceDate=20261217"
     }
   ],
-  "fetchedAt": "2026-12-04T17:37:54.527Z"
+  "fetchedAt": "2026-12-04T20:19:53.895Z"
 }
