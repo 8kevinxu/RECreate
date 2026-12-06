@@ -416,7 +416,7 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 28,
+      "spots": 27,
       "unlimited": false,
       "regDeadline": "Registration ends on December 10th, 2026 at 05:00 PM",
       "start": "2026-12-10",
@@ -822,7 +822,7 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 19,
+      "spots": 18,
       "unlimited": false,
       "regDeadline": "Registration ends on December 8th, 2026 at 06:15 PM",
       "start": "2026-12-08",
@@ -1554,7 +1554,7 @@
       "start": "2026-12-12",
       "end": "2026-12-12",
       "oneDay": true,
-      "desc": "Join NYC Parks and The Forest Park Trust for a Highland Park Clean Up and Bulb Planting! Volunteers will help us beautify the Upper Highland Playground area by cleaning and planting bulbs in some of the garden beds.\n\nRegistration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle.",
+      "desc": "Join NYC Parks and The Forest Park Trust for a Highland Park Spring Clean Up!Date: 12/12/2026 Location: Highland Park (Queens) (opens in new tab) Queens Phone: 7182354100 Description: Join NYC Parks and The Forest Park Trust for a Highland Park Spring Clean Up! Registration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle. ProgramsPrograms by TypeRecreation CentersUrban Park RangersTeen ProgramsSenior Programs and ResourcesComputer ClassesSwim ProgramsAfterschool ProgramsAccessible ProgramsShape Up NYCSummer ProgramsYouth Sports Programs & Clinics Was this information helpful? Thank you for your feedback. (Optional) Please tell us how we can make this page more helpful. If you need a response, please use the Contact the Commissioner form instead.",
       "lat": 40.683642,
       "lng": -73.893424,
       "url": "https://www.nycgovparks.org/reg/forest-highland/20965"
@@ -4549,7 +4549,7 @@
       "ages": "8-12 yrs",
       "minAge": 8,
       "maxAge": 12,
-      "spots": 41,
+      "spots": 39,
       "unlimited": false,
       "regDeadline": "Registration ends on December 20th, 2026 at 09:30 AM",
       "start": "2026-12-20",
@@ -5330,7 +5330,7 @@
       "start": "2026-12-19",
       "end": "2026-12-19",
       "oneDay": true,
-      "desc": "Join NYC Parks and The Forest Park Trust for stewardship in the Pine Grove at Forest Park! Volunteers will help remove invasive species and save young pine trees while learning about forest management.\n\nAdvance registration is required. Please wear sturdy, closed toe shoes and clothes you don't mind getting dirty.",
+      "desc": "Join NYC Parks and The Forest Park Trust for stewardship in the Pine Grove at Forest Park!Date: 12/19/2026 Location: Forest Park (Queens) (opens in new tab) Myrtle Ave, Union Tpke, Park Lane S, Queens Phone: 7182354100 Description: Join NYC Parks and The Forest Park Trust for stewardship in the Pine Grove at Forest Park! Volunteers will help remove invasive species and save young pine trees while learning about forest management. Registration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle. ProgramsPrograms by TypeRecreation CentersUrban Park RangersTeen ProgramsSenior Programs and ResourcesComputer ClassesSwim ProgramsAfterschool ProgramsAccessible ProgramsShape Up NYCSummer ProgramsYouth Sports Programs & Clinics Was this information helpful? Thank you for your feedback. (Optional) Please tell us how we can make this page more helpful. If you need a response, please use the Contact the Commissioner form instead.",
       "lat": 40.702182,
       "lng": -73.843058,
       "url": "https://www.nycgovparks.org/reg/forest-highland/21023"
@@ -5493,7 +5493,7 @@
       "start": "2026-12-11",
       "end": "2026-12-18",
       "oneDay": false,
-      "desc": "Join NYC Parks and The Forest Park Trust for Forest Restoration Fridays to engage in hands-on forest restoration work, including invasive species removal, trail restoration, and possible planting in our park.\n\nRegistration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle.",
+      "desc": "Join NYC Parks and The Forest Park Trust for Forest Restoration Fridays this fall to engage in hands-on forest restoration.Date: 12/11/2026 Location: Forest Park (Queens) (opens in new tab) Myrtle Ave, Union Tpke, Park Lane S, Queens Phone: 7182354100 Description: Join NYC Parks and The Forest Park Trust for Forest Restoration Fridays this fall to engage in hands-on forest restoration work, including invasive species removal, trail restoration, and possible planting in our park. Registration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle. ProgramsPrograms by TypeRecreation CentersUrban Park RangersTeen ProgramsSenior Programs and ResourcesComputer ClassesSwim ProgramsAfterschool ProgramsAccessible ProgramsShape Up NYCSummer ProgramsYouth Sports Programs & Clinics Was this information helpful? Thank you for your feedback. (Optional) Please tell us how we can make this page more helpful. If you need a response, please use the Contact the Commissioner form instead.",
       "lat": 40.703765,
       "lng": -73.839665,
       "url": "https://www.nycgovparks.org/reg/forest-highland/20968"
@@ -6001,7 +6001,7 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 14,
+      "spots": 13,
       "unlimited": false,
       "regDeadline": "Registration ends on December 8th, 2026 at 06:00 PM",
       "start": "2026-12-08",
@@ -6020,13 +6020,13 @@
       "category": "aquatics",
       "location": "Wagner College Pool - Spiro Sports Center",
       "when": "Sun · 5:00 PM - 6:30 PM",
-      "dropIn": false,
-      "noOnlineReg": false,
+      "dropIn": true,
+      "noOnlineReg": true,
       "cost": "Free",
       "ages": "",
       "minAge": 0,
       "spots": 0,
-      "unlimited": false,
+      "unlimited": true,
       "sessions": {
         "count": 3,
         "first": "Dec 6",
@@ -6501,7 +6501,7 @@
       "start": "2026-12-12",
       "end": "2026-12-12",
       "oneDay": true,
-      "desc": "Join NYC Parks and The Forest Park Trust for a trail restoration in Forest Park! Volunteers will help restore part of a trail while learning about the importance of trails and trail maintenance.\n\nRegistration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle.",
+      "desc": "Join NYC Parks and The Forest Park Trust for a trail restoration in Forest Park!Date: 12/12/2026 Location: Forest Park (Queens) (opens in new tab) Myrtle Ave, Union Tpke, Park Lane S, Queens Phone: 7182354100 Description: Join NYC Parks and The Forest Park Trust for a trail restoration in Forest Park! Volunteers will help restore part of a trail while learning about the importance of trails and trail maintenance. Registration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle. This program is full. You can sign up to be added to the waitlist. ProgramsPrograms by TypeRecreation CentersUrban Park RangersTeen ProgramsSenior Programs and ResourcesComputer ClassesSwim ProgramsAfterschool ProgramsAccessible ProgramsShape Up NYCSummer ProgramsYouth Sports Programs & Clinics Was this information helpful? Thank you for your feedback. (Optional) Please tell us how we can make this page more helpful. If you need a response, please use the Contact the Commissioner form instead.",
       "lat": 40.703765,
       "lng": -73.839665,
       "url": "https://www.nycgovparks.org/reg/forest-highland/20977"
@@ -7756,7 +7756,7 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 20,
+      "spots": 19,
       "unlimited": false,
       "regDeadline": "Registration ends on December 9th, 2026 at 06:00 PM",
       "start": "2026-12-09",
@@ -8147,5 +8147,5 @@
       "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=d44cdc46-b00d-4b77-8509-dfbdf1fb9b50&occurrenceDate=20261217"
     }
   ],
-  "fetchedAt": "2026-12-06T17:45:56.647Z"
+  "fetchedAt": "2026-12-06T23:56:36.896Z"
 }
