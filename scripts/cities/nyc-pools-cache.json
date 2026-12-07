@@ -3556,12 +3556,6 @@
             "end": 1020
           },
           {
-            "kind": "other",
-            "label": "St. Mary's: Swim Prep",
-            "start": 1020,
-            "end": 1110
-          },
-          {
             "kind": "family",
             "start": 1140,
             "end": 1200
@@ -4762,9 +4756,8 @@
             "end": 945
           },
           {
-            "kind": "other",
-            "label": "NYC Parks Lifeguard Qualifying Test",
-            "start": 1020,
+            "kind": "lap",
+            "start": 960,
             "end": 1140
           }
         ],
@@ -6706,13 +6699,13 @@
             "end": 900
           },
           {
-            "kind": "lessons",
+            "kind": "other",
+            "label": "FMAC: Work Learn Grow",
             "start": 900,
             "end": 960
           },
           {
-            "kind": "other",
-            "label": "FMAC: Work Learn Grow",
+            "kind": "lessons",
             "start": 900,
             "end": 960
           },
@@ -7107,8 +7100,8 @@
   "season": {
     "open": false,
     "label": "Closed for the season — NYC outdoor pools run late June through Labor Day",
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "source": "https://www.nycgovparks.org/facilities/outdoor-pools"
   },
-  "fetchedAt": "2026-12-06T17:45:29.900Z"
+  "fetchedAt": "2026-12-07T05:27:26.227Z"
 }
