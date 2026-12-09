@@ -417,7 +417,11 @@ function parseGymDropins(html) {
   const $ = cheerio.load(html);
   const season = $('.schedule-title').first().text().trim();
 
+  // The room-by-day grid. Skip `table.gym-schedule` (below): it also has
+  // column headers, and since it sits first on the page, taking the first
+  // headed table read it as the grid and found no rooms at all.
   const table = $('table')
+    .not('.gym-schedule')
     .filter((_, el) => $(el).find('th[scope="col"]').length > 0)
     .first();
   const cols = table.find('th[scope="col"]').map((_, th) => $(th).text().trim()).get();
@@ -442,6 +446,20 @@ function parseGymDropins(html) {
           dropins[sport.id][day].push(range);
         }
       });
+    });
+  });
+
+  // Newer pages (Joseph Lee from fall 2026) list the gym's open hours in a
+  // separate Day → "10 a.m.–3 p.m. 6–9 p.m." table and drop the Gymnasium row
+  // from the grid. These are the same sessions the grid used to list as
+  // basketball drop-in, so they're read as basketball; merged with any grid
+  // blocks so a tagged session (55+, women's) listed there survives.
+  $('table.gym-schedule th[scope="row"]').each((_, th) => {
+    const day = DAY_INDEX[$(th).text().trim().slice(0, 3).toLowerCase()];
+    if (day == null) return;
+    $(th).closest('tr').find('td .time').each((_, el) => {
+      const range = parseRange($(el).text());
+      if (range) dropins.basketball[day].push(range);
     });
   });
 
