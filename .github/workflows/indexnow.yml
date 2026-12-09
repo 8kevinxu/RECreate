@@ -1,0 +1,37 @@
+name: IndexNow
+
+# Push the pages a production deploy changed to IndexNow (Bing's index, which
+# ChatGPT search and Copilot read), once that deploy is actually live.
+#
+# Triggered by the deployment_status Vercel's GitHub integration posts for each
+# deploy — not from inside the Vercel build, which runs before the new
+# deployment is serving and would have Bing fetch the old pages. The build
+# records what changed (seo-lastmod.json → `changed`); scripts/indexnow.js waits
+# for the domain to serve that commit, then sends it.
+
+on:
+  deployment_status:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    if: github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.deployment.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Submit changed URLs
+        env:
+          EXPECT_SHA: ${{ github.event.deployment.sha }}
+        run: node scripts/indexnow.js

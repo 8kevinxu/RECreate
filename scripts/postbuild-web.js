@@ -2029,6 +2029,15 @@ async function loadPrevManifest() {
   }
 }
 
+// IndexNow (Bing, Yandex, Seznam, Naver — and through Bing, ChatGPT search and
+// Copilot) takes a push of changed URLs instead of waiting for a recrawl. The
+// key is public by design: it is proved by serving it at /<key>.txt, which only
+// the site owner can do. The build only RECORDS which pages changed (`changed`
+// in the manifest); scripts/indexnow.js sends them from a workflow that runs
+// once the deploy is live — pinging from here would ask Bing to fetch pages the
+// old deployment is still serving.
+const INDEXNOW_KEY = '2ec50e1aa20e981a1f8f0300e38fa5ba';
+
 // Files served outside the page generator, so an internal link to one resolves.
 const STATIC_PATHS = new Set(['/', '/privacy.html', '/support.html', '/og.png', '/favicon.ico', '/sitemap.xml', '/robots.txt']);
 
@@ -2080,22 +2089,24 @@ if (AUDIT) {
 (async () => {
   const prev = await loadPrevManifest();
   const manifest = {};
-  let changed = 0;
+  const changedPaths = [];
   for (const p of pages) {
     const hash = contentHash(p);
     const was = prev?.[p.path];
     // A page whose hash matches keeps the date it already had; a new or edited
     // one is dated today, which is the one moment we actually know it changed.
     const lastmod = was && was.hash === hash ? was.lastmod : today;
-    if (!was || was.hash !== hash) changed++;
+    if (!was || was.hash !== hash) changedPaths.push(p.path);
     manifest[p.path] = { hash, lastmod };
   }
+  const changed = changedPaths.length;
   // The SPA shell. Its indexable content is the head this script patches in.
   const homeHash = crypto.createHash('sha1').update(HOME_TITLE + HOME_DESC + homeIndexHtml).digest('hex').slice(0, 16);
   manifest['/'] = {
     hash: homeHash,
     lastmod: prev?.['/']?.hash === homeHash ? prev['/'].lastmod : today,
   };
+  if (prev && prev['/']?.hash !== homeHash) changedPaths.unshift('/');
 
   const urls = ['/', ...pages.map((p) => p.path)];
   fs.writeFileSync(
@@ -2109,9 +2120,20 @@ if (AUDIT) {
   );
   fs.writeFileSync(
     path.join(DIST, MANIFEST),
-    `${JSON.stringify({ generated: today, pages: manifest })}\n`
+    `${JSON.stringify({
+      generated: today,
+      // Which deploy this is, so the IndexNow workflow can tell when the live
+      // domain has actually switched over to it.
+      commit: process.env.VERCEL_GIT_COMMIT_SHA || null,
+      // Pages whose content moved since the live build. Null without a previous
+      // manifest: every page would look new, and resubmitting all ~850 URLs on
+      // a fetch hiccup is exactly the noise IndexNow asks senders not to make.
+      changed: prev ? changedPaths : null,
+      pages: manifest,
+    })}\n`
   );
   fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+  fs.writeFileSync(path.join(DIST, `${INDEXNOW_KEY}.txt`), INDEXNOW_KEY);
 
   console.log(`✓ index.html <head> patched (App Store id ${APP_STORE_ID})`);
   for (const cfg of CITY_CFG) {
