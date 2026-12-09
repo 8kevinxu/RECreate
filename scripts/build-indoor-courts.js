@@ -491,6 +491,33 @@ async function main() {
     }
   }
 
+  // A center whose building row has lost its coordinates (DataSF blanked Gene
+  // Friend's "Rec Center" row during its renovation, Nov 2026) borrows them
+  // from another feature of the same property — the outdoor court or plaza
+  // sits on the same lot. Throwing here instead took every SF build chained
+  // behind this one down with it, for weeks.
+  const missing = CENTERS.map((c) => c.prop).filter((p) => !byProp[p]);
+  if (missing.length) {
+    const quoted = missing.map((p) => `'${p.replace(/'/g, "''")}'`).join(',');
+    const url =
+      'https://data.sf.gov/resource/ib5c-xgwu.json?' +
+      '$select=property_name,facility_type,address,analysis_neighborhood,latitude,longitude&' +
+      `$where=property_name in(${encodeURIComponent(quoted)})&$limit=500`;
+    const res = await fetchT(url, { headers: { 'User-Agent': 'RECreateSF/1.0', Accept: '*/*' } });
+    if (!res.ok) throw new Error(`DataSF HTTP ${res.status} (coordinate fallback)`);
+    const rank = (r) =>
+      (r.address ? 2 : 0) + (r.analysis_neighborhood ? 1 : 0) + (/court|gym/i.test(r.facility_type) ? 1 : 0);
+    for (const r of await res.json()) {
+      if (!r.latitude || !r.longitude) continue;
+      const cur = byProp[r.property_name];
+      if (!cur || rank(r) > rank(cur)) byProp[r.property_name] = r;
+    }
+    for (const p of missing) {
+      const r = byProp[p];
+      if (r) console.log(`  ↪ ${p} — no Rec Center coordinates in DataSF; using its ${r.facility_type} row`);
+    }
+  }
+
   // Scrape each center's live open-gym schedule (sequential = polite to the site).
   const cache = loadCache();
   const stats = { live: 0, cache: 0, curated: 0 };

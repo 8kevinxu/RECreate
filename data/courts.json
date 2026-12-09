@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16T23:37:34.001Z",
+  "generatedAt": "2026-12-09T22:08:30.601Z",
   "season": "Fall / Summer",
   "courts": [
     {
@@ -560,10 +560,10 @@
       "id": "gene-friend-recreation-center",
       "city": "sf",
       "name": "Gene Friend Recreation Center",
-      "address": "77 Harriet St",
+      "address": "270 6th St",
       "neighborhood": "South of Market",
-      "lat": 37.77881,
-      "lng": -122.406382,
+      "lat": 37.778721,
+      "lng": -122.406659,
       "indoor": true,
       "hoops": 2,
       "lights": true,

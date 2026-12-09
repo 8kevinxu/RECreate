@@ -1434,161 +1434,20 @@
       "lat": 37.759653,
       "lng": -122.422606,
       "phone": null,
-      "season": "Oct 20 – Nov 21",
-      "programs": [
-        "lap",
-        "family",
-        "senior",
-        "parent_child"
-      ],
-      "scheduleUrls": [
-        {
-          "label": "Mission_Pool_Fall2026_Aug18_toOct17 (1) (2)",
-          "url": "https://sfrecpark.org/DocumentCenter/View/30001"
-        },
-        {
-          "label": "Mission_Pool_Fall2026_Oct20_toNov21",
-          "url": "https://sfrecpark.org/DocumentCenter/View/30319"
-        }
-      ],
+      "season": "Jun 9 – Aug 15",
+      "desc": "Mission Pool is closed for the season. We appreciate your use of the facility and your continuous support. We had a great season and hope you did too. The pool will reopen for 2027 season in mid-May.",
+      "programs": [],
+      "scheduleUrls": [],
       "sessions": [
         [],
         [],
-        [
-          {
-            "kind": "lap",
-            "start": 480,
-            "end": 540
-          },
-          {
-            "kind": "parent_child",
-            "start": 555,
-            "end": 615
-          },
-          {
-            "kind": "senior",
-            "start": 555,
-            "end": 615
-          },
-          {
-            "kind": "lap",
-            "start": 630,
-            "end": 720
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 480,
-            "end": 540
-          },
-          {
-            "kind": "senior",
-            "start": 555,
-            "end": 615
-          },
-          {
-            "kind": "lap",
-            "start": 630,
-            "end": 720
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 480,
-            "end": 570
-          },
-          {
-            "kind": "parent_child",
-            "start": 585,
-            "end": 705
-          },
-          {
-            "kind": "senior",
-            "start": 585,
-            "end": 705
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 480,
-            "end": 540
-          },
-          {
-            "kind": "senior",
-            "start": 555,
-            "end": 615
-          },
-          {
-            "kind": "lap",
-            "start": 630,
-            "end": 720
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 600,
-            "end": 675
-          },
-          {
-            "kind": "family",
-            "start": 690,
-            "end": 840
-          }
-        ]
+        [],
+        [],
+        [],
+        [],
+        []
       ],
-      "closures": [
-        {
-          "from": "2026-08-22",
-          "to": "2026-08-22",
-          "start": 540,
-          "end": 660,
-          "reason": "training"
-        },
-        {
-          "from": "2026-08-27",
-          "to": "2026-08-27",
-          "start": 720,
-          "end": 840,
-          "reason": "training"
-        },
-        {
-          "from": "2026-09-07",
-          "to": "2026-09-07",
-          "reason": "holiday",
-          "name": "Labor Day"
-        },
-        {
-          "from": "2026-09-24",
-          "to": "2026-09-24",
-          "start": 720,
-          "end": 840,
-          "reason": "training"
-        },
-        {
-          "from": "2026-10-12",
-          "to": "2026-10-12",
-          "reason": "holiday",
-          "name": "Indigenous Peoples' Day"
-        },
-        {
-          "from": "2026-10-20",
-          "to": "2026-10-20",
-          "start": 555,
-          "end": 615,
-          "reason": null
-        },
-        {
-          "from": "2026-10-20",
-          "to": "2026-10-20",
-          "start": 630,
-          "end": 720,
-          "reason": null
-        }
-      ]
+      "closures": []
     },
     {
       "id": "pool-northbeach",
@@ -2640,5 +2499,5 @@
       }
     ]
   },
-  "fetchedAt": "2026-11-16T23:41:15.259Z"
+  "fetchedAt": "2026-12-09T22:08:11.550Z"
 }
