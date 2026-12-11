@@ -5656,6 +5656,7 @@
       "desc": "Intermediate pool · 75' x 30' x 9'",
       "season": "Year-round (recreation center members)",
       "seasonal": false,
+      "notice": "Beginning on Tuesday, December 22, 2026 the gymnasium at Roy Wilkins Recreation Center will be temporarily closed for repairs to the gymnasium floor. The project is expected to take six weeks to complete.",
       "programs": [
         "lap",
         "family",
@@ -7099,8 +7100,8 @@
   "season": {
     "open": false,
     "label": "Closed for the season — NYC outdoor pools run late June through Labor Day",
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "source": "https://www.nycgovparks.org/facilities/outdoor-pools"
   },
-  "fetchedAt": "2026-12-10T17:59:17.646Z"
+  "fetchedAt": "2026-12-11T06:02:32.363Z"
 }

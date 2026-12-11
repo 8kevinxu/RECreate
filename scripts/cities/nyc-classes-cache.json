@@ -43,7 +43,7 @@
       "cost": "Free",
       "ages": "Best for kids",
       "minAge": 0,
-      "spots": 36,
+      "spots": 34,
       "unlimited": false,
       "regDeadline": "Registration ends on December 17th, 2026 at 01:00 PM",
       "start": "2026-12-17",
@@ -62,29 +62,6 @@
       "category": "arts",
       "borough": "Manhattan",
       "location": "Arsenal (in Central Park)",
-      "when": "Thu · 9:00 AM - 3:00 PM",
-      "dropIn": true,
-      "noOnlineReg": true,
-      "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": 0,
-      "unlimited": true,
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "oneDay": true,
-      "desc": "What goes around comes around! NYC Parks welcomes the return of Wreath Interpretations to the Arsenal Gallery, featuring 31 one-of-a-kind, handcrafted wreaths.\n\nThis tradition dating back to 1982 kicks off the holidays with a creative twist. Wreaths featured in this exhibition are crafted using unexpected materials and references that lend artistic flair to the season.\n\nFrom the green construction paneling found throughout NYC to sculptor Louise Nevelson who made the City her home, the wide range of wreaths are sure to surprise you.\n\nParticipants are a diverse group of artists, NYC Parks workers, students, and creative hobbyists who use unique materials (including found winter gloves, spray paint cans, and old tech) to create these festive works of art.\n\nImage: Nicholas Cueva, Post No Bells, Plywood and acrylic paint, 2026",
-      "lat": 40.7672,
-      "lng": -73.971298,
-      "url": "https://www.nycgovparks.org/events/2026/12/10/44th-annual-wreath-interpretations-at-the-arsenal-gallery"
-    },
-    {
-      "id": "nycp-44th-annual-wreath-interpretations-at-the-arsenal-gallery-arsenal-in-central-park-540-2",
-      "source": "nycparks",
-      "name": "44th Annual Wreath Interpretations at the Arsenal Gallery",
-      "category": "arts",
-      "borough": "Manhattan",
-      "location": "Arsenal (in Central Park)",
       "when": "Mon & Tue & Wed & Thu & Fri · 9:00 AM - 5:00 PM",
       "dropIn": true,
       "noOnlineReg": true,
@@ -94,12 +71,12 @@
       "spots": 0,
       "unlimited": true,
       "sessions": {
-        "count": 10,
+        "count": 11,
         "first": "Dec 11",
-        "last": "Dec 24"
+        "last": "Dec 25"
       },
       "start": "2026-12-11",
-      "end": "2026-12-24",
+      "end": "2026-12-25",
       "oneDay": false,
       "desc": "What goes around comes around! NYC Parks welcomes the return of Wreath Interpretations to the Arsenal Gallery, featuring 31 one-of-a-kind, handcrafted wreaths.\n\nThis tradition dating back to 1982 kicks off the holidays with a creative twist. Wreaths featured in this exhibition are crafted using unexpected materials and references that lend artistic flair to the season.\n\nFrom the green construction paneling found throughout NYC to sculptor Louise Nevelson who made the City her home, the wide range of wreaths are sure to surprise you.\n\nParticipants are a diverse group of artists, NYC Parks workers, students, and creative hobbyists who use unique materials (including found winter gloves, spray paint cans, and old tech) to create these festive works of art.\n\nImage: Nicholas Cueva, Post No Bells, Plywood and acrylic paint, 2026",
       "lat": 40.7672,
@@ -149,11 +126,11 @@
       "spots": null,
       "unlimited": false,
       "sessions": {
-        "count": 7,
-        "first": "Dec 10",
+        "count": 6,
+        "first": "Dec 11",
         "last": "Dec 23"
       },
-      "start": "2026-12-10",
+      "start": "2026-12-11",
       "end": "2026-12-23",
       "oneDay": false,
       "desc": "In December 1867, Charles Dickens arrived in New York City for a month of sold-out performances of his beloved holiday classic, A Christmas Carol. As the New York Herald exclaimed, \"The Christmas Carol becomes doubly enchanting when one hears it performed by Dickens.\"\n\nJoin Mr. Dickens, portrayed by John Kevin Jones and Vince Gatton (at alternating performances), as he tells his timeless Christmas tale in the elegant intact Greek Revival double parlor of the landmark 1832 Merchant's House Museum.\n\nSurrounded by 19th century holiday decorations, flickering candles, and richly appointed period furnishings, audiences will be transported back 150 years in this captivating performance created from Dickens' own script. Doors open 30 minutes prior to performance.",
@@ -321,6 +298,29 @@
       "url": "https://www.nycgovparks.org/events/2026/12/11/arts-culture-fun-be-bolder-senior-ballet-programming"
     },
     {
+      "id": "nycp-arverne-east-aquatics-center-input-event-arverne-east-nature-preserve-1050",
+      "source": "nycparks",
+      "name": "Arverne East Aquatics Center Input Event",
+      "category": "learn",
+      "borough": "Queens",
+      "location": "Arverne East Nature Preserve",
+      "when": "Thu · 5:30 PM - 7:30 PM",
+      "dropIn": true,
+      "noOnlineReg": true,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 0,
+      "unlimited": true,
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "oneDay": true,
+      "desc": "Please join NYC Parks for an exciting community input event for the future Arverne East Aquatics Center! The meeting will be held at the Arverne East Nature Preserve, 190 Beach 44th St, Far Rockaway, NY 11691.\n\n Any questions? Email Lori Polizzi at Lori.polizzi@parks.nyc.gov\n\nWe hope to see you there!\n\nDescription: This drop-in gathering is for community members to learn more about the project and help shape future programs and the overall experience. Stop by any time between 5:30 pm and 7:30 pm.",
+      "lat": 40.592659,
+      "lng": -73.775001,
+      "url": "https://www.nycgovparks.org/events/2026/12/17/arverne-east-aquatics-center-input-event"
+    },
+    {
       "id": "nycp-astoria-street-tree-care-newtown-ave-and-30th-st-in-athens-square-540",
       "source": "nycparks",
       "name": "Astoria Street Tree Care",
@@ -408,19 +408,14 @@
       "minAge": 0,
       "spots": 0,
       "unlimited": false,
-      "sessions": {
-        "count": 2,
-        "first": "Dec 10",
-        "last": "Dec 17"
-      },
-      "start": "2026-12-10",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "Madeline Morales",
       "desc": "This fun low-impact full-body workout includes cardio, strength and balance exercises to improve your overall fitness.",
       "lat": 40.591983,
       "lng": -74.139472,
-      "url": "https://www.nycgovparks.org/events/2026/12/10/basic-bootcamp"
+      "url": "https://www.nycgovparks.org/events/2026/12/17/basic-bootcamp"
     },
     {
       "id": "nycp-basic-map-compass-workshop-soundview-park-bronx-in-soundview-park-660",
@@ -460,17 +455,17 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 26,
+      "spots": 28,
       "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 05:00 PM",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 17th, 2026 at 05:00 PM",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "Bona Bhatia Khullar",
       "desc": "Connect with yourself in Beginner Yoga, a class to be enjoyed by all. Experience a fun and light-hearted, beginner flow that will move you seamlessly from Sun Salutation to a final peak pose.  \\r\n\\r\nPlease bring a mat. ",
       "lat": 40.70081,
       "lng": -73.831688,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=22e8039e-6191-4635-a68d-ee56d60355ed&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=22e8039e-6191-4635-a68d-ee56d60355ed&occurrenceDate=20261217"
     },
     {
       "id": "nycp-birding-bald-eagle-watch-payson-park-house-in-inwood-hill-park-600",
@@ -602,15 +597,15 @@
       "minAge": 18,
       "spots": 20,
       "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 06:30 PM",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 17th, 2026 at 06:30 PM",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "Yajaira Leon",
       "desc": "This high-energy total body workout is open to all fitness levels and will keep you moving with fun and challenging bodyweight circuits. ",
       "lat": 40.81491,
       "lng": -73.889117,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=243fce72-c4fa-42b9-905f-5e18d92a3d48&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=243fce72-c4fa-42b9-905f-5e18d92a3d48&occurrenceDate=20261217"
     },
     {
       "id": "nycp-body-boost-circuit-training-brooklyn-public-library-ulmer-park-1110",
@@ -626,15 +621,15 @@
       "minAge": 18,
       "spots": 20,
       "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 06:30 PM",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 17th, 2026 at 06:30 PM",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "Xinyi Rong",
       "desc": "Give your strength, endurance, and confidence a boost in this bodyweight circuit class. Participants will move through cardio and strength exercises with modifications provided for all fitness levels. This supportive and inclusive class focuses on functional movement, coordination, and overall fitness in a welcoming environment.",
       "lat": 40.592904,
       "lng": -73.988698,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=cce9657a-2340-4c54-baa4-6643a73f5e10&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=cce9657a-2340-4c54-baa4-6643a73f5e10&occurrenceDate=20261217"
     },
     {
       "id": "nycp-body-centric-circuit-training-multi-use-room-a-in-mccarren-park-1080",
@@ -724,15 +719,15 @@
       "minAge": 18,
       "spots": 20,
       "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 05:30 PM",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 17th, 2026 at 05:30 PM",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "Lisa Pun",
       "desc": "Using your own body weight, come experience this circuit training class that focuses on functional, everyday movement that will increase overall strength. This is not just a great workout, but a way to learn \\u0022movement tools\\u0022 you can use in everyday life. Open to all fitness levels, and you can expect several rounds of timed exercises followed by rest. Sets and rounds will vary class to class, and all exercises will be demonstrated and cued for participants.   ",
       "lat": 40.607962,
       "lng": -74.003469,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=a6ec46a5-e43d-404a-bb58-adb439def71f&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=a6ec46a5-e43d-404a-bb58-adb439def71f&occurrenceDate=20261217"
     },
     {
       "id": "nycp-bodyweight-circuit-training-dance-room-in-chelsea-recreation-center-690",
@@ -844,10 +839,11 @@
       "dropIn": false,
       "noOnlineReg": false,
       "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": null,
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 19,
       "unlimited": false,
+      "regDeadline": "Registration ends on December 14th, 2026 at 05:30 PM",
       "start": "2026-12-14",
       "end": "2026-12-14",
       "oneDay": true,
@@ -871,15 +867,15 @@
       "minAge": 18,
       "spots": 20,
       "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 05:00 PM",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 17th, 2026 at 05:00 PM",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "Simone English",
       "desc": "Using your own body weight, come experience this circuit training class that focuses on functional, everyday movement that will increase overall strength. This is not just a great workout, but a way to learn \\u0022movement tools\\u0022 you can use in everyday life. Open to all fitness levels, and you can expect several rounds of timed exercises followed by rest. Sets and rounds will vary class to class, and all exercises will be demonstrated and cued for participants.   ",
       "lat": 40.636395,
       "lng": -73.933318,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=b190db8f-6842-44be-8a39-c717b08f8593&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=b190db8f-6842-44be-8a39-c717b08f8593&occurrenceDate=20261217"
     },
     {
       "id": "nycp-bodyweight-circuit-training-queens-public-library-seaside-1020",
@@ -940,15 +936,11 @@
       "dropIn": false,
       "noOnlineReg": false,
       "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": null,
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 20,
       "unlimited": false,
-      "sessions": {
-        "count": 2,
-        "first": "Dec 14",
-        "last": "Dec 21"
-      },
+      "regDeadline": "Registration ends on December 14th, 2026 at 06:00 PM",
       "start": "2026-12-14",
       "end": "2026-12-21",
       "oneDay": false,
@@ -1056,28 +1048,6 @@
       "url": "https://www.nycgovparks.org/reg/greenthumb-workshops/20710"
     },
     {
-      "id": "nycp-building-bylaws-group-structure-virtual-online-workshop-1080",
-      "source": "nycparks",
-      "name": "Building Bylaws: Group Structure",
-      "category": "learn",
-      "location": "Virtual/Online Workshop",
-      "when": "Thu · 6:00 PM - 8:00 PM",
-      "dropIn": false,
-      "noOnlineReg": false,
-      "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": null,
-      "unlimited": false,
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "oneDay": true,
-      "desc": "This session is designed to help your garden group build a strong foundation for effective leadership and decision making. Participants will explore different governance structures, receive hands on guidance for creating or revising their garden's mission and vision statements, discuss effective ways to allocate roles and responsibilities among members, and examine the strengths and challenges of different leadership approaches through interactive scenarios and group activities. This interactive webinar is designed for NYC GreenThumb community gardeners, though all are welcome to attend. Information shared during this session will be kept confidential and it will not be recorded. NYC Parks GreenThumb hosts this event. We are proud to be the nation’s most extensive urban community gardening program, sustaining over 550 gardens throughout New York City. With GreenThumb’s support, community gardens are centers of environmental justice, ensuring that our city is fairer, safer, and greener for all. GreenThumb’s events are free and open to the public.Date: 12/10/2026 Description: Location: Virtual/Online - Citywide Virtual/Online - Citywide, Manhattan Email: Schedule: Day of week Start time End time Thursday 6:00 p.m. 8:00 p.m.",
-      "lat": 40.712775,
-      "lng": -74.005973,
-      "url": "https://www.nycgovparks.org/reg/greenthumb-workshops/20705"
-    },
-    {
       "id": "nycp-built-to-move-circuit-training-brooklyn-public-library-flatbush-1080",
       "source": "nycparks",
       "name": "Built To Move Circuit Training",
@@ -1116,19 +1086,14 @@
       "minAge": 0,
       "spots": 0,
       "unlimited": true,
-      "sessions": {
-        "count": 2,
-        "first": "Dec 10",
-        "last": "Dec 17"
-      },
-      "start": "2026-12-10",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "Shirley Franco",
       "desc": "Caliente Fitness is a Pilates-style workout that will strengthen the legs and tone the core. Be prepared to sweat and \"drop it like it's hot\" as you work your way to a new you. ¡Es muy caliente!",
       "lat": 40.755894,
       "lng": -73.926241,
-      "url": "https://www.nycgovparks.org/events/2026/12/10/caliente-fitness"
+      "url": "https://www.nycgovparks.org/events/2026/12/17/caliente-fitness"
     },
     {
       "id": "nycp-cardio-circuit-blast-dance-room-in-highbridge-park-1080",
@@ -1168,17 +1133,17 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 58,
+      "spots": 60,
       "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 06:00 PM",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 17th, 2026 at 06:00 PM",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "Chris Patt",
       "desc": "This high-energy total body workout will keep you moving with challenging yet fun bodyweight circuits. Cardio Circuit Blast is a heart-pumping, high-intensity class that is open to all levels and the perfect way to increase your overall endurance!  \\r\n\\r\nParticipants must bring locks to lock up their bags. The center does not allow anyone to bring their bags to the dance room except: towel, water and phone. ",
       "lat": 40.793499,
       "lng": -73.936699,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=66e57c57-438e-42a5-b553-3ea305e4dd0f&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=66e57c57-438e-42a5-b553-3ea305e4dd0f&occurrenceDate=20261217"
     },
     {
       "id": "nycp-cardio-circuit-blast-dance-room-in-thomas-jefferson-park-600",
@@ -1318,17 +1283,17 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 8,
+      "spots": 9,
       "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 06:00 PM",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 17th, 2026 at 06:00 PM",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "Zarina Noor",
       "desc": "This cardio workout consists of functional movement exercises designed to make daily activities easier to perform. Please bring a yoga mat! ",
       "lat": 40.740872,
       "lng": -73.921705,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=7d6b0bc3-0fbe-4209-981f-8bb71c8094af&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=7d6b0bc3-0fbe-4209-981f-8bb71c8094af&occurrenceDate=20261217"
     },
     {
       "id": "nycp-cardio-sculpt-queensbridge-park-house-in-queensbridge-park-660",
@@ -1345,15 +1310,15 @@
       "minAge": 18,
       "spots": 20,
       "unlimited": false,
-      "regDeadline": "Registration is closed.",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 15th, 2026 at 11:00 AM",
+      "start": "2026-12-15",
       "end": "2026-12-22",
       "oneDay": false,
       "instructor": "Zarina Noor",
       "desc": "This cardio workout consists of functional movement exercises designed to make daily activities easier to perform. Please bring a yoga mat! ",
       "lat": 40.755046,
       "lng": -73.949578,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=8d99968a-0fff-4c7a-b384-360fc29e64db&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=8d99968a-0fff-4c7a-b384-360fc29e64db&occurrenceDate=20261215"
     },
     {
       "id": "nycp-caribbean-dance-fitness-nyc-department-of-health-and-mental-hygiene-east-harlem-neighborhood-health-action-center-1080",
@@ -1589,25 +1554,20 @@
       "borough": "Queens",
       "location": "Multi-Use Room B (in Detective Keith L Williams Park)",
       "when": "Thu · 11:00 AM - 12:00 PM",
-      "dropIn": true,
-      "noOnlineReg": true,
+      "dropIn": false,
+      "noOnlineReg": false,
       "cost": "Free",
       "ages": "",
       "minAge": 0,
       "spots": 0,
-      "unlimited": true,
-      "sessions": {
-        "count": 2,
-        "first": "Dec 10",
-        "last": "Dec 17"
-      },
-      "start": "2026-12-10",
+      "unlimited": false,
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "desc": "Enjoy a welcoming creative environment where they can explore a variety of artistic techniques and hands-on craft projects. Each session provides an opportunity to learn, create, and discover new interests while working with different materials and artistic styles. Whether you are an experienced artist or exploring your creative side for the first time, Craft & Chill offers an inclusive and supportive space for adults of all skill levels. More than simply a craft program, it is an opportunity to create, connect, and take time to unwind.",
       "lat": 40.701861,
       "lng": -73.783501,
-      "url": "https://www.nycgovparks.org/events/2026/12/10/craft-chill"
+      "url": "https://www.nycgovparks.org/events/2026/12/17/craft-chill"
     },
     {
       "id": "nycp-cranberry-canvases-multi-use-room-in-jackie-robinson-park-1020",
@@ -1803,15 +1763,15 @@
       "minAge": 18,
       "spots": 20,
       "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 06:30 PM",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 17th, 2026 at 06:30 PM",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "Amy Lennan-Lazarus",
       "desc": "This dance fitness class is your weekly escape into music, movement, and joy. We dance, we sweat, and we celebrate ourselves. Expect a fun, empowering workout where we move our bodies, connect within, and stay in great shape–fiesta style!",
       "lat": 40.69245,
       "lng": -73.760228,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=3b518292-a95e-40d9-b7a8-8d4f02ee018b&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=3b518292-a95e-40d9-b7a8-8d4f02ee018b&occurrenceDate=20261217"
     },
     {
       "id": "nycp-dance-fitness-thursdays-brooklyn-public-library-new-utrecht-1130",
@@ -1830,15 +1790,15 @@
       "minAge": 18,
       "spots": 20,
       "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 06:50 PM",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 17th, 2026 at 06:50 PM",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "Jeana LaDelia",
       "desc": "Community , friendship, movement, and fun is the foundation to this high energy dance fitness class. It’s a judgement free zone while we dance into the weekend \\u0026 welcome good energy to build ourselves up!",
       "lat": 40.607962,
       "lng": -74.003469,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=18e95c58-7d14-4485-9163-104d10873a12&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=18e95c58-7d14-4485-9163-104d10873a12&occurrenceDate=20261217"
     },
     {
       "id": "nycp-dance-fitness-world-wide-beats-astoria-love-family-enrichment-center-1080",
@@ -1882,15 +1842,15 @@
       "minAge": 18,
       "spots": 20,
       "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 07:00 PM",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 17th, 2026 at 07:00 PM",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "Yajaira Leon",
       "desc": "This unique class is all about discovering your personal movement. Exercises will include verbal \\r\nand non-verbal cues, and are designed for any fitness level. Come explore the range of \\r\nchoreography, there’s something for everyone! In this class, we will be driven by movement, \\r\nmusic, and connection. Come try this exciting exercise class! ",
       "lat": 40.81491,
       "lng": -73.889117,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=492bd1ba-3b4c-4461-ac59-d428f91e1301&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=492bd1ba-3b4c-4461-ac59-d428f91e1301&occurrenceDate=20261217"
     },
     {
       "id": "nycp-discovery-hike-animal-adaptations-brookville-boulevard-and-144-avenue-in-brookville-park-660",
@@ -1956,17 +1916,17 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 19,
+      "spots": 20,
       "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 05:45 PM",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 17th, 2026 at 05:45 PM",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "Nathalie Roussel",
       "desc": "Get ready for an energizing dance fitness class that blends Afrobeats rhythms with upbeat sounds from around the world. This class is all about movement, music, and joy - no dance experience needed.",
       "lat": 40.813847,
       "lng": -73.956886,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=44c175b6-9e04-4752-876f-f4b8a9c93364&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=44c175b6-9e04-4752-876f-f4b8a9c93364&occurrenceDate=20261217"
     },
     {
       "id": "nycp-elf-on-a-shelf-2026-oak-ridge-in-forest-park-900",
@@ -1998,7 +1958,7 @@
       "category": "learn",
       "borough": "Staten Island",
       "location": "Snug Harbor Cultural Center",
-      "when": "Thu & Sat · 1:30 PM - 2:30 PM",
+      "when": "Sat · 1:30 PM - 2:30 PM",
       "dropIn": false,
       "noOnlineReg": false,
       "cost": "General Admission: $10.00\nStudent/Senior: 10% Discount\nSnug Harbor Members: 10% Discount",
@@ -2006,14 +1966,9 @@
       "minAge": 0,
       "spots": null,
       "unlimited": false,
-      "sessions": {
-        "count": 2,
-        "first": "Dec 10",
-        "last": "Dec 12"
-      },
-      "start": "2026-12-10",
+      "start": "2026-12-12",
       "end": "2026-12-12",
-      "oneDay": false,
+      "oneDay": true,
       "desc": "Every season has its own beauty. Walk the campus and see different types of broadleaf and needle-leaf evergreens growing on the grounds of Snug Harbor. The walk includes the Pond Garden, the Chinese Scholar's Garden, Tuscan Garden, White Garden, and specimen trees on the grounds. Dress warmly. The tour is rain or shine.\n\nWhen: December 10, 12 | 1:30 PM - 2:30 PM\n\nWhere: Visitor Services Booth at Chapel Road and Gazebo Road (View Site Map and Directions)\n\nAdmission:\nGeneral Admission: $10.00\nStudent/Senior: 10% Discount\nSnug Harbor Members: 10% Discount\n\nThis program is made possible in part with funding from the New York State Department of Environmental Conservation's Urban and Community Forestry Program, which supports and assists communities in creating healthy community forests to enhance quality of life for urban residents.\n\nThis program is made possible with funding provided by the New York City Council through A Greener NYC, a program of the New York City Department of Cultural Affairs. Snug Harbor thanks the Staten Island City Council Delegation for their generous allocations.",
       "lat": 40.643591,
       "lng": -74.104128,
@@ -2208,11 +2163,11 @@
       "spots": null,
       "unlimited": false,
       "sessions": {
-        "count": 5,
-        "first": "Dec 10",
+        "count": 4,
+        "first": "Dec 15",
         "last": "Dec 24"
       },
-      "start": "2026-12-10",
+      "start": "2026-12-15",
       "end": "2026-12-24",
       "oneDay": false,
       "desc": "Join us for a free, year-round \"Fitness at the Fort\" exercise program on Tuesdays, Thursdays, and Saturdays!\n\nThis fitness class incorporates climbing multiple staircases, stretches and strengthening exercises, notable tree identification, and forest bathing. Led by instructor, Nancy Bruning, BA, MPH, PAPHS.\n\nClasses are structured so that all levels of fitness will be accommodated; however, all classes involve relatively brisk walking and some stairs because of the layout of the park itself. Classes vary according to the season, path conditions, and the weather, but always meet at the Heather Garden entrance.\n\nTuesday and Thursday classes end at various points near the starting point, including the volleyball courts. Saturday class ends at the Anne Loftus Playground, using the various pieces of equipment, and offers optional after-class group walk to the Greenmarket on Isham Street. All classes end with closing with stretches.\n\n(Note: Fitness Walking does not meet if it is raining or if the actual temperature or wind chill is below 20 degrees F.)",
@@ -2340,17 +2295,17 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 15,
+      "spots": 19,
       "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 06:30 PM",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 17th, 2026 at 06:30 PM",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "Ricky Silva",
       "desc": "This circuit training class combines bodyweight resistance training, free weights, and conditioning to provide you with a dynamic full-body workout. Whether you are a beginner who wants to learn proper form or know your way around the gym and looking for a challenge- this class is for you! Come engage in exercises that target all muscle groups and will get your heart pumping. ",
       "lat": 40.748299,
       "lng": -74.002197,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=9730ec83-5a7e-4d92-bbc0-f935fcebac14&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=9730ec83-5a7e-4d92-bbc0-f935fcebac14&occurrenceDate=20261217"
     },
     {
       "id": "nycp-fun-with-fitness-circuit-training-east-flatbush-village-inc-1110",
@@ -2490,15 +2445,15 @@
       "minAge": 18,
       "spots": 20,
       "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 06:00 PM",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 17th, 2026 at 06:00 PM",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "Alice Chen",
       "desc": "A therapeutic yet powerful series of balancing, stretching, easy back bending, twisting, and mild inverted postures, concluding with a guided relaxation. NOTE: Spots are limited ",
       "lat": 40.760162,
       "lng": -73.768381,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=bfd75ee3-301a-4f88-b3d8-73bd98fdb398&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=bfd75ee3-301a-4f88-b3d8-73bd98fdb398&occurrenceDate=20261217"
     },
     {
       "id": "nycp-gentle-yoga-queens-public-library-bayside-690",
@@ -2860,33 +2815,6 @@
       "lat": 40.844154,
       "lng": -73.918964,
       "url": "https://www.nycgovparks.org/events/2026/12/19/holiday-toy-giveaway"
-    },
-    {
-      "id": "nycp-hot-cocoa-grinch-gymnasium-full-in-kwame-ture-recreation-center-960",
-      "source": "nycparks",
-      "name": "Hot Cocoa & Grinch",
-      "category": "performances",
-      "tags": [
-        "youth"
-      ],
-      "borough": "Bronx",
-      "location": "Gymnasium (Full) (in Kwame Ture Recreation Center)",
-      "when": "Thu · 4:00 PM - 7:00 PM",
-      "dropIn": false,
-      "noOnlineReg": false,
-      "cost": "Free",
-      "ages": "Best for kids",
-      "minAge": 0,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "oneDay": true,
-      "instructor": "Miriam Garay",
-      "desc": "Cozy Up for a Holiday Classic: After all the decorating fun, settle in and enjoy the hilarious and heartwarming holiday movie favorite, \"The Grinch\"!  This is the perfect way to kick off the holiday season with laughter, creativity, and community cheer. Don't miss out on this festive family and friends event at the Kwame Ture Recreation Center!",
-      "lat": 40.844154,
-      "lng": -73.918964,
-      "url": "https://www.nycgovparks.org/events/2026/12/10/hot-cocoa-grinch"
     },
     {
       "id": "nycp-hula-hoop-aerobics-multi-use-room-b-in-marcus-garvey-park-780",
@@ -3749,17 +3677,17 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 19,
+      "spots": 20,
       "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 06:00 PM",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 17th, 2026 at 06:00 PM",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "M J",
       "desc": "A 45-minute bodyweight circuit training class designed to build foundational strength, core stability, and improve functional movement. Participants will elevate their overall fitness level with these full-body workouts that combine structured strength training with mobility. Safety is a priority, and modifications will be provided for all exercises. This class is open to all fitness levels, from beginner through advanced! \\r\n\\r\n",
       "lat": 40.594136,
       "lng": -73.940373,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=3ffd9ebd-138c-4391-b5d1-cc5ba5f528ce&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=3ffd9ebd-138c-4391-b5d1-cc5ba5f528ce&occurrenceDate=20261217"
     },
     {
       "id": "nycp-line-dance-fitness-golden-age-classroom-b-in-brownsville-playground-420",
@@ -3828,15 +3756,11 @@
       "dropIn": false,
       "noOnlineReg": false,
       "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": null,
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 20,
       "unlimited": false,
-      "sessions": {
-        "count": 2,
-        "first": "Dec 14",
-        "last": "Dec 21"
-      },
+      "regDeadline": "Registration ends on December 14th, 2026 at 06:00 PM",
       "start": "2026-12-14",
       "end": "2026-12-21",
       "oneDay": false,
@@ -3860,15 +3784,15 @@
       "minAge": 18,
       "spots": 25,
       "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 06:00 PM",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 17th, 2026 at 06:00 PM",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "Matthew Schoenstein",
       "desc": "Mobilize and restore your body’s movement capacity with this evenly-paced class designed for beginners and those who prefer a low level of intensity. Expect a combination of both dynamic and static movements that are low impact and taught to ensure that all participants are moving safely and in the most efficient way possible. Each exercise will help loosen up your muscles and joints, as well as help develop a great foundation for overall improved strength and range of motion. Whether you are just getting started or looking to get back to basics, this class is open to all! ",
       "lat": 40.760622,
       "lng": -73.93621,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=a9d89a23-a301-4dac-aa77-bca836a0685d&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=a9d89a23-a301-4dac-aa77-bca836a0685d&occurrenceDate=20261217"
     },
     {
       "id": "nycp-low-impact-dance-fitness-multi-use-room-in-williamsbridge-oval-600",
@@ -3933,7 +3857,7 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 24,
+      "spots": 23,
       "unlimited": false,
       "regDeadline": "Registration ends on December 16th, 2026 at 05:45 PM",
       "start": "2026-12-16",
@@ -4237,7 +4161,7 @@
       "ages": "8-12 yrs",
       "minAge": 8,
       "maxAge": 12,
-      "spots": 34,
+      "spots": 31,
       "unlimited": false,
       "regDeadline": "Registration ends on December 20th, 2026 at 09:30 AM",
       "start": "2026-12-20",
@@ -4461,11 +4385,11 @@
       "spots": null,
       "unlimited": false,
       "sessions": {
-        "count": 3,
-        "first": "Dec 10",
+        "count": 2,
+        "first": "Dec 17",
         "last": "Dec 24"
       },
-      "start": "2026-12-10",
+      "start": "2026-12-17",
       "end": "2026-12-24",
       "oneDay": false,
       "desc": "NYRR Open Run Brings free, 5K weekly community-led runs, to neighborhood parks across the greater New York City area. The program is free and open to runners and walkers of all ages, abilities, and experience levels.\n\nOne of the city's most iconic parks, Flushing Meadows Corona Park was the site of two 20th-century World's Fairs. It features historic walks, scenic trails, sports venues, and facilities for activities including soccer, baseball, tennis, volleyball, cricket, and more, as well as a recreation center, an indoor pool, lakes, trails, and many cultural and civic institutions.",
@@ -4659,12 +4583,12 @@
       "spots": 0,
       "unlimited": true,
       "sessions": {
-        "count": 6,
+        "count": 7,
         "first": "Dec 11",
-        "last": "Dec 20"
+        "last": "Dec 25"
       },
       "start": "2026-12-11",
-      "end": "2026-12-20",
+      "end": "2026-12-25",
       "oneDay": false,
       "desc": "Come visit the Old Stone House during our public Open Hours!\n\nSuggested donation for entry is $3, but no one is turned away for lack of funds. No reservation is necessary for entry.\n\nPlease note that while our typical hours are Friday-Sunday, 12-4 PM, we host private or ticketed events that may limit public access to the exhibitions. The times listed here are the most accurate reflection of when the House is open to the public.\n\nJoin us in the upstairs Great Room for new Contemporary Art Exhibits every season.\n\nDownstairs we host our permanent exhibit: The Old Stone House: Witness to War: An Exhibit Exploring Conflict from Kieft's War through the Battle of Brooklyn and the Occupation, 1643-1783Old Stone House: Witness to War is a self-directed exhibit that takes visitors on a journey from the Lenape village of Marechkawick through Dutch colonization and the Revolutionary War era in Brooklyn. Ten themed areas allow visitors to explore this history and consider how war and displacement impacted the community, what choices people had to make at the time, battle strategies, and what makes these issues relevant in today's world.\n\n ACCESSIBILITYThe contemporary art gallery is on display in our Great Room which is up 18 steps with a railing on one side.\n\nWitness to War is on the ground floor. The doorway has a 1.5 inch threshold.\n\nPublic park bathrooms are on the South side of the building. They are on the ground floor but are not currently wheelchair accessible.\n\nYou will find many oppurtunities to sit and rest throughout the House.\n\nThe history and art on display should be considered \"PG\" for complex themes.The atmosphere is always family-friendly and visiting us is a great way for children to practice respectful museum behavior.\n\nTours and walk throughs outside our usual open hours are available by appointment, we'd love to accomidate you! Please contact us with any questions.",
       "lat": 40.672939,
@@ -4692,16 +4616,16 @@
       "unlimited": true,
       "sessions": {
         "count": 9,
-        "first": "Dec 10",
-        "last": "Dec 24"
+        "first": "Dec 11",
+        "last": "Dec 25"
       },
-      "start": "2026-12-10",
-      "end": "2026-12-24",
+      "start": "2026-12-11",
+      "end": "2026-12-25",
       "oneDay": false,
       "desc": "NYC Parks and the Tottenville Historical Society invite you to visit our newest exhibit: George T. Brewster - Master Sculptor - Preserving the Legacy.\n\nSculptor George T. Brewster lived in the Biddle House from around 1904 to 1933. An 1886 graduate of the Ecole des Beaux-Arts, Brewster was known for instituting life modeling classes at the Art Students League and the Rhode Island School of Design. A member of the Cooper Union faculty after 1900, Brewster maintained his studio in a barn once located on the northern side of the property (within what today is the front yard facing open on Satterlee Street).\n\nThe Tottenville Historical Society is the premier resource for information about the history and heritage of Tottenville and vicinity. The mission of the Society is to \"collect, document and preserve the history and culture of the former village of Tottenville, County of Richmond, Staten Island, New York and vicinity through the collection and preservation of artifacts, photographs and memorabilia, and to share this information with the general public through its website, newsletters, educational programs and exhibits.\"",
       "lat": 40.505546,
       "lng": -74.254194,
-      "url": "https://www.nycgovparks.org/events/2026/12/10/ongoing-museum-exhibit-legacy-of-sculptor-george-brewster"
+      "url": "https://www.nycgovparks.org/events/2026/12/11/ongoing-museum-exhibit-legacy-of-sculptor-george-brewster"
     },
     {
       "id": "nycp-ongoing-museum-exhibit-new-york-s-brick-terra-cotta-industries-h-h-biddle-house-in-conference-house-park-660",
@@ -4723,16 +4647,16 @@
       "unlimited": true,
       "sessions": {
         "count": 9,
-        "first": "Dec 10",
-        "last": "Dec 24"
+        "first": "Dec 11",
+        "last": "Dec 25"
       },
-      "start": "2026-12-10",
-      "end": "2026-12-24",
+      "start": "2026-12-11",
+      "end": "2026-12-25",
       "oneDay": false,
       "desc": "NYC Parks and the Tottenville Historical Society invite you to visit a unique collection of terracotta artifacts and masonry bricks that chronicle turn-of-the-twentieth-century architectural styles common in New York City and across the United States, and to learn about the area's rich terracotta and brick making tradition, including the famed former Atlantic Terra Cotta Company.",
       "lat": 40.505546,
       "lng": -74.254194,
-      "url": "https://www.nycgovparks.org/events/2026/12/10/ongoing-museum-exhibit-new-yorks-brick-terra-cotta-industries"
+      "url": "https://www.nycgovparks.org/events/2026/12/11/ongoing-museum-exhibit-new-yorks-brick-terra-cotta-industries"
     },
     {
       "id": "nycp-ongoing-museum-exhibit-still-waters-reflections-of-a-maritime-community-rutan-becket-house-in-conference-house-park-660",
@@ -4755,16 +4679,16 @@
       "unlimited": true,
       "sessions": {
         "count": 9,
-        "first": "Dec 10",
-        "last": "Dec 24"
+        "first": "Dec 11",
+        "last": "Dec 25"
       },
-      "start": "2026-12-10",
-      "end": "2026-12-24",
+      "start": "2026-12-11",
+      "end": "2026-12-25",
       "oneDay": false,
       "desc": "NYC Parks and the Tottenville Historical Society invite you to an exhibit celebrating the South Shore of Staten Island's maritime history and heritage, featuring the A.C. Brown & Sons Shipyard of Tottenville and spotlighting our recreational waterfront and more.\n\nNote location:  Rutan-Becket House, 6 Shore Rd. Open by chance or by appointment.",
       "lat": 40.504738,
       "lng": -74.254862,
-      "url": "https://www.nycgovparks.org/events/2026/12/10/ongoing-museum-exhibit-still-waters-reflections-of-a-maritime-community"
+      "url": "https://www.nycgovparks.org/events/2026/12/11/ongoing-museum-exhibit-still-waters-reflections-of-a-maritime-community"
     },
     {
       "id": "nycp-ongoing-museum-exhibit-voices-of-1776-conference-house-museum-in-conference-house-park-600",
@@ -4788,16 +4712,16 @@
       "unlimited": true,
       "sessions": {
         "count": 13,
-        "first": "Dec 10",
-        "last": "Dec 24"
+        "first": "Dec 11",
+        "last": "Dec 25"
       },
-      "start": "2026-12-10",
-      "end": "2026-12-24",
+      "start": "2026-12-11",
+      "end": "2026-12-25",
       "oneDay": false,
       "desc": "The Conference House Association and NYC Parks invite you to explore this America 250 Exhibit!\n\nStop by the Lenape Gallery in the Conference House Park Visitor Center and explore \"Voices of 1776: The People and Events Surrounding the Historic Staten Island Peace Conference of the American Revolution\".",
       "lat": 40.501999,
       "lng": -74.251404,
-      "url": "https://www.nycgovparks.org/events/2026/12/10/ongoing-museum-exhibit-voices-of-1776"
+      "url": "https://www.nycgovparks.org/events/2026/12/11/ongoing-museum-exhibit-voices-of-1776"
     },
     {
       "id": "nycp-ongoing-outdoor-museum-exhibit-alice-s-terracotta-garden-h-h-biddle-house-in-conference-house-park-660",
@@ -4820,16 +4744,16 @@
       "unlimited": true,
       "sessions": {
         "count": 15,
-        "first": "Dec 10",
-        "last": "Dec 24"
+        "first": "Dec 11",
+        "last": "Dec 25"
       },
-      "start": "2026-12-10",
-      "end": "2026-12-24",
+      "start": "2026-12-11",
+      "end": "2026-12-25",
       "oneDay": false,
       "desc": "Terra cotta sculpture garden featuring antique architectural ornaments from Tottenville's Atlantic Terra Cotta Company (west side lawn of Biddle House).\n\nNYC Parks and the Tottenville Historical Society invite you to visit a unique collection of terracotta artifacts that chronicle turn-of-the-twentieth-century architectural styles common in New York City and across the United States.",
       "lat": 40.505546,
       "lng": -74.254194,
-      "url": "https://www.nycgovparks.org/events/2026/12/10/ongoing-outdoor-museum-exhibit-alices-terracotta-garden"
+      "url": "https://www.nycgovparks.org/events/2026/12/11/ongoing-outdoor-museum-exhibit-alices-terracotta-garden"
     },
     {
       "id": "nycp-open-call-to-artists-bhs-26th-annual-winter-art-show-bayside-historical-society-in-fort-totten-park-600",
@@ -4848,11 +4772,11 @@
       "unlimited": false,
       "sessions": {
         "count": 15,
-        "first": "Dec 10",
-        "last": "Dec 24"
+        "first": "Dec 11",
+        "last": "Dec 25"
       },
-      "start": "2026-12-10",
-      "end": "2026-12-24",
+      "start": "2026-12-11",
+      "end": "2026-12-25",
       "oneDay": false,
       "desc": "The Bayside Historical Society is pleased to announce that submissions are now open for our 26th Annual Winter Art Show!\n\nOur annual showcase of contemporary Queens-based artists will be presented both online and in person. From Wednesday, February 3, to Sunday, March 7, 2027, featured works will be displayed in online galleries on the BHS website, while selected pieces will also be exhibited at The Bay Terrace Shopping Center.\n\nArtists: Visit our website for complete information and submission guidelines. The deadline to submit artwork is Wednesday, January 6, 2027.",
       "lat": 40.792236,
@@ -4995,7 +4919,7 @@
       "start": "2026-12-19",
       "end": "2026-12-19",
       "oneDay": true,
-      "desc": "Join NYC Parks and The Forest Park Trust for stewardship in the Pine Grove at Forest Park!Date: 12/19/2026 Location: Forest Park (Queens) (opens in new tab) Myrtle Ave, Union Tpke, Park Lane S, Queens Phone: 7182354100 Description: Join NYC Parks and The Forest Park Trust for stewardship in the Pine Grove at Forest Park! Volunteers will help remove invasive species and save young pine trees while learning about forest management. Registration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle. ProgramsPrograms by TypeRecreation CentersUrban Park RangersTeen ProgramsSenior Programs and ResourcesComputer ClassesSwim ProgramsAfterschool ProgramsAccessible ProgramsShape Up NYCSummer ProgramsYouth Sports Programs & Clinics Was this information helpful? Thank you for your feedback. (Optional) Please tell us how we can make this page more helpful. If you need a response, please use the Contact the Commissioner form instead.",
+      "desc": "Join NYC Parks and The Forest Park Trust for stewardship in the Pine Grove at Forest Park! Volunteers will help remove invasive species and save young pine trees while learning about forest management.\n\nAdvance registration is required. Please wear sturdy, closed toe shoes and clothes you don't mind getting dirty.",
       "lat": 40.702182,
       "lng": -73.843058,
       "url": "https://www.nycgovparks.org/reg/forest-highland/21023"
@@ -5331,7 +5255,7 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 15,
+      "spots": 14,
       "unlimited": false,
       "regDeadline": "Registration ends on December 11th, 2026 at 10:00 AM",
       "start": "2026-12-11",
@@ -5590,6 +5514,68 @@
       "url": "https://www.nycgovparks.org/events/2026/12/19/show-mill-pond-park-your-love-stewardship-event-with-special"
     },
     {
+      "id": "nycp-skate-with-santa-at-lakeside-lefrak-center-at-lakeside-in-prospect-park-750",
+      "source": "nycparks",
+      "name": "Skate with Santa at Lakeside",
+      "category": "arts",
+      "tags": [
+        "youth"
+      ],
+      "borough": "Brooklyn",
+      "location": "Lefrak Center at Lakeside (in Prospect Park)",
+      "when": "Sun & Sat · 12:30 PM - 12:45 PM",
+      "dropIn": true,
+      "noOnlineReg": true,
+      "cost": "Free",
+      "ages": "Best for kids",
+      "minAge": 0,
+      "spots": 0,
+      "unlimited": true,
+      "sessions": {
+        "count": 4,
+        "first": "Dec 12",
+        "last": "Dec 20"
+      },
+      "start": "2026-12-12",
+      "end": "2026-12-20",
+      "oneDay": false,
+      "desc": "Celebrate the holiday season with a magical skating experience at the LeFrak Center at Lakeside in Prospect Park! Santa Claus is trading his sleigh for a pair of skates and joining us on the ice for a limited time this December! Bring your family and friends for some festive fun as Santa makes special appearances on the rink. Whether you're a seasoned skater or stepping onto the ice for the first time, this is a holiday experience you won't want to miss!\n\nSanta's Skating ScheduleSaturdays: December 5, 12 + 19; Sundays: December 6, 13 + 20Santa's Appearances: 12:30 pm – 12:45 pm;  2:30 pm – 2:45 pmAn Arts & Crafts Table will be set up in the cafe on the same dates as Skate with Santa. Kids will be able to decorate their own ornaments to hang on our Holiday Tree. The ornaments include: an Ice Skate, a Christmas Ornament, a Menorah, and a Kinara\n\nFor any questions, please contact skatingschool@lefraklakeside.com.",
+      "lat": 40.656997,
+      "lng": -73.963979,
+      "url": "https://www.nycgovparks.org/events/2026/12/12/skate-with-santa-at-lakeside"
+    },
+    {
+      "id": "nycp-skate-with-santa-at-lakeside-lefrak-center-at-lakeside-in-prospect-park-870",
+      "source": "nycparks",
+      "name": "Skate with Santa at Lakeside",
+      "category": "arts",
+      "tags": [
+        "youth"
+      ],
+      "borough": "Brooklyn",
+      "location": "Lefrak Center at Lakeside (in Prospect Park)",
+      "when": "Sun & Sat · 2:30 PM - 2:45 PM",
+      "dropIn": true,
+      "noOnlineReg": true,
+      "cost": "Free",
+      "ages": "Best for kids",
+      "minAge": 0,
+      "spots": 0,
+      "unlimited": true,
+      "sessions": {
+        "count": 4,
+        "first": "Dec 12",
+        "last": "Dec 20"
+      },
+      "start": "2026-12-12",
+      "end": "2026-12-20",
+      "oneDay": false,
+      "desc": "Celebrate the holiday season with a magical skating experience at the LeFrak Center at Lakeside in Prospect Park! Santa Claus is trading his sleigh for a pair of skates and joining us on the ice for a limited time this December! Bring your family and friends for some festive fun as Santa makes special appearances on the rink. Whether you're a seasoned skater or stepping onto the ice for the first time, this is a holiday experience you won't want to miss!\n\nLearn More\n\nSanta's Skating ScheduleSaturdays: December 5, 12 + 19; Sundays: December 6, 13 + 20Santa's Appearances: 12:30 pm – 12:45 pm;  2:30 pm – 2:45 pmAn Arts & Crafts Table will be set up in the cafe on the same dates as Skate with Santa. Kids will be able to decorate their own ornaments to hang on our Holiday Tree. The ornaments include: an Ice Skate, a Christmas Ornament, a Menorah, and a Kinara\n\nFor any questions, please contact skatingschool@lefraklakeside.com.",
+      "lat": 40.656997,
+      "lng": -73.963979,
+      "url": "https://www.nycgovparks.org/events/2026/12/12/skate-with-santa-at-lakeside1"
+    },
+    {
       "id": "nycp-soca-sweat-dance-fitness-nyc-department-of-health-and-mental-hygiene-bedford-stuyvesant-center-1080",
       "source": "nycparks",
       "name": "Soca Sweat Dance Fitness",
@@ -5760,17 +5746,17 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 8,
+      "spots": 10,
       "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 01:00 PM",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 17th, 2026 at 01:00 PM",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "Tonya Montero",
       "desc": "A fun and inclusive bodyweight strength training class where we focus on stretching, mobility, and building strength without weights. Designed for everybody and every fitness level. Come move, feel stronger, and grow at your own pace.  ",
       "lat": 40.886242,
       "lng": -73.914635,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=32b2a4f3-34af-4239-bbff-325834ae2d94&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=32b2a4f3-34af-4239-bbff-325834ae2d94&occurrenceDate=20261217"
     },
     {
       "id": "nycp-strong-balanced-circuit-training-nypl-george-bruce-1065",
@@ -5806,10 +5792,11 @@
       "dropIn": false,
       "noOnlineReg": false,
       "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": null,
+      "ages": "18 yrs +",
+      "minAge": 18,
+      "spots": 20,
       "unlimited": false,
+      "regDeadline": "Registration ends on December 14th, 2026 at 06:00 PM",
       "start": "2026-12-14",
       "end": "2026-12-14",
       "oneDay": true,
@@ -5906,17 +5893,17 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 14,
+      "spots": 15,
       "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 06:30 PM",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 17th, 2026 at 06:30 PM",
+      "start": "2026-12-17",
       "end": "2026-12-24",
       "oneDay": false,
       "instructor": "Sophie Showers",
       "desc": "This circuit training class combines bodyweight resistance training and conditioning to provide you with a dynamic full-body workout. Come engage in exercises that target all muscle groups and get your heart pumping! All fitness levels are welcome. ",
       "lat": 40.719799,
       "lng": -73.981796,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=42abec53-c753-455d-8ecd-72c21354fa20&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=42abec53-c753-455d-8ecd-72c21354fa20&occurrenceDate=20261217"
     },
     {
       "id": "nycp-team-river-volunteers-10-central-road-in-randall-s-island-park-570",
@@ -5993,18 +5980,18 @@
       "spots": 0,
       "unlimited": true,
       "sessions": {
-        "count": 3,
-        "first": "Dec 10",
+        "count": 2,
+        "first": "Dec 15",
         "last": "Dec 17"
       },
-      "start": "2026-12-10",
+      "start": "2026-12-15",
       "end": "2026-12-17",
       "oneDay": false,
       "instructor": "Eric Friedman",
       "desc": "Tiny Tots is an energetic learning experience fit for children ages 18 months to 3 years old. Parents work alongside their children to help them improve their fine motor skills and get them ready to start elementary education. Children will learn to socialize with other children and build independence.",
       "lat": 40.7705,
       "lng": -73.807297,
-      "url": "https://www.nycgovparks.org/events/2026/12/10/tiny-tots-session-1"
+      "url": "https://www.nycgovparks.org/events/2026/12/15/tiny-tots-session-1"
     },
     {
       "id": "nycp-tiny-tots-session-2-bowne-park-field-house-in-bowne-park-720",
@@ -6027,18 +6014,18 @@
       "spots": 0,
       "unlimited": true,
       "sessions": {
-        "count": 3,
-        "first": "Dec 10",
+        "count": 2,
+        "first": "Dec 15",
         "last": "Dec 17"
       },
-      "start": "2026-12-10",
+      "start": "2026-12-15",
       "end": "2026-12-17",
       "oneDay": false,
       "instructor": "Eric Friedman",
       "desc": "Tiny Tots is an energetic learning experience fit for children ages 18 months to 3 years old. Parents work alongside their children to help them improve their fine motor skills and get them ready to start elementary education. Children will learn to socialize with other children and build independence.",
       "lat": 40.7705,
       "lng": -73.807297,
-      "url": "https://www.nycgovparks.org/events/2026/12/10/tiny-tots-session-2"
+      "url": "https://www.nycgovparks.org/events/2026/12/15/tiny-tots-session-2"
     },
     {
       "id": "nycp-tone-up-tuesday-central-park-gardens-community-room-1080",
@@ -6101,17 +6088,17 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 26,
+      "spots": 30,
       "unlimited": false,
-      "regDeadline": "Registration is closed.",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 17th, 2026 at 10:30 AM",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "Fiona Adams",
       "desc": "This fun low-impact full-body workout includes cardio, strength and balance exercises to improve your overall fitness.  ",
       "lat": 40.668217,
       "lng": -73.983416,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=f1cba5f5-047f-4e27-afa7-ddd20c5f8ca0&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=f1cba5f5-047f-4e27-afa7-ddd20c5f8ca0&occurrenceDate=20261217"
     },
     {
       "id": "nycp-total-body-fitness-gymnasium-in-st-john-s-park-480",
@@ -6126,17 +6113,17 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 39,
+      "spots": 40,
       "unlimited": false,
-      "regDeadline": "Registration is closed.",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 15th, 2026 at 08:00 AM",
+      "start": "2026-12-15",
       "end": "2026-12-22",
       "oneDay": false,
       "instructor": "Fiona Adams",
       "desc": "This fun low-impact full-body workout includes cardio, strength and balance exercises to improve your overall fitness.  ",
       "lat": 40.6735,
       "lng": -73.934799,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=fc0c9670-22fc-4212-b1b6-f4df7c45bb12&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=fc0c9670-22fc-4212-b1b6-f4df7c45bb12&occurrenceDate=20261215"
     },
     {
       "id": "nycp-total-body-fitness-tilden-senior-center-630",
@@ -6230,14 +6217,9 @@
       "minAge": 0,
       "spots": null,
       "unlimited": false,
-      "sessions": {
-        "count": 2,
-        "first": "Dec 10",
-        "last": "Dec 17"
-      },
-      "start": "2026-12-10",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "desc": "Dates include Thursdays weekly from November 5th - November 19th. Dates are 11/5, 11/12, and 11/19. Help care for Van Cortlandt Park's trails: clearing debris and overgrowth, closing unofficial paths, and erosion control. Meet at the VCPA Learning Garden at 9:00 AM; we hike to the site at 9:15. Tools, gloves and guidance provided; no experience needed. Sturdy closed-toe shoes required. Bring water. Sign up: https://volunteer.bloomerang.co/volunteer/#/join-party?k=n1zl5t1hpqt0wt",
       "lat": 40.886101,
       "lng": -73.897499,
@@ -6303,17 +6285,17 @@
       "when": "Thu & Sat · 5:00 PM - 7:00 PM",
       "dropIn": false,
       "noOnlineReg": false,
-      "cost": "Admission: $5 per person, all ages, general admission.\n\nAll proceeds support Van Cortlandt House Museum's educational and public programs.",
+      "cost": "$5 per person, all ages.\n\nAll proceeds support Van Cortlandt House Museum's educational and public programs.",
       "ages": "",
       "minAge": 0,
       "spots": null,
       "unlimited": false,
       "sessions": {
-        "count": 4,
-        "first": "Dec 10",
+        "count": 3,
+        "first": "Dec 12",
         "last": "Dec 19"
       },
-      "start": "2026-12-10",
+      "start": "2026-12-12",
       "end": "2026-12-19",
       "oneDay": false,
       "desc": "Experience Van Cortlandt House Museum after dark during Van Cortlandt by Candlelight, four special evening openings celebrating the winter season!\n\nExplore the historic house at your own pace by the warm glow of candlelight. Discover how winter holidays were observed through seasonal decorations and interpretive labels exploring traditions across cultures and centuries, including the experiences of those who lived and labored at Van Cortlandt House.\n\nAll ages welcome!\n\nAdmission: $5 per person, all ages. Advance registration is encouraged. Walk-ins are welcome as space permits.\n\nAll proceeds support Van Cortlandt House Museum's educational and public programs.\n\nVCHM's programs are made possible by the New York State Council on the Arts with the support of the Office of the Governor and the New York State Legislature.\n\nAccessibility:\n\nThis event is a self-guided experience. The museum is accessed using stairs, and the house has three sets of stairs leading to each floor. A 360-degree tour of the museum is available in the museum's Welcome Center.\n\nLanguage:\n\nPrinted event materials and museum signage will be available in English and Spanish. Self-guided museum tour guides are available in Spanish, Russian, and Chinese.\n\nGetting here:\n\nPublic Transportation:Subway: #1 to 242nd Street Station, then walk north on Broadway to the tree-lined pedestrian path leading into the park.Bus: Bx9 to West 246th Street and Broadway, then walk into the park on the tree-lined pedestrian path leading into the park.BxM3 Express Bus to 246th Street and Broadway, then walk into the park on the tree-lined pedestrian path leading into the park.Metro-North Hudson River Line to Marble Hill Station, transfer to the Bx9 bus or #1 subway as above.By Car:\n\nVCHM is located at 246th & Broadway within Van Cortlandt Park.\n\nAddress for GPS: 6036 Broadway, Bronx, NY\n\nParking:You can park in Van Cortlandt Park's free parking lot, which is a 5 minute walk on park trails from the museum (GPS Link) . If you choose to park at the golf course lot, please know that there is NO LIGHTING in the parking lot or on the path to the museum. Broadway street parking is recommended.\n\nOr - you can pay for metered street-parking on Broadway (GPS Link).",
@@ -6384,17 +6366,17 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 88,
+      "spots": 97,
       "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 07:30 PM",
-      "start": "2026-12-10",
+      "regDeadline": "Registration ends on December 17th, 2026 at 07:30 PM",
+      "start": "2026-12-17",
       "end": "2026-12-17",
-      "oneDay": false,
+      "oneDay": true,
       "instructor": "Ashley Thompson",
       "desc": "Zumba is a fusion of Latin, International and popular music dance themes creating a dynamic, exciting, effective fitness system! The routines feature aerobic, fitness interval training with a combination of fast and slow rhythms that tone and sculpt the body with easy to follow dance steps. \\r\n\\r\nPlease register at least one hour prior to the start of class. The Zoom link will be sent out a few hours before class and again right before the class starts to registered participants. ",
       "lat": 40.758326,
       "lng": -73.993517,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=5bb09d5c-620d-4e0c-a510-dd53577b8d53&occurrenceDate=20261210"
+      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=5bb09d5c-620d-4e0c-a510-dd53577b8d53&occurrenceDate=20261217"
     },
     {
       "id": "nycp-wagner-college-children-s-learn-to-swim-level-1-wagner-college-pool-spiro-sports-center-1020",
@@ -6604,11 +6586,11 @@
       "unlimited": false,
       "sessions": {
         "count": 13,
-        "first": "Dec 10",
-        "last": "Dec 24"
+        "first": "Dec 11",
+        "last": "Dec 25"
       },
-      "start": "2026-12-10",
-      "end": "2026-12-24",
+      "start": "2026-12-11",
+      "end": "2026-12-25",
       "oneDay": false,
       "desc": "The Winter Lantern Festival returns to Snug Harbor, a perfect way to kick off Snug Harbor's 50th anniversary season!\n\nTickets are now on sale!\n\nCelebrate cold season like never before at Winter Lantern Festival – a limited-time event where art, tradition, and technology light up the night. Set in a charming outdoor space, it's perfect for cozy evening strolls and unforgettable memories. Tickets are limited – don't miss the magic!\n\n**The festival is rain or shine, with flexible rescheduling available if extreme inclement weather requires a closure**\n\nWhen:\nNovember 19 | 6:30 PM - 10:00 PM (Last entry 9:00pm)\nNovember 20 through January 10, 2027 | 5:00 PM - 10:00 PM (Last entry 9:00pm)\n\nWhere: Snug Harbor, 1000 Richmond Terrace, Staten Island, NY 10301\nFestival entrance at the corner of Cottage Row and Chapel Road\n (View Site Map and Directions)\n\nAdmission: Ticket prices start at $18\n\nA magical night of lights\n\nWander among glowing Chinese lanterns, each handcrafted and illuminated with vibrant LEDs. Inspired by ancient folklore, these displays turn the night into a magical journey of culture and imagination.\n\nLive performances that amaze\n\nYour ticket includes access to a high-energy acrobatic show featuring award-winning performers from China. From gravity-defying stunts to the mesmerizing art of face-changing, this is entertainment you won't forget – and it's all included in your ticket.\n\nA cultural celebration for all\n\nMore than just lights – this is a journey through Chinese legends and craftsmanship. Savor tasty bites and drinks from local vendors on-site, perfect for fueling your evening. With family-friendly fun & accessible amenities, this night out checks every box.\n\nGroup Bookings\n\nBook the exclusive services that fit your group's needs, and celebrate special moments at Winter Lantern Festival\n\nFor groups with fewer than 15 people seeking regular tickets, please purchase tickets directly on fever marketplace.",
       "lat": 40.643101,
@@ -7356,7 +7338,7 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 93,
+      "spots": 92,
       "unlimited": false,
       "regDeadline": "Registration ends on December 19th, 2026 at 08:30 AM",
       "start": "2026-12-19",
@@ -7556,33 +7538,6 @@
       "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=84c41b00-0c71-4570-8b9f-1286d551abb5&occurrenceDate=20261212"
     },
     {
-      "id": "nycp-zumba-queens-public-library-broadway-1080",
-      "source": "nycparks",
-      "name": "Zumba",
-      "category": "dance",
-      "tags": [
-        "fitness"
-      ],
-      "location": "Queens Public Library - Broadway",
-      "when": "Thu · 6:00 PM - 7:00 PM",
-      "dropIn": false,
-      "noOnlineReg": false,
-      "cost": "Free",
-      "ages": "18 yrs +",
-      "minAge": 18,
-      "spots": 29,
-      "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 06:00 PM",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "oneDay": true,
-      "instructor": "Alejandra Villadiego",
-      "desc": "Zumba is a fusion of Latin, International and popular music dance themes creating a dynamic, exciting, effective fitness system! The routines feature aerobic, fitness interval training with a combination of fast and slow rhythms that tone and sculpt the body with easy to follow dance steps. ",
-      "lat": 40.758652,
-      "lng": -73.918559,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=da0a2a39-7cc5-42b3-8279-ff66e599b5c6&occurrenceDate=20261210"
-    },
-    {
       "id": "nycp-zumba-queens-public-library-corona-1080",
       "source": "nycparks",
       "name": "Zumba",
@@ -7610,33 +7565,6 @@
       "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=4350c1d3-465c-4a8a-b1a6-4a17d314ed27&occurrenceDate=20261217"
     },
     {
-      "id": "nycp-zumba-queens-public-library-east-elmhurst-1080",
-      "source": "nycparks",
-      "name": "Zumba",
-      "category": "dance",
-      "tags": [
-        "fitness"
-      ],
-      "location": "Queens Public Library - East Elmhurst",
-      "when": "Thu · 6:00 PM - 7:00 PM",
-      "dropIn": false,
-      "noOnlineReg": false,
-      "cost": "Free",
-      "ages": "18 yrs +",
-      "minAge": 18,
-      "spots": 29,
-      "unlimited": false,
-      "regDeadline": "Registration ends on December 10th, 2026 at 06:00 PM",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "oneDay": true,
-      "instructor": "Sandra Mejia",
-      "desc": "Zumba is a fusion of Latin, International and popular music dance themes creating a dynamic, exciting, effective fitness system! The routines feature aerobic fitness interval training with a combination of fast and slow rhythms that challenge both the heart and muscles. With fun music and easy-to-follow steps, you can’t go wrong!   ",
-      "lat": 40.762548,
-      "lng": -73.873869,
-      "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=366203cf-ddcb-4f8f-bc46-55c5e8946605&occurrenceDate=20261210"
-    },
-    {
       "id": "nycp-zumba-gold-dance-room-in-constance-baker-motley-recreation-center-540",
       "source": "nycparks",
       "name": "Zumba Gold®",
@@ -7652,7 +7580,7 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 24,
+      "spots": 23,
       "unlimited": false,
       "regDeadline": "Registration ends on December 11th, 2026 at 09:00 AM",
       "start": "2026-12-11",
@@ -7774,5 +7702,5 @@
       "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=d44cdc46-b00d-4b77-8509-dfbdf1fb9b50&occurrenceDate=20261217"
     }
   ],
-  "fetchedAt": "2026-12-10T18:14:53.504Z"
+  "fetchedAt": "2026-12-11T06:03:11.723Z"
 }
