@@ -1,29 +1,6 @@
 {
   "entries": [
     {
-      "id": "vol-a07Pi00006o4K0fIAE",
-      "source": "sfrpd-volunteer",
-      "name": "San Francisco Marina Holiday Event",
-      "category": "philanthropy",
-      "location": "Yacht Harbor and Marina Green",
-      "when": "Fri · 3:00 PM - 6:00 PM",
-      "dropIn": false,
-      "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": 3,
-      "unlimited": false,
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "oneDay": true,
-      "instructor": "SF Recreation & Park",
-      "activity": "Community/Special Event",
-      "desc": "Volunteers will help with a variety of activities listed below. Volunteers should bring happy and positive energy and be comfortable working with large intergenerational crowds. Volunteers should also be prepared for colder weather and dress in layers as it can become cold with the wind, etc.\n\nPlease use the Group Sign-Up button on the right even if you are a party of one.\n\nDescription of volunteer duties:\n\n• Cutting and serving cake\n\n• Heating hot water to make hot coco or hot cider\n\n• Helping Marina Assistants to set up for the event, such as set up of table and chairs, tablecloths, putting forks, napkins out etc.\n\n• Assisting the Marina Assistants to clean up for the event, helping with trash collection, stacking chairs and breaking down tables, putting away extra supplies not used.\n\n• Helping with the Toys for Tots collection barrels making sure trash is not put in the collection barrels\n\n• Help guiding families for the train rides, and or boat rides.\n\n• Helping with loading kids and families on the train\n\n• Help the music band players (older folks) take instruments back to their cars.\n\n• Misc. help with kids in line for seeing Santa.\n\n• Help with taking photos of kids/families with Santa using the family camera or camera phone provided.",
-      "lat": 37.806649,
-      "lng": -122.436099,
-      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
-    },
-    {
       "id": "vol-a074U00001AcPEcQAN",
       "source": "sfrpd-volunteer",
       "name": "Oak Woodlands Habitat Restoration Volunteer Project",
@@ -37,7 +14,7 @@
       "cost": "Free",
       "ages": "",
       "minAge": 0,
-      "spots": 25,
+      "spots": 24,
       "unlimited": false,
       "start": "2026-12-12",
       "end": "2027-05-08",
@@ -62,7 +39,7 @@
       "cost": "Free",
       "ages": "",
       "minAge": 0,
-      "spots": 1,
+      "spots": 0,
       "unlimited": false,
       "start": "2026-12-12",
       "end": "2026-12-12",
@@ -190,7 +167,7 @@
       "spots": 12,
       "unlimited": false,
       "start": "2026-12-16",
-      "end": "2027-06-02",
+      "end": "2027-06-09",
       "instructor": "Friends of Conservatory Valley",
       "activity": "Habitat Restoration",
       "desc": "Join the RPD gardeners in a weekly recurring volunteer workparty at the Valley of the Conservatory of Flowers. Volunteer tasks include the maintenance of ornamental planting beds. All tools provided by RPD. Children 13 years and older accompanied by an adult are welcome. No school groups.\n\nMeet on the steps of the Conservatory of Flowers, 100 JFK Drive.",
@@ -812,5 +789,5 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     }
   ],
-  "fetchedAt": "2026-12-11T08:53:31.265Z"
+  "fetchedAt": "2026-12-12T05:05:30.111Z"
 }
