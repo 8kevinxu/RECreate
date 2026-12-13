@@ -5410,6 +5410,242 @@
       ]
     },
     {
+      "id": "nyc-pool-constance-baker-motley-pool",
+      "name": "Constance Baker Motley Pool",
+      "address": "E. 54th St. bet. First and Second Aves.",
+      "lat": 40.7565,
+      "lng": -73.9651,
+      "phone": "(212) 754-5411",
+      "indoor": true,
+      "accessible": true,
+      "desc": "Intermediate pool · 54' x 50' x 12'",
+      "season": "Year-round (recreation center members)",
+      "seasonal": false,
+      "programs": [
+        "lap",
+        "family",
+        "exercise",
+        "lessons",
+        "other"
+      ],
+      "fees": {
+        "effective": "2026-01-01",
+        "source": "https://www.nycgovparks.org/programs/recreation-centers/membership",
+        "note": "Recreation center membership — indoor pools are members-only",
+        "groups": [
+          {
+            "id": "youth",
+            "label": "Ages 24 and under",
+            "dropIn": 0,
+            "passes": [
+              [
+                "Annual membership",
+                0
+              ]
+            ]
+          },
+          {
+            "id": "adult",
+            "label": "Adults (25–61)",
+            "dropIn": 0,
+            "passes": [
+              [
+                "Annual membership",
+                150
+              ],
+              [
+                "Six months",
+                75
+              ]
+            ]
+          },
+          {
+            "id": "senior",
+            "label": "Seniors 62+, veterans, people with disabilities",
+            "dropIn": 0,
+            "passes": [
+              [
+                "Annual membership",
+                25
+              ]
+            ]
+          }
+        ]
+      },
+      "scheduleUrls": [
+        {
+          "label": "Pool schedule",
+          "url": "https://www.nycgovparks.org/facilities/recreationcenters/M130/schedule#Pool-schedule"
+        }
+      ],
+      "sessions": [
+        [],
+        [
+          {
+            "kind": "lap",
+            "start": 420,
+            "end": 705
+          },
+          {
+            "kind": "family",
+            "start": 720,
+            "end": 870
+          },
+          {
+            "kind": "exercise",
+            "start": 870,
+            "end": 930
+          },
+          {
+            "kind": "lap",
+            "start": 960,
+            "end": 1140
+          }
+        ],
+        [
+          {
+            "kind": "lap",
+            "start": 420,
+            "end": 705
+          },
+          {
+            "kind": "family",
+            "start": 720,
+            "end": 870
+          },
+          {
+            "kind": "exercise",
+            "start": 870,
+            "end": 930
+          },
+          {
+            "kind": "lessons",
+            "start": 960,
+            "end": 1020
+          },
+          {
+            "kind": "lessons",
+            "start": 1020,
+            "end": 1110
+          }
+        ],
+        [
+          {
+            "kind": "lap",
+            "start": 420,
+            "end": 705
+          },
+          {
+            "kind": "family",
+            "start": 720,
+            "end": 870
+          },
+          {
+            "kind": "exercise",
+            "start": 870,
+            "end": 930
+          },
+          {
+            "kind": "family",
+            "start": 960,
+            "end": 1140
+          }
+        ],
+        [
+          {
+            "kind": "lap",
+            "start": 420,
+            "end": 705
+          },
+          {
+            "kind": "family",
+            "start": 720,
+            "end": 870
+          },
+          {
+            "kind": "lessons",
+            "start": 870,
+            "end": 930
+          },
+          {
+            "kind": "lessons",
+            "start": 960,
+            "end": 1020
+          },
+          {
+            "kind": "lessons",
+            "start": 1020,
+            "end": 1110
+          }
+        ],
+        [
+          {
+            "kind": "lap",
+            "start": 420,
+            "end": 705
+          },
+          {
+            "kind": "family",
+            "start": 720,
+            "end": 870
+          },
+          {
+            "kind": "exercise",
+            "start": 870,
+            "end": 930
+          },
+          {
+            "kind": "exercise",
+            "start": 960,
+            "end": 1020
+          },
+          {
+            "kind": "lap",
+            "start": 1020,
+            "end": 1140
+          }
+        ],
+        [
+          {
+            "kind": "lessons",
+            "start": 480,
+            "end": 570
+          },
+          {
+            "kind": "lessons",
+            "start": 570,
+            "end": 630
+          },
+          {
+            "kind": "lessons",
+            "start": 630,
+            "end": 690
+          },
+          {
+            "kind": "lessons",
+            "start": 690,
+            "end": 720
+          },
+          {
+            "kind": "lessons",
+            "start": 720,
+            "end": 780
+          },
+          {
+            "kind": "family",
+            "start": 795,
+            "end": 885
+          },
+          {
+            "kind": "other",
+            "label": "Constance Baker Motley: Swim Prep",
+            "start": 900,
+            "end": 960
+          }
+        ]
+      ]
+    },
+    {
       "id": "nyc-pool-roy-wilkins-recreation-center-pool",
       "name": "Roy Wilkins Recreation Center Pool",
       "address": "177th Street and Baisley Boulevard",
@@ -5800,242 +6036,6 @@
             "kind": "youth",
             "start": 1020,
             "end": 1170
-          }
-        ]
-      ]
-    },
-    {
-      "id": "nyc-pool-constance-baker-motley-pool",
-      "name": "Constance Baker Motley Pool",
-      "address": "E. 54th St. bet. First and Second Aves.",
-      "lat": 40.7565,
-      "lng": -73.9651,
-      "phone": "(212) 754-5411",
-      "indoor": true,
-      "accessible": true,
-      "desc": "Intermediate pool · 54' x 50' x 12'",
-      "season": "Year-round (recreation center members)",
-      "seasonal": false,
-      "programs": [
-        "lap",
-        "family",
-        "exercise",
-        "lessons",
-        "other"
-      ],
-      "fees": {
-        "effective": "2026-01-01",
-        "source": "https://www.nycgovparks.org/programs/recreation-centers/membership",
-        "note": "Recreation center membership — indoor pools are members-only",
-        "groups": [
-          {
-            "id": "youth",
-            "label": "Ages 24 and under",
-            "dropIn": 0,
-            "passes": [
-              [
-                "Annual membership",
-                0
-              ]
-            ]
-          },
-          {
-            "id": "adult",
-            "label": "Adults (25–61)",
-            "dropIn": 0,
-            "passes": [
-              [
-                "Annual membership",
-                150
-              ],
-              [
-                "Six months",
-                75
-              ]
-            ]
-          },
-          {
-            "id": "senior",
-            "label": "Seniors 62+, veterans, people with disabilities",
-            "dropIn": 0,
-            "passes": [
-              [
-                "Annual membership",
-                25
-              ]
-            ]
-          }
-        ]
-      },
-      "scheduleUrls": [
-        {
-          "label": "Pool schedule",
-          "url": "https://www.nycgovparks.org/facilities/recreationcenters/M130/schedule#Pool-schedule"
-        }
-      ],
-      "sessions": [
-        [],
-        [
-          {
-            "kind": "lap",
-            "start": 420,
-            "end": 705
-          },
-          {
-            "kind": "family",
-            "start": 720,
-            "end": 870
-          },
-          {
-            "kind": "exercise",
-            "start": 870,
-            "end": 930
-          },
-          {
-            "kind": "lap",
-            "start": 960,
-            "end": 1140
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 420,
-            "end": 705
-          },
-          {
-            "kind": "family",
-            "start": 720,
-            "end": 870
-          },
-          {
-            "kind": "exercise",
-            "start": 870,
-            "end": 930
-          },
-          {
-            "kind": "lessons",
-            "start": 960,
-            "end": 1020
-          },
-          {
-            "kind": "lessons",
-            "start": 1020,
-            "end": 1110
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 420,
-            "end": 705
-          },
-          {
-            "kind": "family",
-            "start": 720,
-            "end": 870
-          },
-          {
-            "kind": "exercise",
-            "start": 870,
-            "end": 930
-          },
-          {
-            "kind": "family",
-            "start": 960,
-            "end": 1140
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 420,
-            "end": 705
-          },
-          {
-            "kind": "family",
-            "start": 720,
-            "end": 870
-          },
-          {
-            "kind": "lessons",
-            "start": 870,
-            "end": 930
-          },
-          {
-            "kind": "lessons",
-            "start": 960,
-            "end": 1020
-          },
-          {
-            "kind": "lessons",
-            "start": 1020,
-            "end": 1110
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 420,
-            "end": 705
-          },
-          {
-            "kind": "family",
-            "start": 720,
-            "end": 870
-          },
-          {
-            "kind": "exercise",
-            "start": 870,
-            "end": 930
-          },
-          {
-            "kind": "exercise",
-            "start": 960,
-            "end": 1020
-          },
-          {
-            "kind": "lap",
-            "start": 1020,
-            "end": 1140
-          }
-        ],
-        [
-          {
-            "kind": "lessons",
-            "start": 480,
-            "end": 570
-          },
-          {
-            "kind": "lessons",
-            "start": 570,
-            "end": 630
-          },
-          {
-            "kind": "lessons",
-            "start": 630,
-            "end": 690
-          },
-          {
-            "kind": "lessons",
-            "start": 690,
-            "end": 720
-          },
-          {
-            "kind": "lessons",
-            "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "family",
-            "start": 795,
-            "end": 885
-          },
-          {
-            "kind": "other",
-            "label": "Constance Baker Motley: Swim Prep",
-            "start": 900,
-            "end": 960
           }
         ]
       ]
@@ -7101,8 +7101,8 @@
   "season": {
     "open": false,
     "label": "Closed for the season — NYC outdoor pools run late June through Labor Day",
-    "checked": "2026-12-12",
+    "checked": "2026-12-13",
     "source": "https://www.nycgovparks.org/facilities/outdoor-pools"
   },
-  "fetchedAt": "2026-12-12T17:38:02.908Z"
+  "fetchedAt": "2026-12-13T05:19:39.256Z"
 }
