@@ -421,8 +421,8 @@ async function main() {
       await sleep(120);
       const bySport = locationBookedBySport(detail, win, sportMap, nowKey, now, sched);
       // An SFRP venue whose reading lands nowhere is a gap in OUR court data, not
-      // a rec.us problem — McLaren has 6 tennis courts and no pin within
-      // MATCH_MAX_FEET of it. Silent before; say it so the gap is fixable.
+      // a rec.us problem (McLaren's tennis courts were one, until they got their
+      // own pin). Silent before; say it so the gap is fixable.
       let landed = false;
       for (const [sport, agg] of Object.entries(bySport)) {
         // Attach to the nearest of our courts that offers this sport. If another

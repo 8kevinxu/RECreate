@@ -10375,48 +10375,13 @@
           []
         ],
         "tennis": [
-          [
-            [
-              300,
-              1440
-            ]
-          ],
-          [
-            [
-              300,
-              1440
-            ]
-          ],
-          [
-            [
-              300,
-              1440
-            ]
-          ],
-          [
-            [
-              300,
-              1440
-            ]
-          ],
-          [
-            [
-              300,
-              1440
-            ]
-          ],
-          [
-            [
-              300,
-              1440
-            ]
-          ],
-          [
-            [
-              300,
-              1440
-            ]
-          ]
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
         ],
         "soccer": [
           [],
@@ -10456,7 +10421,7 @@
         ]
       },
       "source": "sfrecpark-outdoor",
-      "notes": "Outdoor basketball & tennis — first-come during SF park hours (5 AM–midnight); no posted drop-in schedule."
+      "notes": "Outdoor basketball — first-come during SF park hours (5 AM–midnight); no posted drop-in schedule."
     },
     {
       "id": "jose-coronado-playground-outdoor",
@@ -12795,6 +12760,174 @@
       },
       "source": "sfrecpark-outdoor",
       "notes": "Outdoor basketball & tennis & baseball — first-come during SF park hours (5 AM–midnight); no posted drop-in schedule."
+    },
+    {
+      "id": "mclaren-park-tennis-courts-outdoor",
+      "name": "McLaren Park Tennis Courts",
+      "address": "",
+      "neighborhood": "McLaren Park, Visitacion Valley, Excelsior, Portola",
+      "lat": 37.719062,
+      "lng": -122.412959,
+      "indoor": false,
+      "schedule": [
+        [
+          300,
+          1440
+        ],
+        [
+          300,
+          1440
+        ],
+        [
+          300,
+          1440
+        ],
+        [
+          300,
+          1440
+        ],
+        [
+          300,
+          1440
+        ],
+        [
+          300,
+          1440
+        ],
+        [
+          300,
+          1440
+        ]
+      ],
+      "dropins": {
+        "basketball": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "volleyball": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "pingpong": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "badminton": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "pickleball": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "tennis": [
+          [
+            [
+              300,
+              1440
+            ]
+          ],
+          [
+            [
+              300,
+              1440
+            ]
+          ],
+          [
+            [
+              300,
+              1440
+            ]
+          ],
+          [
+            [
+              300,
+              1440
+            ]
+          ],
+          [
+            [
+              300,
+              1440
+            ]
+          ],
+          [
+            [
+              300,
+              1440
+            ]
+          ],
+          [
+            [
+              300,
+              1440
+            ]
+          ]
+        ],
+        "soccer": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "baseball": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "handball": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "weightroom": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      "source": "sfrecpark-outdoor",
+      "notes": "Outdoor tennis — first-come during SF park hours (5 AM–midnight); no posted drop-in schedule."
     },
     {
       "id": "merced-heights-playground-outdoor",
@@ -21918,5 +22051,5 @@
       "notes": "Outdoor basketball & tennis & soccer & baseball — first-come during SF park hours (5 AM–midnight); no posted drop-in schedule."
     }
   ],
-  "fetchedAt": "2026-12-09T22:03:11.432Z"
+  "fetchedAt": "2026-12-13T03:41:19.265Z"
 }

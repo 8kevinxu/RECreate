@@ -31,7 +31,7 @@
           "overall": 3,
           "surface": 2.2,
           "crowded": 3.5,
-          "matches": 511,
+          "matches": 512,
           "src": "https://www.tennissf.com/court_detail/sf-alice-marble-rc"
         }
       }
@@ -369,7 +369,7 @@
           "overall": 4,
           "surface": 4.3,
           "crowded": 2.3,
-          "matches": 778,
+          "matches": 779,
           "src": "https://www.tennissf.com/court_detail/sf-j-p-murphy-playground"
         }
       }
@@ -386,7 +386,7 @@
           "overall": 3.5,
           "surface": 3.3,
           "crowded": 3.3,
-          "matches": 162,
+          "matches": 163,
           "src": "https://www.tennissf.com/court_detail/sf-jackson-park"
         }
       },
@@ -423,7 +423,7 @@
           "overall": 4,
           "surface": 4.3,
           "crowded": 2.3,
-          "matches": 625,
+          "matches": 626,
           "src": "https://www.tennissf.com/court_detail/sf-north-beach"
         }
       }
@@ -473,7 +473,7 @@
         "restrooms": true
       }
     },
-    "john-mclaren-park-outdoor": {
+    "mclaren-park-tennis-courts-outdoor": {
       "tennis": {
         "total": 6,
         "reservable": 6,
@@ -485,7 +485,7 @@
           "overall": 4.3,
           "surface": 4,
           "crowded": 3.9,
-          "matches": 600,
+          "matches": 601,
           "src": "https://www.tennissf.com/court_detail/sf-mclaren-park"
         }
       }
@@ -741,7 +741,7 @@
           "overall": 2.8,
           "surface": 2.5,
           "crowded": 4.3,
-          "matches": 505,
+          "matches": 506,
           "src": "https://www.tennissf.com/court_detail/potrero-hill-recreation-center"
         }
       }
@@ -1090,7 +1090,7 @@
           "overall": 2,
           "surface": 4,
           "crowded": 4,
-          "matches": 74,
+          "matches": 75,
           "src": "https://www.tennissf.com/court_detail/sf-west-sunset"
         }
       }
@@ -1235,5 +1235,5 @@
       }
     }
   },
-  "fetchedAt": "2026-12-09T22:06:21.716Z"
+  "fetchedAt": "2026-12-13T03:42:04.816Z"
 }

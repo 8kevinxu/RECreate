@@ -41,7 +41,7 @@ const ALIASES = {
   rossi: 'angelo-j-rossi-playground-outdoor',
   'dolores park': 'mission-dolores-park-outdoor',
   larsen: 'carl-larsen-park-outdoor',
-  mclaren: 'john-mclaren-park-outdoor',
+  mclaren: 'mclaren-park-tennis-courts-outdoor',
   'j p murphy': 'j-p-murphy-playground-outdoor',
   'margaret s hayward': 'margaret-s-hayward-playground-outdoor',
   'minnie and lovie ward': 'minnie-and-lovie-rec-center-outdoor',

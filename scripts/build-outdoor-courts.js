@@ -228,6 +228,16 @@ const SPLIT_FACILITIES = [
     facilityType: 'Tennis Court',
     name: 'Goldman Tennis Center',
   },
+  // McLaren is 312 acres, and its pin landed on the first playable row — the
+  // Burrows-Peru basketball court in the NW corner — so the 6 tennis courts at
+  // Mansell sat 0.6 mi from their own marker, directions went to the wrong end
+  // of the park, and rec.us's McLaren venue matched no pin at all (reported by a
+  // player 2026-09-15). The property keeps its id for its two basketball courts.
+  {
+    property: 'John McLaren Park',
+    facilityType: 'Tennis Court',
+    name: 'McLaren Park Tennis Courts',
+  },
 ];
 
 // Group DataSF records by park; union the sports across that park's court records.
