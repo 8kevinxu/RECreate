@@ -5330,7 +5330,7 @@
           {
             "kind": "family",
             "start": 795,
-            "end": 930
+            "end": 960
           }
         ]
       ]
@@ -5798,12 +5798,6 @@
           },
           {
             "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class A Tuesday - PS 118Q",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
             "label": "Swim For Life at Roy Wilkins Class B Tuesday - PS 104",
             "start": 660,
             "end": 720
@@ -6258,12 +6252,12 @@
             "end": 780
           },
           {
-            "kind": "lessons",
+            "kind": "exercise",
             "start": 780,
             "end": 840
           },
           {
-            "kind": "exercise",
+            "kind": "lessons",
             "start": 780,
             "end": 840
           },
@@ -6700,13 +6694,13 @@
             "end": 900
           },
           {
-            "kind": "other",
-            "label": "FMAC: Work Learn Grow",
+            "kind": "lessons",
             "start": 900,
             "end": 960
           },
           {
-            "kind": "lessons",
+            "kind": "other",
+            "label": "FMAC: Work Learn Grow",
             "start": 900,
             "end": 960
           },
@@ -6876,12 +6870,6 @@
           },
           {
             "kind": "other",
-            "label": "Swim For Life at Shirley Chisholm Class B Tuesday - P.S/I.S 109",
-            "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
             "label": "Swim For Life at Shirley Chisholm Class C Tuesday - Ps 238",
             "start": 720,
             "end": 780
@@ -7044,11 +7032,6 @@
           },
           {
             "kind": "family",
-            "start": 780,
-            "end": 885
-          },
-          {
-            "kind": "family",
             "start": 960,
             "end": 1065
           },
@@ -7101,8 +7084,8 @@
   "season": {
     "open": false,
     "label": "Closed for the season — NYC outdoor pools run late June through Labor Day",
-    "checked": "2026-12-13",
+    "checked": "2026-12-14",
     "source": "https://www.nycgovparks.org/facilities/outdoor-pools"
   },
-  "fetchedAt": "2026-12-13T17:48:31.979Z"
+  "fetchedAt": "2026-12-14T05:23:41.356Z"
 }
