@@ -3330,7 +3330,6 @@
       "desc": "Intermediate pool · 72' x 39' x 9'",
       "season": "Year-round (recreation center members)",
       "seasonal": false,
-      "notice": "The gymnasium will be closed at 1pm on Sunday 12/13 due to the Parents Night Out event and any scheduled programming past 1pm on 12/13 is canceled for the day.",
       "programs": [
         "lap",
         "family",
@@ -4680,12 +4679,6 @@
           },
           {
             "kind": "other",
-            "label": "Swim For Life at Chelsea Class A Monday -",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
             "label": "Swim For Life at Chelsea Class B Monday - P12x 045",
             "start": 660,
             "end": 720
@@ -4729,10 +4722,9 @@
             "end": 585
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class A Tuesday -",
+            "kind": "family",
             "start": 600,
-            "end": 660
+            "end": 645
           },
           {
             "kind": "other",
@@ -4769,10 +4761,9 @@
             "end": 585
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class A Wednesday -",
+            "kind": "family",
             "start": 600,
-            "end": 660
+            "end": 645
           },
           {
             "kind": "other",
@@ -4781,10 +4772,9 @@
             "end": 720
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class C Wednesday -",
+            "kind": "lap",
             "start": 720,
-            "end": 780
+            "end": 765
           },
           {
             "kind": "exercise",
@@ -4819,16 +4809,20 @@
             "end": 585
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class A Thursday -",
+            "kind": "family",
             "start": 600,
-            "end": 660
+            "end": 645
           },
           {
             "kind": "other",
             "label": "Swim For Life at Chelsea Class B Thursday - PS 94K",
             "start": 660,
             "end": 720
+          },
+          {
+            "kind": "lap",
+            "start": 720,
+            "end": 765
           },
           {
             "kind": "other",
@@ -4859,10 +4853,9 @@
             "end": 585
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class A Friday -",
+            "kind": "family",
             "start": 600,
-            "end": 660
+            "end": 645
           },
           {
             "kind": "other",
@@ -4871,10 +4864,9 @@
             "end": 720
           },
           {
-            "kind": "other",
-            "label": "Swim For Life at Chelsea Class C Friday -",
+            "kind": "lap",
             "start": 720,
-            "end": 780
+            "end": 765
           },
           {
             "kind": "exercise",
@@ -5094,21 +5086,9 @@
           },
           {
             "kind": "other",
-            "label": "Swim For Life at Gertrude Ederle Class A Monday -",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
             "label": "Swim For Life at Gertrude Ederle Class B Monday - PS 138M@30",
             "start": 660,
             "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Gertrude Ederle Class C Monday -",
-            "start": 720,
-            "end": 780
           },
           {
             "kind": "exercise",
@@ -5158,7 +5138,7 @@
           {
             "kind": "family",
             "start": 855,
-            "end": 945
+            "end": 1005
           },
           {
             "kind": "lessons",
@@ -5219,12 +5199,6 @@
           },
           {
             "kind": "other",
-            "label": "Swim For Life at Gertrude Ederle Class A Thursday -",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
             "label": "Swim For Life at Gertrude Ederle Class B Thursday - PS 140",
             "start": 660,
             "end": 720
@@ -5243,7 +5217,7 @@
           {
             "kind": "family",
             "start": 855,
-            "end": 945
+            "end": 1005
           },
           {
             "kind": "lessons",
@@ -5288,7 +5262,7 @@
           {
             "kind": "family",
             "start": 855,
-            "end": 945
+            "end": 1005
           },
           {
             "kind": "exercise",
@@ -5662,8 +5636,8 @@
         "lap",
         "family",
         "other",
-        "lessons",
         "senior",
+        "lessons",
         "exercise",
         "youth"
       ],
@@ -5770,6 +5744,11 @@
             "end": 870
           },
           {
+            "kind": "senior",
+            "start": 870,
+            "end": 930
+          },
+          {
             "kind": "lessons",
             "start": 945,
             "end": 1005
@@ -5853,6 +5832,11 @@
             "kind": "lessons",
             "start": 795,
             "end": 855
+          },
+          {
+            "kind": "senior",
+            "start": 870,
+            "end": 930
           },
           {
             "kind": "lessons",
@@ -7074,8 +7058,8 @@
   "season": {
     "open": false,
     "label": "Closed for the season — NYC outdoor pools run late June through Labor Day",
-    "checked": "2026-12-14",
+    "checked": "2026-12-15",
     "source": "https://www.nycgovparks.org/facilities/outdoor-pools"
   },
-  "fetchedAt": "2026-12-14T17:45:07.572Z"
+  "fetchedAt": "2026-12-15T05:49:46.744Z"
 }
