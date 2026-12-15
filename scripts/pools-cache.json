@@ -24,6 +24,10 @@
         {
           "label": "2026 Balboa Fall Schedule (Sept 1-Dec 12)",
           "url": "https://sfrecpark.org/DocumentCenter/View/29796"
+        },
+        {
+          "label": "Balboa Winter Holiday Schedule 2026",
+          "url": "https://sfrecpark.org/DocumentCenter/View/30649"
         }
       ],
       "sessions": [
@@ -34,6 +38,11 @@
             "kind": "lap",
             "start": 420,
             "end": 480
+          },
+          {
+            "kind": "lap",
+            "start": 420,
+            "end": 600
           },
           {
             "kind": "school",
@@ -61,9 +70,19 @@
             "end": 930
           },
           {
+            "kind": "family",
+            "start": 870,
+            "end": 1050
+          },
+          {
             "kind": "lap",
             "start": 870,
             "end": 930
+          },
+          {
+            "kind": "lap",
+            "start": 870,
+            "end": 1050
           },
           {
             "kind": "adult_lessons",
@@ -108,6 +127,16 @@
             "end": 900
           },
           {
+            "kind": "family",
+            "start": 930,
+            "end": 1050
+          },
+          {
+            "kind": "lap",
+            "start": 930,
+            "end": 1050
+          },
+          {
             "kind": "lessons",
             "start": 930,
             "end": 1050
@@ -123,6 +152,11 @@
             "kind": "lap",
             "start": 420,
             "end": 480
+          },
+          {
+            "kind": "lap",
+            "start": 420,
+            "end": 600
           },
           {
             "kind": "school",
@@ -148,6 +182,11 @@
             "kind": "family",
             "start": 1050,
             "end": 1170
+          },
+          {
+            "kind": "family",
+            "start": 1080,
+            "end": 1170
           }
         ],
         [
@@ -155,6 +194,11 @@
             "kind": "school",
             "start": 510,
             "end": 600
+          },
+          {
+            "kind": "lap",
+            "start": 540,
+            "end": 615
           },
           {
             "kind": "senior",
@@ -172,6 +216,16 @@
             "end": 900
           },
           {
+            "kind": "family",
+            "start": 930,
+            "end": 1050
+          },
+          {
+            "kind": "lap",
+            "start": 930,
+            "end": 1050
+          },
+          {
             "kind": "lessons",
             "start": 930,
             "end": 1050
@@ -187,6 +241,11 @@
             "kind": "lap",
             "start": 540,
             "end": 630
+          },
+          {
+            "kind": "lap",
+            "start": 540,
+            "end": 660
           },
           {
             "kind": "lessons",
@@ -276,23 +335,24 @@
       "lat": 37.713221,
       "lng": -122.4158,
       "phone": null,
-      "season": "Aug 18 – Dec 12",
+      "season": "Dec 15 – Jan 2",
       "desc": "The 10,000-square-foot Coffman Pool, originally built in 1957, was refreshed in 2008, and is located on Visitacion Avenue and Hahn Streets within Herz Playground at the southeastern entrance of McLaren Park. A hidden gem for city swimmers, Coffman offers a variety of swim programs for all ages, including recreational swim,…",
       "programs": [
         "lap",
         "family",
         "senior",
-        "lessons",
-        "adult_lessons",
         "parent_child",
         "exercise",
-        "school",
         "rental"
       ],
       "scheduleUrls": [
         {
           "label": "Coffman Pool Fall 2026 Aug18_Dec12",
           "url": "https://sfrecpark.org/DocumentCenter/View/29798"
+        },
+        {
+          "label": "Coffman Pool_WinterHolidays26_Dec15_Jan2 (1)",
+          "url": "https://sfrecpark.org/DocumentCenter/View/30658"
         }
       ],
       "sessions": [
@@ -357,18 +417,8 @@
             "end": 870
           },
           {
-            "kind": "school",
-            "start": 810,
-            "end": 870
-          },
-          {
-            "kind": "lessons",
+            "kind": "family",
             "start": 930,
-            "end": 1050
-          },
-          {
-            "kind": "adult_lessons",
-            "start": 1020,
             "end": 1050
           },
           {
@@ -436,13 +486,8 @@
             "end": 900
           },
           {
-            "kind": "lessons",
+            "kind": "family",
             "start": 930,
-            "end": 1050
-          },
-          {
-            "kind": "adult_lessons",
-            "start": 1020,
             "end": 1050
           },
           {
@@ -453,7 +498,7 @@
         ],
         [
           {
-            "kind": "lessons",
+            "kind": "family",
             "start": 540,
             "end": 660
           },
@@ -531,6 +576,25 @@
           "start": 540,
           "end": 840,
           "reason": "training"
+        },
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-24",
+          "start": 690,
+          "end": 780,
+          "reason": "training"
+        },
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25",
+          "reason": "holiday",
+          "name": "Christmas"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01",
+          "reason": "holiday",
+          "name": "New Year's Day"
         }
       ]
     },
@@ -541,33 +605,35 @@
       "lat": 37.750098,
       "lng": -122.412027,
       "phone": "(628) 652-7221",
-      "season": "Sep 8 – Dec 10",
+      "season": "Dec 13 – Dec 31",
       "desc": "Garfield Pool recently completed a renovation project that included a full overhaul of the existing pool building, and the demolition and replacement of the adjacent clubhouse building. The newly reconfigured recreation center includes a shared entry lobby to access the pool facility and clubhouse, a new multi-purpose courtyard,…",
       "programs": [
         "lap",
         "family",
         "senior",
-        "lessons",
         "exercise",
-        "school",
         "rental"
       ],
       "scheduleUrls": [
         {
           "label": "Garfield Pool_FALL 2026_Sept 8 to Dec 10",
           "url": "https://sfrecpark.org/DocumentCenter/View/29799"
+        },
+        {
+          "label": "GARFIELD POOL_WINTER HOLIDAY 26_ Dec13-Dec31",
+          "url": "https://sfrecpark.org/DocumentCenter/View/30659"
         }
       ],
       "sessions": [
         [
           {
-            "kind": "lap",
+            "kind": "family",
             "start": 510,
-            "end": 630
+            "end": 660
           },
           {
-            "kind": "lessons",
-            "start": 540,
+            "kind": "lap",
+            "start": 510,
             "end": 660
           },
           {
@@ -598,13 +664,13 @@
             "end": 525
           },
           {
-            "kind": "senior",
+            "kind": "exercise",
             "start": 540,
             "end": 645
           },
           {
-            "kind": "lessons",
-            "start": 570,
+            "kind": "senior",
+            "start": 540,
             "end": 645
           },
           {
@@ -620,17 +686,22 @@
           {
             "kind": "family",
             "start": 840,
-            "end": 945
+            "end": 930
           },
           {
             "kind": "lap",
             "start": 840,
-            "end": 945
+            "end": 930
           },
           {
-            "kind": "lessons",
-            "start": 960,
-            "end": 1035
+            "kind": "family",
+            "start": 945,
+            "end": 1020
+          },
+          {
+            "kind": "lap",
+            "start": 945,
+            "end": 1020
           },
           {
             "kind": "family",
@@ -685,9 +756,14 @@
             "end": 930
           },
           {
-            "kind": "lessons",
+            "kind": "family",
             "start": 945,
-            "end": 1050
+            "end": 1020
+          },
+          {
+            "kind": "lap",
+            "start": 945,
+            "end": 1020
           },
           {
             "kind": "rental",
@@ -729,17 +805,17 @@
           {
             "kind": "family",
             "start": 840,
-            "end": 945
+            "end": 930
           },
           {
-            "kind": "school",
-            "start": 840,
-            "end": 945
+            "kind": "family",
+            "start": 945,
+            "end": 1020
           },
           {
-            "kind": "lessons",
-            "start": 960,
-            "end": 1035
+            "kind": "lap",
+            "start": 945,
+            "end": 1020
           },
           {
             "kind": "family",
@@ -794,9 +870,14 @@
             "end": 930
           },
           {
-            "kind": "lessons",
+            "kind": "family",
             "start": 945,
-            "end": 1050
+            "end": 1020
+          },
+          {
+            "kind": "lap",
+            "start": 945,
+            "end": 1020
           },
           {
             "kind": "rental",
@@ -845,6 +926,35 @@
           "to": "2026-11-27",
           "reason": "holiday",
           "name": "Thanksgiving"
+        },
+        {
+          "from": "2026-12-13",
+          "to": "2026-12-13",
+          "start": 510,
+          "end": 660,
+          "reason": "training"
+        },
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-24",
+          "reason": null
+        },
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25",
+          "reason": "holiday",
+          "name": "Christmas"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2026-12-31",
+          "reason": null
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01",
+          "reason": "holiday",
+          "name": "New Year's Day"
         }
       ]
     },
@@ -855,12 +965,11 @@
       "lat": 37.784566,
       "lng": -122.435086,
       "phone": null,
-      "season": "Aug 18 – Dec 12",
+      "season": "Dec 15 – Jan 2",
       "desc": "Make a splash at Hamilton Pool, one of the city's most popular swimming destinations. Hamilton features a heated pool and not one, but two indoor water slides, the only ones in the city.",
       "programs": [
         "lap",
         "family",
-        "lessons",
         "parent_child",
         "exercise",
         "rental"
@@ -869,6 +978,10 @@
         {
           "label": "Hamilton Pool _ Fall 2026 _ August 18 to December 12",
           "url": "https://sfrecpark.org/DocumentCenter/View/29800"
+        },
+        {
+          "label": "HamiltonPool_WinterHoliday26_ Dec15toJan2",
+          "url": "https://sfrecpark.org/DocumentCenter/View/30660"
         }
       ],
       "sessions": [
@@ -896,19 +1009,14 @@
             "end": 900
           },
           {
-            "kind": "lap",
-            "start": 780,
-            "end": 900
-          },
-          {
-            "kind": "lessons",
-            "start": 930,
-            "end": 1080
-          },
-          {
             "kind": "rental",
             "start": 960,
             "end": 1080
+          },
+          {
+            "kind": "parent_child",
+            "start": 990,
+            "end": 1050
           },
           {
             "kind": "rental",
@@ -943,14 +1051,14 @@
             "end": 900
           },
           {
-            "kind": "lap",
-            "start": 780,
-            "end": 900
-          },
-          {
             "kind": "rental",
             "start": 960,
             "end": 1080
+          },
+          {
+            "kind": "parent_child",
+            "start": 990,
+            "end": 1050
           },
           {
             "kind": "lap",
@@ -995,14 +1103,14 @@
             "end": 900
           },
           {
-            "kind": "lessons",
-            "start": 930,
-            "end": 1080
-          },
-          {
             "kind": "rental",
             "start": 960,
             "end": 1080
+          },
+          {
+            "kind": "parent_child",
+            "start": 990,
+            "end": 1050
           },
           {
             "kind": "rental",
@@ -1056,16 +1164,11 @@
           {
             "kind": "lap",
             "start": 540,
-            "end": 630
+            "end": 720
           },
           {
-            "kind": "lessons",
+            "kind": "parent_child",
             "start": 540,
-            "end": 630
-          },
-          {
-            "kind": "lessons",
-            "start": 630,
             "end": 720
           },
           {
@@ -1143,6 +1246,28 @@
           "start": 510,
           "end": 750,
           "reason": "training"
+        },
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-24",
+          "reason": null
+        },
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25",
+          "reason": "holiday",
+          "name": "Christmas"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2026-12-31",
+          "reason": null
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01",
+          "reason": "holiday",
+          "name": "New Year's Day"
         }
       ]
     },
@@ -1153,21 +1278,23 @@
       "lat": 37.725545,
       "lng": -122.393722,
       "phone": "(415) 288-2807",
-      "season": "Sep 29 – Dec 12",
+      "season": "Dec 15 – Jan 2",
       "desc": "Another hidden pool gem, MLK Pool features a 25-yard x 25-meter pool and a separate wading pool for tots.",
       "programs": [
         "lap",
         "family",
         "senior",
-        "lessons",
         "exercise",
-        "rental",
-        "other"
+        "rental"
       ],
       "scheduleUrls": [
         {
           "label": "MLK Pool_Fall2026_pt2_Sep29_Dec 12",
           "url": "https://sfrecpark.org/DocumentCenter/View/30210"
+        },
+        {
+          "label": "MLK Pool_WinterHoliday26_Dec15_Jan2",
+          "url": "https://sfrecpark.org/DocumentCenter/View/30670"
         }
       ],
       "sessions": [
@@ -1200,16 +1327,14 @@
             "end": 930
           },
           {
-            "kind": "other",
-            "label": "Bayview Safety Swim",
+            "kind": "family",
             "start": 930,
-            "end": 1080
+            "end": 1050
           },
           {
-            "kind": "other",
-            "label": "& Splash (10)",
+            "kind": "lap",
             "start": 930,
-            "end": 1080
+            "end": 1050
           },
           {
             "kind": "exercise",
@@ -1239,11 +1364,6 @@
             "end": 630
           },
           {
-            "kind": "lessons",
-            "start": 630,
-            "end": 750
-          },
-          {
             "kind": "family",
             "start": 750,
             "end": 930
@@ -1254,16 +1374,14 @@
             "end": 930
           },
           {
-            "kind": "other",
-            "label": "Bayview Safety Swim",
+            "kind": "family",
             "start": 930,
-            "end": 1080
+            "end": 1050
           },
           {
-            "kind": "other",
-            "label": "& Splash (10)",
+            "kind": "lap",
             "start": 930,
-            "end": 1080
+            "end": 1050
           },
           {
             "kind": "rental",
@@ -1298,16 +1416,14 @@
             "end": 930
           },
           {
-            "kind": "other",
-            "label": "Bayview Safety Swim",
+            "kind": "family",
             "start": 930,
-            "end": 1080
+            "end": 1050
           },
           {
-            "kind": "other",
-            "label": "& Splash (10)",
+            "kind": "lap",
             "start": 930,
-            "end": 1080
+            "end": 1050
           },
           {
             "kind": "exercise",
@@ -1337,11 +1453,6 @@
             "end": 630
           },
           {
-            "kind": "lessons",
-            "start": 630,
-            "end": 750
-          },
-          {
             "kind": "family",
             "start": 750,
             "end": 930
@@ -1352,16 +1463,14 @@
             "end": 930
           },
           {
-            "kind": "other",
-            "label": "Bayview Safety Swim",
+            "kind": "family",
             "start": 930,
-            "end": 1080
+            "end": 1050
           },
           {
-            "kind": "other",
-            "label": "& Splash (10)",
+            "kind": "lap",
             "start": 930,
-            "end": 1080
+            "end": 1050
           },
           {
             "kind": "rental",
@@ -1374,11 +1483,6 @@
             "kind": "lap",
             "start": 420,
             "end": 510
-          },
-          {
-            "kind": "lessons",
-            "start": 540,
-            "end": 720
           },
           {
             "kind": "rental",
@@ -1424,6 +1528,34 @@
           "from": "2026-12-12",
           "to": "2026-12-12",
           "reason": "training"
+        },
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-24",
+          "start": 720,
+          "end": 870,
+          "reason": "holiday"
+        },
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25",
+          "start": 720,
+          "end": 870,
+          "reason": "holiday"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2026-12-31",
+          "start": 1080,
+          "end": 1140,
+          "reason": null
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01",
+          "start": 720,
+          "end": 870,
+          "reason": "holiday"
         }
       ]
     },
@@ -1475,6 +1607,14 @@
         {
           "label": "NB Pool_Fall2026_Sept1_Dec12_ WARM POOL (1)",
           "url": "https://sfrecpark.org/DocumentCenter/View/29954"
+        },
+        {
+          "label": "NB Pool_WINTERHOLIDAY26_DEC15_JAN2_ COOL POOL",
+          "url": "https://sfrecpark.org/DocumentCenter/View/30661"
+        },
+        {
+          "label": "NB Pool_WinterHoliday26_Dec15_Jan2_ WARM POOL",
+          "url": "https://sfrecpark.org/DocumentCenter/View/30662"
         }
       ],
       "sessions": [
@@ -1500,6 +1640,18 @@
             "pool": "warm"
           },
           {
+            "kind": "lap",
+            "start": 615,
+            "end": 720,
+            "pool": "cool"
+          },
+          {
+            "kind": "family",
+            "start": 630,
+            "end": 720,
+            "pool": "warm"
+          },
+          {
             "kind": "school",
             "start": 630,
             "end": 690,
@@ -1522,6 +1674,12 @@
             "start": 750,
             "end": 900,
             "pool": "cool"
+          },
+          {
+            "kind": "lap",
+            "start": 750,
+            "end": 900,
+            "pool": "warm"
           },
           {
             "kind": "family",
@@ -1556,6 +1714,18 @@
             "pool": "warm"
           },
           {
+            "kind": "family",
+            "start": 630,
+            "end": 690,
+            "pool": "warm"
+          },
+          {
+            "kind": "lap",
+            "start": 630,
+            "end": 690,
+            "pool": "cool"
+          },
+          {
             "kind": "school",
             "start": 630,
             "end": 690,
@@ -1581,9 +1751,27 @@
           },
           {
             "kind": "lap",
+            "start": 705,
+            "end": 930,
+            "pool": "cool"
+          },
+          {
+            "kind": "lap",
             "start": 770,
             "end": 915,
             "pool": "warm"
+          },
+          {
+            "kind": "lap",
+            "start": 770,
+            "end": 930,
+            "pool": "warm"
+          },
+          {
+            "kind": "lap",
+            "start": 930,
+            "end": 1110,
+            "pool": "cool"
           },
           {
             "kind": "lessons",
@@ -1595,6 +1783,12 @@
             "kind": "lessons",
             "start": 945,
             "end": 975,
+            "pool": "warm"
+          },
+          {
+            "kind": "family",
+            "start": 960,
+            "end": 1110,
             "pool": "warm"
           },
           {
@@ -1660,6 +1854,18 @@
             "pool": "warm"
           },
           {
+            "kind": "lap",
+            "start": 855,
+            "end": 930,
+            "pool": "cool"
+          },
+          {
+            "kind": "lap",
+            "start": 855,
+            "end": 930,
+            "pool": "warm"
+          },
+          {
             "kind": "adult_lessons",
             "start": 920,
             "end": 950,
@@ -1669,6 +1875,18 @@
             "kind": "adult_lessons",
             "start": 920,
             "end": 950,
+            "pool": "warm"
+          },
+          {
+            "kind": "lap",
+            "start": 930,
+            "end": 1110,
+            "pool": "cool"
+          },
+          {
+            "kind": "family",
+            "start": 945,
+            "end": 1050,
             "pool": "warm"
           },
           {
@@ -1735,9 +1953,27 @@
           },
           {
             "kind": "lap",
+            "start": 705,
+            "end": 930,
+            "pool": "cool"
+          },
+          {
+            "kind": "lap",
             "start": 770,
             "end": 915,
             "pool": "warm"
+          },
+          {
+            "kind": "lap",
+            "start": 770,
+            "end": 930,
+            "pool": "warm"
+          },
+          {
+            "kind": "lap",
+            "start": 930,
+            "end": 1170,
+            "pool": "cool"
           },
           {
             "kind": "lessons",
@@ -1749,6 +1985,12 @@
             "kind": "lessons",
             "start": 945,
             "end": 975,
+            "pool": "warm"
+          },
+          {
+            "kind": "family",
+            "start": 960,
+            "end": 1140,
             "pool": "warm"
           },
           {
@@ -1771,6 +2013,18 @@
           }
         ],
         [
+          {
+            "kind": "family",
+            "start": 540,
+            "end": 660,
+            "pool": "warm"
+          },
+          {
+            "kind": "lap",
+            "start": 540,
+            "end": 660,
+            "pool": "cool"
+          },
           {
             "kind": "lessons",
             "start": 540,
@@ -1820,6 +2074,12 @@
             "pool": "warm"
           },
           {
+            "kind": "lap",
+            "start": 825,
+            "end": 1020,
+            "pool": "cool"
+          },
+          {
             "kind": "family",
             "start": 930,
             "end": 1020,
@@ -1864,6 +2124,28 @@
           "start": 540,
           "end": 720,
           "reason": "training"
+        },
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-24",
+          "reason": null
+        },
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25",
+          "reason": "holiday",
+          "name": "Christmas"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2026-12-31",
+          "reason": null
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01",
+          "reason": "holiday",
+          "name": "New Year's Day"
         }
       ]
     },
@@ -1889,6 +2171,10 @@
         {
           "label": "RossiPool_Fall2026_Aug16toDec10",
           "url": "https://sfrecpark.org/DocumentCenter/View/29804"
+        },
+        {
+          "label": "Rossi_WinterHoliday26_Dec13-31",
+          "url": "https://sfrecpark.org/DocumentCenter/View/30663"
         }
       ],
       "sessions": [
@@ -1897,6 +2183,11 @@
             "kind": "lap",
             "start": 450,
             "end": 510
+          },
+          {
+            "kind": "lap",
+            "start": 450,
+            "end": 570
           },
           {
             "kind": "lessons",
@@ -1932,6 +2223,16 @@
           },
           {
             "kind": "adult_lessons",
+            "start": 615,
+            "end": 690
+          },
+          {
+            "kind": "family",
+            "start": 615,
+            "end": 690
+          },
+          {
+            "kind": "lap",
             "start": 615,
             "end": 690
           },
@@ -2023,6 +2324,11 @@
             "kind": "lap",
             "start": 840,
             "end": 930
+          },
+          {
+            "kind": "lap",
+            "start": 960,
+            "end": 1080
           },
           {
             "kind": "lessons",
@@ -2141,26 +2447,19 @@
       "lat": 37.737803,
       "lng": -122.475897,
       "phone": null,
-      "season": "Aug 29 – Dec 12",
+      "season": "Dec 5 – Jan 2",
       "desc": "A neighborhood favorite, Sava Pool reopened in 2009 after a $17 million renovation. It features a 25-yard, eight-lane multi-purpose pool that accommodates recreation, lap and competitive swimming. The unique design of the building maximizes the use of natural lighting and ventilation with rooftop monitors and a south facing window…",
       "programs": [
         "lap",
         "family",
         "senior",
-        "lessons",
-        "adult_lessons",
         "special_olympics",
-        "school",
         "rental"
       ],
       "scheduleUrls": [
         {
-          "label": "Sava_Pool_Fall2_2026___Aug29toDec12",
-          "url": "https://sfrecpark.org/DocumentCenter/View/30037"
-        },
-        {
-          "label": "Sava_Pool_Fall3_2026_November3toDec1 (2)",
-          "url": "https://sfrecpark.org/DocumentCenter/View/30374"
+          "label": "Sava_Pool_WinterHoliday26_Dec5-Jan2 (1)",
+          "url": "https://sfrecpark.org/DocumentCenter/View/30664"
         }
       ],
       "sessions": [
@@ -2168,7 +2467,7 @@
         [],
         [
           {
-            "kind": "school",
+            "kind": "lap",
             "start": 450,
             "end": 540
           },
@@ -2217,22 +2516,12 @@
           {
             "kind": "family",
             "start": 870,
-            "end": 930
+            "end": 1050
           },
           {
             "kind": "lap",
             "start": 870,
-            "end": 930
-          },
-          {
-            "kind": "lessons",
-            "start": 960,
             "end": 1050
-          },
-          {
-            "kind": "adult_lessons",
-            "start": 1050,
-            "end": 1080
           },
           {
             "kind": "rental",
@@ -2247,7 +2536,7 @@
         ],
         [
           {
-            "kind": "school",
+            "kind": "lap",
             "start": 450,
             "end": 570
           },
@@ -2284,34 +2573,29 @@
             "end": 690
           },
           {
-            "kind": "lessons",
-            "start": 690,
-            "end": 720
-          },
-          {
             "kind": "lap",
             "start": 720,
-            "end": 930
-          },
-          {
-            "kind": "lessons",
-            "start": 960,
-            "end": 1050
+            "end": 900
           },
           {
             "kind": "family",
-            "start": 1080,
+            "start": 930,
+            "end": 1020
+          },
+          {
+            "kind": "lap",
+            "start": 930,
+            "end": 1020
+          },
+          {
+            "kind": "family",
+            "start": 1050,
             "end": 1170
           }
         ],
         [
           {
             "kind": "lap",
-            "start": 540,
-            "end": 660
-          },
-          {
-            "kind": "lessons",
             "start": 540,
             "end": 660
           },
@@ -2334,60 +2618,26 @@
       ],
       "closures": [
         {
-          "from": "2026-09-07",
-          "to": "2026-09-07",
+          "from": "2026-12-24",
+          "to": "2026-12-24",
+          "reason": null
+        },
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25",
           "reason": "holiday",
-          "name": "Labor Day"
+          "name": "Christmas"
         },
         {
-          "from": "2026-09-24",
-          "to": "2026-09-24",
-          "start": 720,
-          "end": 840,
-          "reason": "training"
+          "from": "2026-12-31",
+          "to": "2026-12-31",
+          "reason": null
         },
         {
-          "from": "2026-10-12",
-          "to": "2026-10-12",
+          "from": "2027-01-01",
+          "to": "2027-01-01",
           "reason": "holiday",
-          "name": "Indigenous Peoples' Day"
-        },
-        {
-          "from": "2026-10-22",
-          "to": "2026-10-22",
-          "start": 720,
-          "end": 840,
-          "reason": "training"
-        },
-        {
-          "from": "2026-11-11",
-          "to": "2026-11-11",
-          "reason": "holiday",
-          "name": "Veterans Day"
-        },
-        {
-          "from": "2026-11-26",
-          "to": "2026-11-26",
-          "reason": "holiday",
-          "name": "Thanksgiving"
-        },
-        {
-          "from": "2026-11-27",
-          "to": "2026-11-27",
-          "reason": "holiday",
-          "name": "Thanksgiving"
-        },
-        {
-          "from": "2026-12-01",
-          "to": "2026-12-19",
-          "reason": "maintenance"
-        },
-        {
-          "from": "2026-12-22",
-          "to": "2026-12-22",
-          "start": 540,
-          "end": 660,
-          "reason": "training"
+          "name": "New Year's Day"
         }
       ]
     }
@@ -2499,5 +2749,5 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-09T22:08:11.550Z"
+  "fetchedAt": "2026-12-15T11:51:02.810Z"
 }
