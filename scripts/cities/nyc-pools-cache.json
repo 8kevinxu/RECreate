@@ -4270,6 +4270,7 @@
       "desc": "Intermediate pool · 66' x 26' x 8'",
       "season": "Year-round (recreation center members)",
       "seasonal": false,
+      "notice": "In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve. In observance of Christmas Day, all recreation centers will be closed on Friday, December 25, 2026. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 24, 2026 for Christmas Eve.",
       "programs": [
         "lap",
         "other",
@@ -4595,6 +4596,7 @@
       "desc": "Intermediate pool · 75' x 43' x 10'",
       "season": "Year-round (recreation center members)",
       "seasonal": false,
+      "notice": "In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve. In observance of Christmas Day, all recreation centers will be closed on Friday, December 25, 2026. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 24, 2026 for Christmas Eve.",
       "programs": [
         "lap",
         "family",
@@ -5019,6 +5021,7 @@
       "desc": "Intermediate pool · 60' x 35' x 8'",
       "season": "Year-round (recreation center members)",
       "seasonal": false,
+      "notice": "In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve. In observance of Christmas Day, all recreation centers will be closed on Friday, December 25, 2026. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 24, 2026 for Christmas Eve.",
       "programs": [
         "lap",
         "other",
@@ -5395,6 +5398,7 @@
       "desc": "Intermediate pool · 54' x 50' x 12'",
       "season": "Year-round (recreation center members)",
       "seasonal": false,
+      "notice": "In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve. In observance of Christmas Day, all recreation centers will be closed on Friday, December 25, 2026. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 24, 2026 for Christmas Eve.",
       "programs": [
         "lap",
         "family",
@@ -7061,5 +7065,5 @@
     "checked": "2026-12-15",
     "source": "https://www.nycgovparks.org/facilities/outdoor-pools"
   },
-  "fetchedAt": "2026-12-15T05:49:46.744Z"
+  "fetchedAt": "2026-12-15T18:58:00.974Z"
 }
