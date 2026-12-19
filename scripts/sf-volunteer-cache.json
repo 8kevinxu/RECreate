@@ -64,7 +64,7 @@
       "cost": "Free",
       "ages": "",
       "minAge": 0,
-      "spots": 13,
+      "spots": 12,
       "unlimited": false,
       "start": "2026-12-19",
       "end": "2027-05-15",
@@ -794,5 +794,5 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     }
   ],
-  "fetchedAt": "2026-12-19T03:52:43.826Z"
+  "fetchedAt": "2026-12-19T11:30:44.728Z"
 }
