@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "id": "vol-a07Pi00003zjg0EIAQ",
-      "source": "sfrpd-volunteer",
-      "name": "White Crowned Sparrow Habitat Restoration at the Bison Paddock",
-      "category": "philanthropy",
-      "tags": [
-        "nature"
-      ],
-      "location": "GGP Sec 5 Bison Paddock",
-      "when": "Sat · 9:00 AM - 12:00 PM",
-      "dropIn": false,
-      "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": 20,
-      "unlimited": false,
-      "start": "2026-12-19",
-      "end": "2027-05-15",
-      "instructor": "Golden Gate Bird Alliance",
-      "activity": "Habitat Restoration",
-      "desc": "Volunteer with the Golden Gate Bird Alliance at the Bison Paddock of Golden Gate Park and help to restore the habitat of the White-crowned sparrow. Lend a hand with weeding and tending a garden of native plants that comprise a critical nesting and feeding area for this sparrow. Please wear appropriate attire: closed-toe shoes, long pants and layers of clothing.\n\nMeet at the middle of the Bison Paddock fence located on John F Kennedy Drive between 36th Avenue and Chain of Lakes Drive East.",
-      "lat": 37.7702,
-      "lng": -122.4917,
-      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
-    },
-    {
       "id": "vol-a074U00001AcPv7QAF",
       "source": "sfrpd-volunteer",
       "name": "Buena Vista Neighborhood Association Volunteer Workparty",
@@ -48,6 +23,31 @@
       "desc": "Join the SFRPD gardeners and the Buena Vista Neighborhood Association in a monthly volunteer workparty focused on planting, gardening and maintenance projects throughout the park. Please wear closed-toed shoes and dress in layers. Event takes place rain or shine. Meet at the children's playground at Buena Vista West and Waller St.\n\nMeet: at the Children's Playground at Buena Vista West and Waller St",
       "lat": 37.769496,
       "lng": -122.439376,
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
+      "id": "vol-a07Pi00003zjg0EIAQ",
+      "source": "sfrpd-volunteer",
+      "name": "White Crowned Sparrow Habitat Restoration at the Bison Paddock",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "GGP Sec 5 Bison Paddock",
+      "when": "Sat · 9:00 AM - 12:00 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 20,
+      "unlimited": false,
+      "start": "2026-12-19",
+      "end": "2027-05-15",
+      "instructor": "Golden Gate Bird Alliance",
+      "activity": "Habitat Restoration",
+      "desc": "Volunteer with the Golden Gate Bird Alliance at the Bison Paddock of Golden Gate Park and help to restore the habitat of the White-crowned sparrow. Lend a hand with weeding and tending a garden of native plants that comprise a critical nesting and feeding area for this sparrow. Please wear appropriate attire: closed-toe shoes, long pants and layers of clothing.\n\nMeet at the middle of the Bison Paddock fence located on John F Kennedy Drive between 36th Avenue and Chain of Lakes Drive East.",
+      "lat": 37.7702,
+      "lng": -122.4917,
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
@@ -294,31 +294,6 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
-      "id": "vol-a07Pi00003zJ3cYIAS",
-      "source": "sfrpd-volunteer",
-      "name": "Palou Phelps Park Volunteer Workparty",
-      "category": "philanthropy",
-      "tags": [
-        "nature"
-      ],
-      "location": "Palou & Phelps Park",
-      "when": "Sat · 10:00 AM - 12:00 PM",
-      "dropIn": false,
-      "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": 12,
-      "unlimited": false,
-      "start": "2027-01-02",
-      "end": "2027-06-05",
-      "instructor": "Friends of Palou Phelps",
-      "activity": "Habitat Restoration",
-      "desc": "Join the SFRPD gardeners in a recurring habitat restoration volunteer project at Palou Phelps Park. Volunteer tasks include litter pick-up, weeding, mulching, habitat restoration and occasional planting. Please wear closed-toed shoes, long pants and layers. The event will occur rain or shine.\n\nMeet on Palou Ave at the intersection with Phelps St",
-      "lat": 37.73395,
-      "lng": -122.38995,
-      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
-    },
-    {
       "id": "vol-a074U00001UJGuJQAX",
       "source": "sfrpd-volunteer",
       "name": "Tree Fern Dell Volunteer Workparty",
@@ -388,6 +363,32 @@
       "desc": "Join us for volunteering at the Golden Gate Park Rhododendron Dell every 1st and 3rd Wednesday of the month! Come spend the morning with some light weeding, mulching, or pruning.",
       "lat": 37.7699,
       "lng": -122.46429,
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
+      "id": "vol-a074U00001JqWRvQAN",
+      "source": "sfrpd-volunteer",
+      "name": "CNPS Mt Davidson- Memorial Cross",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "Mt. Davidson Park",
+      "when": "Wed · 12:00 PM - 2:30 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 15,
+      "unlimited": false,
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "oneDay": true,
+      "instructor": "California Native Plant Society",
+      "activity": "Habitat Restoration",
+      "desc": "Join SF Recreation and Parks’ Natural Resources Division and the California Native Plant Society for their weekly Wednesday habitat restoration project. Mount Davidson is the highest peak in San Francisco offering spectacular views of San Francisco’s skyline, bay, and the surrounding coastal mountains. This park offers habitat for numerous resident and migratory birds, butterflies, and insects - awe inspiring all year. Please wear closed-toed shoes and dress in appropriate clothing for physical work. Everyone 14 years old and older is invited; anyone under 14 yo must be accompanied by a guardian. Tools and gloves will be provided. Please be punctual. \n\nMeet at the memorial Cross atop Mount Davidson",
+      "lat": 37.7383,
+      "lng": -122.45437,
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
@@ -516,6 +517,32 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
+      "id": "vol-a074U00001PQCT5QAP",
+      "source": "sfrpd-volunteer",
+      "name": "CNPS  Glen Canyon",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "Glen Canyon Park",
+      "when": "Wed · 12:00 PM - 2:30 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 15,
+      "unlimited": false,
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "oneDay": true,
+      "instructor": "California Native Plant Society",
+      "activity": "Habitat Restoration",
+      "desc": "Join SF Recreation and Parks’ Natural Resources Division and the California Native Plant Society for their weekly Wednesday habitat restoration project. Mount Davidson is the highest peak in San Francisco offering spectacular views of San Francisco’s skyline, bay, and the surrounding coastal mountains. This park offers habitat for numerous resident and migratory birds, butterflies, and insects - awe inspiring all year. Please wear closed-toed shoes and dress in appropriate clothing for physical work. Everyone 14 years old and older is invited; anyone under 14 yo must be accompanied by a guardian. Tools and gloves will be provided. Please be punctual. \n\n \n\nMeet at the end of Alms Road across from Glenridge Cooperative Nursery School",
+      "lat": 37.735996,
+      "lng": -122.440573,
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
       "id": "vol-a074U00001Aed5KQAR",
       "source": "sfrpd-volunteer",
       "name": "Mountain Lake Park Volunteer Workparty",
@@ -541,6 +568,32 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
+      "id": "vol-a074U00001JrakDQAR",
+      "source": "sfrpd-volunteer",
+      "name": "CNPS Bernal Heights Volunteer Workparty",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "Bernal Heights Park",
+      "when": "Wed · 12:00 PM - 2:30 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 15,
+      "unlimited": false,
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "oneDay": true,
+      "instructor": "California Native Plant Society",
+      "activity": "Habitat Restoration",
+      "desc": "Join the SF Recreation and Parks Department Natural Resources Division, and the California Native Plant Society for their weekly Wednesday habitat restoration project. Help restore grassland habitat in this spectacular park that harbors beautiful plant species including shooting stars (Primula clevlandii), star lily (Toxicoscordion fremontii) and Johnny Jump Ups (Viola pedunculata). Please wear closed-toed shoes and dress in appropriate clothing for physical work. Everyone 14 years old and older is invited; anyone under 14 yo must be accompanied by a guardian. Tools and gloves will be provided. Please be punctual. \n\nMeet at the yellow gate at Bernal Heights Blvd. and Anderson St.",
+      "lat": 37.738253,
+      "lng": -122.416348,
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
       "id": "vol-a07Pi000056anEwIAI",
       "source": "sfrpd-volunteer",
       "name": "Golden Gate Park Rose Garden Workparty",
@@ -562,31 +615,6 @@
       "desc": "Join us for volunteering at the Golden Gate Park Rose Garden every 4th Saturday of the month! Come spend the morning helping care for the roses, beautifying the garden, and connecting with your community. Whether you’re a seasoned gardener or just want to lend a hand, all are welcome. Things can get thorny, so wear a long sleeve or a sweatshirt for your protection.",
       "lat": 37.77179,
       "lng": -122.47016,
-      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
-    },
-    {
-      "id": "vol-a074U00001AcPxiQAF",
-      "source": "sfrpd-volunteer",
-      "name": "Alvord Lake Volunteer Project",
-      "category": "philanthropy",
-      "tags": [
-        "nature"
-      ],
-      "location": "GGP Sec 1 Alvord Lake",
-      "when": "Sat · 10:00 AM - 12:00 PM",
-      "dropIn": false,
-      "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": 12,
-      "unlimited": false,
-      "start": "2027-01-23",
-      "end": "2027-05-22",
-      "instructor": "Alvord Lake Task Force",
-      "activity": "Habitat Restoration",
-      "desc": "Join the RPD gardeners and the Alvord Lake Task Force to beautify the eastern entrance of Golden Gate Park. A wide range of gardening tasks is available. Please wear closed-toed shoes, long pants and layers. The event will occur rain or shine. All supplies, tools, and gloves are provided by RPD. Meet at the Haight and Stanyan entrance to Golden Gate Park.\n\nMeet: at the Haight and Stanyan entrance to Golden Gate Park",
-      "lat": 37.77035,
-      "lng": -122.45443,
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
@@ -615,6 +643,57 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
+      "id": "vol-a074U00001AcPxiQAF",
+      "source": "sfrpd-volunteer",
+      "name": "Alvord Lake Volunteer Project",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "GGP Sec 1 Alvord Lake",
+      "when": "Sat · 10:00 AM - 12:00 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 12,
+      "unlimited": false,
+      "start": "2027-01-23",
+      "end": "2027-05-22",
+      "instructor": "Alvord Lake Task Force",
+      "activity": "Habitat Restoration",
+      "desc": "Join the RPD gardeners and the Alvord Lake Task Force to beautify the eastern entrance of Golden Gate Park. A wide range of gardening tasks is available. Please wear closed-toed shoes, long pants and layers. The event will occur rain or shine. All supplies, tools, and gloves are provided by RPD. Meet at the Haight and Stanyan entrance to Golden Gate Park.\n\nMeet: at the Haight and Stanyan entrance to Golden Gate Park",
+      "lat": 37.77035,
+      "lng": -122.45443,
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
+      "id": "vol-a074U00001JrHLLQA3",
+      "source": "sfrpd-volunteer",
+      "name": "CNPS Balboa Natural Area",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "Balboa Natural Area",
+      "when": "Wed · 12:00 PM - 2:30 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 15,
+      "unlimited": false,
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "oneDay": true,
+      "instructor": "California Native Plant Society",
+      "activity": "Habitat Restoration",
+      "desc": "Join SF Recreation and Parks’ Natural Resources Division and the California Native Plant Society for their weekly Wednesday habitat restoration project. The Balboa Natural Area is one of only a few foredune communities in San Francisco and the only one within the Natural Areas System. Please wear closed-toed shoes and dress in appropriate clothing for physical work. Everyone 14 years old and older is invited; anyone under 14 yo must be accompanied by a guardian. Tools and gloves will be provided. Please be punctual. \n\nMeet at the northernmost boardwalk entrance.",
+      "lat": 37.72165,
+      "lng": -122.4593,
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
       "id": "vol-a07Pi00003RhgW4IAJ",
       "source": "sfrpd-volunteer",
       "name": "Heron's Head Park Volunteer Workparty 4th Thursday",
@@ -637,6 +716,31 @@
       "desc": "Join the San Francisco Recreation and Parks Department, the Port of San Francisco and Literacy for Environmental Justice [LEJ] on the 4th Thursday of the month in the stewardship of Heron's Head Park. Heron's Head Park is home to over 100 species of birds and an off-the grid sustainable learning center. LEJ is a Bay View Hunter's Point environmental justice non-profit focusing on workforce development for local youth, providing free outdoor education for K-12 public schools, and land stewardship in their urban community Volunteer tasks include non-native invasive plant removal, horticultural maintenance, watering and planting (seasonally). No experience necessary.\n\nAll tools and materials provided.  Please wear close-toe shoes, long pants, long-sleeve shirts and bring a water bottle and sun hat. Minimum volunteer age of 6 years old. Children under 12 years old must be accompanied by an adult chaperone. \n\nIf you are a teacher interested in organizing a volunteer workparty for your school group, please submit your request by completing the Group Project Request Form: https://sfrpd.my.salesforce-sites.com/CaseIntakeForm. Alternatively, you may contact the RPD Volunteer Services Office by email at recparkvolunteer@sfgov.org.\n\nMeet at the entrance front porch of the EcoCenter",
       "lat": 37.73832,
       "lng": -122.37481,
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
+      "id": "vol-a07Pi00003zJ3cYIAS",
+      "source": "sfrpd-volunteer",
+      "name": "Palou Phelps Park Volunteer Workparty",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "Palou & Phelps Park",
+      "when": "Sat · 10:00 AM - 12:00 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 12,
+      "unlimited": false,
+      "start": "2027-02-06",
+      "end": "2027-06-05",
+      "instructor": "Friends of Palou Phelps",
+      "activity": "Habitat Restoration",
+      "desc": "Join the SFRPD gardeners in a recurring habitat restoration volunteer project at Palou Phelps Park. Volunteer tasks include litter pick-up, weeding, mulching, habitat restoration and occasional planting. Please wear closed-toed shoes, long pants and layers. The event will occur rain or shine.\n\nMeet on Palou Ave at the intersection with Phelps St",
+      "lat": 37.73395,
+      "lng": -122.38995,
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
@@ -690,5 +794,5 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     }
   ],
-  "fetchedAt": "2026-12-18T21:36:37.451Z"
+  "fetchedAt": "2026-12-19T03:52:43.826Z"
 }
