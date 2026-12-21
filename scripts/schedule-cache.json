@@ -147,7 +147,7 @@
       ]
     },
     "season": "Mission Rec Center Fall Schedule",
-    "scrapedAt": "2026-12-15T11:47:25.221Z"
+    "scrapedAt": "2026-12-21T22:19:56.052Z"
   },
   "Moscone-Rec-Center-101": {
     "dropins": {
@@ -257,7 +257,7 @@
       ]
     },
     "season": "Moscone Rec Center Fall Schedule",
-    "scrapedAt": "2026-12-15T11:47:25.734Z"
+    "scrapedAt": "2026-12-21T22:19:56.625Z"
   },
   "St-Marys-Rec-Center-109": {
     "dropins": {
@@ -342,7 +342,7 @@
       ]
     },
     "season": "St. Mary's Rec Center Summer Schedule",
-    "scrapedAt": "2026-12-15T11:47:26.207Z"
+    "scrapedAt": "2026-12-21T22:19:57.235Z"
   },
   "Upper-Noe-Rec-Center-112": {
     "dropins": {
@@ -465,7 +465,7 @@
       ]
     },
     "season": "Upper Noe Rec Center Fall Schedule",
-    "scrapedAt": "2026-12-15T11:47:26.709Z"
+    "scrapedAt": "2026-12-21T22:19:57.868Z"
   },
   "Hamilton-Rec-Center-93": {
     "dropins": {
@@ -590,7 +590,7 @@
       ]
     },
     "season": "Hamilton Rec Center Fall Schedule",
-    "scrapedAt": "2026-12-15T11:47:27.202Z"
+    "scrapedAt": "2026-12-21T22:19:58.725Z"
   },
   "Eureka-Valley-Rec-Center-86": {
     "dropins": {
@@ -695,7 +695,7 @@
       ]
     },
     "season": "Eureka Valley Rec Center Fall Schedule",
-    "scrapedAt": "2026-12-15T11:47:27.676Z"
+    "scrapedAt": "2026-12-21T22:19:59.295Z"
   },
   "Richmond-Rec-Center-105": {
     "dropins": {
@@ -833,7 +833,7 @@
       ]
     },
     "season": "Richmond Rec Center Fall Schedule",
-    "scrapedAt": "2026-12-15T11:47:28.684Z"
+    "scrapedAt": "2026-12-21T22:20:00.537Z"
   },
   "Sunset-Rec-Center-110": {
     "dropins": {
@@ -953,7 +953,7 @@
       ]
     },
     "season": "Sunset Rec Center Fall Schedule",
-    "scrapedAt": "2026-12-15T11:47:29.243Z"
+    "scrapedAt": "2026-12-21T22:20:02.766Z"
   },
   "Palega-Rec-Center-103": {
     "dropins": {
@@ -1094,7 +1094,7 @@
       ]
     },
     "season": "Palega Rec Center Fall Schedule",
-    "scrapedAt": "2026-12-15T11:47:29.716Z"
+    "scrapedAt": "2026-12-21T22:20:05.848Z"
   },
   "Joseph-Lee-Rec-Center-95": {
     "dropins": {
@@ -1199,7 +1199,7 @@
       ]
     },
     "season": "Joseph Lee Rec Center Fall Schedule",
-    "scrapedAt": "2026-12-15T11:47:30.211Z"
+    "scrapedAt": "2026-12-21T22:20:09.109Z"
   },
   "Minnie-Love-Ward-Rec-Center-97": {
     "dropins": {
@@ -1344,7 +1344,7 @@
       ]
     },
     "season": "Minnie & Lovie Ward Rec Center Fall Schedule",
-    "scrapedAt": "2026-12-15T11:47:30.675Z"
+    "scrapedAt": "2026-12-21T22:20:15.573Z"
   },
   "Bernal-Heights-Rec-Center-83": {
     "dropins": {
@@ -1410,7 +1410,7 @@
       ]
     },
     "season": "Bernal Heights Rec Center Fall Schedule",
-    "scrapedAt": "2026-12-15T11:47:31.116Z"
+    "scrapedAt": "2026-12-21T22:20:26.927Z"
   },
   "Betty-Ann-Ong-Recreation-Center-84": {
     "dropins": {
@@ -1565,7 +1565,7 @@
       ]
     },
     "season": "Betty Ann Ong Chinese Rec Center Fall Schedule",
-    "scrapedAt": "2026-12-15T11:47:31.561Z"
+    "scrapedAt": "2026-12-21T22:20:32.998Z"
   },
   "Glen-Canyon-Park-Recreation-Center-89": {
     "dropins": {
@@ -1725,7 +1725,7 @@
       ]
     },
     "season": "Glen Canyon Rec Center Fall Schedule",
-    "scrapedAt": "2026-12-15T11:47:32.478Z"
+    "scrapedAt": "2026-12-21T22:20:35.545Z"
   },
   "Herz-Recreation-Center-471": {
     "dropins": {
@@ -1810,7 +1810,7 @@
       ]
     },
     "season": "Herz Rec Center Fall Schedule",
-    "scrapedAt": "2026-12-15T11:47:32.892Z"
+    "scrapedAt": "2026-12-21T22:20:36.239Z"
   },
   "Potrero-Hill-Rec-Center-275": {
     "dropins": {
@@ -1906,7 +1906,7 @@
       ]
     },
     "season": "Potrero Hill Rec Center Fall Schedule",
-    "scrapedAt": "2026-12-15T11:47:33.358Z"
+    "scrapedAt": "2026-12-21T22:20:37.080Z"
   },
   "Gene-Friend-Rec-Center-88": {
     "dropins": {
@@ -2020,7 +2020,7 @@
       ]
     },
     "season": "Gene Friend Recreation Center Fall Schedule",
-    "scrapedAt": "2026-12-15T11:47:28.123Z"
+    "scrapedAt": "2026-12-21T22:19:59.907Z"
   },
   "Crocker-Amazon-Playground-236": {
     "dropins": {
@@ -2085,6 +2085,6 @@
       ]
     },
     "season": "Crocker Amazon Playground Summer Schedule",
-    "scrapedAt": "2026-12-15T11:47:32.044Z"
+    "scrapedAt": "2026-12-21T22:20:34.269Z"
   }
 }

@@ -108,7 +108,7 @@
           "overall": 4,
           "surface": 4.6,
           "crowded": 2.8,
-          "matches": 291,
+          "matches": 292,
           "src": "https://www.tennissf.com/court_detail/sf-buena-vista-park"
         }
       },
@@ -369,7 +369,7 @@
           "overall": 4,
           "surface": 4.3,
           "crowded": 2.3,
-          "matches": 780,
+          "matches": 782,
           "src": "https://www.tennissf.com/court_detail/sf-j-p-murphy-playground"
         }
       }
@@ -386,7 +386,7 @@
           "overall": 3.5,
           "surface": 3.3,
           "crowded": 3.3,
-          "matches": 163,
+          "matches": 164,
           "src": "https://www.tennissf.com/court_detail/sf-jackson-park"
         }
       },
@@ -1235,5 +1235,5 @@
       }
     }
   },
-  "fetchedAt": "2026-12-15T11:48:57.201Z"
+  "fetchedAt": "2026-12-21T22:21:58.532Z"
 }
