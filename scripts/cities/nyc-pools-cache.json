@@ -3330,6 +3330,7 @@
       "desc": "Intermediate pool · 72' x 39' x 9'",
       "season": "Year-round (recreation center members)",
       "seasonal": false,
+      "notice": "In observance of Christmas Day, all recreation centers will be closed on Friday, December 25, 2026. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 24, 2026 for Christmas Eve.",
       "programs": [
         "lap",
         "family",
@@ -6421,8 +6422,8 @@
   "season": {
     "open": false,
     "label": "Closed for the season — NYC outdoor pools run late June through Labor Day",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "source": "https://www.nycgovparks.org/facilities/outdoor-pools"
   },
-  "fetchedAt": "2026-12-21T17:52:10.773Z"
+  "fetchedAt": "2026-12-22T06:59:57.477Z"
 }
