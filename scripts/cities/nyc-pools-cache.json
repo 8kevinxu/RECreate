@@ -5023,7 +5023,7 @@
           {
             "kind": "family",
             "start": 795,
-            "end": 960
+            "end": 930
           }
         ]
       ]
@@ -5294,317 +5294,6 @@
             "label": "Constance Baker Motley: Swim Prep",
             "start": 900,
             "end": 960
-          }
-        ]
-      ]
-    },
-    {
-      "id": "nyc-pool-roy-wilkins-recreation-center-pool",
-      "name": "Roy Wilkins Recreation Center Pool",
-      "address": "177th Street and Baisley Boulevard",
-      "lat": 40.6873,
-      "lng": -73.7695,
-      "phone": "(718) 276-8686",
-      "indoor": true,
-      "accessible": true,
-      "desc": "Intermediate pool · 75' x 30' x 9'",
-      "season": "Year-round (recreation center members)",
-      "seasonal": false,
-      "notice": "Beginning on Tuesday, December 22, 2026 the gymnasium at Roy Wilkins Recreation Center will be temporarily closed for repairs to the gymnasium floor. The project is expected to take six weeks to complete. In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve. In observance of Christmas Day, all recreation centers will be closed on Friday, December 25, 2026. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 24, 2026 for Christmas Eve.",
-      "programs": [
-        "lap",
-        "family",
-        "other",
-        "senior",
-        "lessons",
-        "youth"
-      ],
-      "fees": {
-        "effective": "2026-01-01",
-        "source": "https://www.nycgovparks.org/programs/recreation-centers/membership",
-        "note": "Recreation center membership — indoor pools are members-only",
-        "groups": [
-          {
-            "id": "youth",
-            "label": "Ages 24 and under",
-            "dropIn": 0,
-            "passes": [
-              [
-                "Annual membership",
-                0
-              ]
-            ]
-          },
-          {
-            "id": "adult",
-            "label": "Adults (25–61)",
-            "dropIn": 0,
-            "passes": [
-              [
-                "Annual membership",
-                150
-              ],
-              [
-                "Six months",
-                75
-              ]
-            ]
-          },
-          {
-            "id": "senior",
-            "label": "Seniors 62+, veterans, people with disabilities",
-            "dropIn": 0,
-            "passes": [
-              [
-                "Annual membership",
-                25
-              ]
-            ]
-          }
-        ]
-      },
-      "scheduleUrls": [
-        {
-          "label": "Pool schedule",
-          "url": "https://www.nycgovparks.org/facilities/recreationcenters/Q448/schedule#Pool-schedule"
-        }
-      ],
-      "sessions": [
-        [
-          {
-            "kind": "lap",
-            "start": 480,
-            "end": 645
-          },
-          {
-            "kind": "family",
-            "start": 660,
-            "end": 840
-          },
-          {
-            "kind": "family",
-            "start": 840,
-            "end": 945
-          },
-          {
-            "kind": "lap",
-            "start": 960,
-            "end": 1050
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 420,
-            "end": 585
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class A Monday - PS 118Q",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class B Monday - PS 176",
-            "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class C Monday - Goldie Maple Academy 27Q333",
-            "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "family",
-            "start": 795,
-            "end": 870
-          },
-          {
-            "kind": "senior",
-            "start": 870,
-            "end": 930
-          },
-          {
-            "kind": "lessons",
-            "start": 945,
-            "end": 1005
-          },
-          {
-            "kind": "lap",
-            "start": 1020,
-            "end": 1290
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 420,
-            "end": 495
-          },
-          {
-            "kind": "senior",
-            "start": 510,
-            "end": 570
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class B Tuesday - PS 104",
-            "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class C Tuesday - Goldie Maple Academy 27Q333",
-            "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "other",
-            "label": "Synchronized Swimming",
-            "start": 795,
-            "end": 945
-          },
-          {
-            "kind": "lessons",
-            "start": 960,
-            "end": 1020
-          },
-          {
-            "kind": "lessons",
-            "start": 1020,
-            "end": 1110
-          },
-          {
-            "kind": "lap",
-            "start": 1125,
-            "end": 1290
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 420,
-            "end": 585
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class A Wednesday - PS 118Q",
-            "start": 600,
-            "end": 660
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class B Wednesday - PS 104",
-            "start": 660,
-            "end": 720
-          },
-          {
-            "kind": "other",
-            "label": "Swim For Life at Roy Wilkins Class C Wednesday - PS 354Q",
-            "start": 720,
-            "end": 780
-          },
-          {
-            "kind": "lessons",
-            "start": 795,
-            "end": 855
-          },
-          {
-            "kind": "senior",
-            "start": 870,
-            "end": 930
-          },
-          {
-            "kind": "lessons",
-            "start": 945,
-            "end": 1005
-          },
-          {
-            "kind": "family",
-            "start": 1020,
-            "end": 1110
-          },
-          {
-            "kind": "lap",
-            "start": 1125,
-            "end": 1290
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 420,
-            "end": 495
-          },
-          {
-            "kind": "lessons",
-            "start": 600,
-            "end": 645
-          },
-          {
-            "kind": "lessons",
-            "start": 660,
-            "end": 705
-          },
-          {
-            "kind": "lessons",
-            "start": 720,
-            "end": 765
-          },
-          {
-            "kind": "family",
-            "start": 795,
-            "end": 1005
-          }
-        ],
-        [],
-        [
-          {
-            "kind": "lap",
-            "start": 480,
-            "end": 540
-          },
-          {
-            "kind": "lessons",
-            "start": 540,
-            "end": 630
-          },
-          {
-            "kind": "lessons",
-            "start": 630,
-            "end": 690
-          },
-          {
-            "kind": "lessons",
-            "start": 690,
-            "end": 750
-          },
-          {
-            "kind": "lessons",
-            "start": 750,
-            "end": 780
-          },
-          {
-            "kind": "lessons",
-            "start": 780,
-            "end": 840
-          },
-          {
-            "kind": "family",
-            "start": 855,
-            "end": 945
-          },
-          {
-            "kind": "lessons",
-            "start": 960,
-            "end": 1020
-          },
-          {
-            "kind": "youth",
-            "start": 1020,
-            "end": 1170
           }
         ]
       ]
@@ -6159,6 +5848,317 @@
       ]
     },
     {
+      "id": "nyc-pool-roy-wilkins-recreation-center-pool",
+      "name": "Roy Wilkins Recreation Center Pool",
+      "address": "177th Street and Baisley Boulevard",
+      "lat": 40.6873,
+      "lng": -73.7695,
+      "phone": "(718) 276-8686",
+      "indoor": true,
+      "accessible": true,
+      "desc": "Intermediate pool · 75' x 30' x 9'",
+      "season": "Year-round (recreation center members)",
+      "seasonal": false,
+      "notice": "Beginning on Tuesday, December 22, 2026 the gymnasium at Roy Wilkins Recreation Center will be temporarily closed for repairs to the gymnasium floor. The project is expected to take six weeks to complete. In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve. In observance of Christmas Day, all recreation centers will be closed on Friday, December 25, 2026. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 24, 2026 for Christmas Eve.",
+      "programs": [
+        "lap",
+        "family",
+        "other",
+        "senior",
+        "lessons",
+        "youth"
+      ],
+      "fees": {
+        "effective": "2026-01-01",
+        "source": "https://www.nycgovparks.org/programs/recreation-centers/membership",
+        "note": "Recreation center membership — indoor pools are members-only",
+        "groups": [
+          {
+            "id": "youth",
+            "label": "Ages 24 and under",
+            "dropIn": 0,
+            "passes": [
+              [
+                "Annual membership",
+                0
+              ]
+            ]
+          },
+          {
+            "id": "adult",
+            "label": "Adults (25–61)",
+            "dropIn": 0,
+            "passes": [
+              [
+                "Annual membership",
+                150
+              ],
+              [
+                "Six months",
+                75
+              ]
+            ]
+          },
+          {
+            "id": "senior",
+            "label": "Seniors 62+, veterans, people with disabilities",
+            "dropIn": 0,
+            "passes": [
+              [
+                "Annual membership",
+                25
+              ]
+            ]
+          }
+        ]
+      },
+      "scheduleUrls": [
+        {
+          "label": "Pool schedule",
+          "url": "https://www.nycgovparks.org/facilities/recreationcenters/Q448/schedule#Pool-schedule"
+        }
+      ],
+      "sessions": [
+        [
+          {
+            "kind": "lap",
+            "start": 480,
+            "end": 645
+          },
+          {
+            "kind": "family",
+            "start": 660,
+            "end": 840
+          },
+          {
+            "kind": "family",
+            "start": 840,
+            "end": 945
+          },
+          {
+            "kind": "lap",
+            "start": 960,
+            "end": 1050
+          }
+        ],
+        [
+          {
+            "kind": "lap",
+            "start": 420,
+            "end": 585
+          },
+          {
+            "kind": "other",
+            "label": "Swim For Life at Roy Wilkins Class A Monday - PS 118Q",
+            "start": 600,
+            "end": 660
+          },
+          {
+            "kind": "other",
+            "label": "Swim For Life at Roy Wilkins Class B Monday - PS 176",
+            "start": 660,
+            "end": 720
+          },
+          {
+            "kind": "other",
+            "label": "Swim For Life at Roy Wilkins Class C Monday - Goldie Maple Academy 27Q333",
+            "start": 720,
+            "end": 780
+          },
+          {
+            "kind": "family",
+            "start": 795,
+            "end": 870
+          },
+          {
+            "kind": "senior",
+            "start": 870,
+            "end": 930
+          },
+          {
+            "kind": "lessons",
+            "start": 945,
+            "end": 1005
+          },
+          {
+            "kind": "lap",
+            "start": 1020,
+            "end": 1290
+          }
+        ],
+        [
+          {
+            "kind": "lap",
+            "start": 420,
+            "end": 495
+          },
+          {
+            "kind": "senior",
+            "start": 510,
+            "end": 570
+          },
+          {
+            "kind": "other",
+            "label": "Swim For Life at Roy Wilkins Class B Tuesday - PS 104",
+            "start": 660,
+            "end": 720
+          },
+          {
+            "kind": "other",
+            "label": "Swim For Life at Roy Wilkins Class C Tuesday - Goldie Maple Academy 27Q333",
+            "start": 720,
+            "end": 780
+          },
+          {
+            "kind": "other",
+            "label": "Synchronized Swimming",
+            "start": 795,
+            "end": 945
+          },
+          {
+            "kind": "lessons",
+            "start": 960,
+            "end": 1020
+          },
+          {
+            "kind": "lessons",
+            "start": 1020,
+            "end": 1110
+          },
+          {
+            "kind": "lap",
+            "start": 1125,
+            "end": 1290
+          }
+        ],
+        [
+          {
+            "kind": "lap",
+            "start": 420,
+            "end": 585
+          },
+          {
+            "kind": "other",
+            "label": "Swim For Life at Roy Wilkins Class A Wednesday - PS 118Q",
+            "start": 600,
+            "end": 660
+          },
+          {
+            "kind": "other",
+            "label": "Swim For Life at Roy Wilkins Class B Wednesday - PS 104",
+            "start": 660,
+            "end": 720
+          },
+          {
+            "kind": "other",
+            "label": "Swim For Life at Roy Wilkins Class C Wednesday - PS 354Q",
+            "start": 720,
+            "end": 780
+          },
+          {
+            "kind": "lessons",
+            "start": 795,
+            "end": 855
+          },
+          {
+            "kind": "senior",
+            "start": 870,
+            "end": 930
+          },
+          {
+            "kind": "lessons",
+            "start": 945,
+            "end": 1005
+          },
+          {
+            "kind": "family",
+            "start": 1020,
+            "end": 1110
+          },
+          {
+            "kind": "lap",
+            "start": 1125,
+            "end": 1290
+          }
+        ],
+        [
+          {
+            "kind": "lap",
+            "start": 420,
+            "end": 495
+          },
+          {
+            "kind": "lessons",
+            "start": 600,
+            "end": 645
+          },
+          {
+            "kind": "lessons",
+            "start": 660,
+            "end": 705
+          },
+          {
+            "kind": "lessons",
+            "start": 720,
+            "end": 765
+          },
+          {
+            "kind": "family",
+            "start": 795,
+            "end": 1005
+          }
+        ],
+        [],
+        [
+          {
+            "kind": "lap",
+            "start": 480,
+            "end": 540
+          },
+          {
+            "kind": "lessons",
+            "start": 540,
+            "end": 630
+          },
+          {
+            "kind": "lessons",
+            "start": 630,
+            "end": 690
+          },
+          {
+            "kind": "lessons",
+            "start": 690,
+            "end": 750
+          },
+          {
+            "kind": "lessons",
+            "start": 750,
+            "end": 780
+          },
+          {
+            "kind": "lessons",
+            "start": 780,
+            "end": 840
+          },
+          {
+            "kind": "family",
+            "start": 855,
+            "end": 945
+          },
+          {
+            "kind": "lessons",
+            "start": 960,
+            "end": 1020
+          },
+          {
+            "kind": "youth",
+            "start": 1020,
+            "end": 1170
+          }
+        ]
+      ]
+    },
+    {
       "id": "nyc-pool-shirley-chisholm-recreation-center-pool",
       "name": "Shirley Chisholm Recreation Center Pool",
       "address": "Farragut Pl between E 31st Street and E 32nd Street",
@@ -6425,5 +6425,5 @@
     "checked": "2026-12-22",
     "source": "https://www.nycgovparks.org/facilities/outdoor-pools"
   },
-  "fetchedAt": "2026-12-22T06:59:57.477Z"
+  "fetchedAt": "2026-12-22T17:57:04.674Z"
 }
