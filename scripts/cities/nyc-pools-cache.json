@@ -6402,8 +6402,8 @@
   "season": {
     "open": false,
     "label": "Closed for the season — NYC outdoor pools run late June through Labor Day",
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "source": "https://www.nycgovparks.org/facilities/outdoor-pools"
   },
-  "fetchedAt": "2026-12-24T17:59:31.363Z"
+  "fetchedAt": "2026-12-25T05:47:56.115Z"
 }
