@@ -564,7 +564,7 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 16,
+      "spots": 15,
       "unlimited": false,
       "regDeadline": "Registration ends on December 26th, 2026 at 11:30 AM",
       "start": "2026-12-26",
@@ -2081,7 +2081,7 @@
       "start": "2026-12-27",
       "end": "2026-12-29",
       "oneDay": false,
-      "desc": "Join NYC Parks and The Forest Park Trust for Forest Park Horticulture Helpers this spring to learn some basic gardening skills!!Date: 12/27/2026 Location: Forest Park (Queens) (opens in new tab) Myrtle Ave, Union Tpke, Park Lane S, Queens Phone: 7182354100 Description: Join NYC Parks and The Forest Park Trust for Forest Park Horticulture Helpers this spring to learn some basic gardening skills! Help us weed, water, cultivate or otherwise tend to various horticultural spaces in the park. Registration is required. All gloves and tools will be provided. ProgramsPrograms by TypeRecreation CentersUrban Park RangersTeen ProgramsSenior Programs and ResourcesComputer ClassesSwim ProgramsAfterschool ProgramsAccessible ProgramsShape Up NYCSummer ProgramsYouth Sports Programs & Clinics Was this information helpful? Thank you for your feedback. (Optional) Please tell us how we can make this page more helpful. If you need a response, please use the Contact the Commissioner form instead.",
+      "desc": "Join NYC Parks and The Forest Park Trust for Forest Park Horticulture Helpers this fall to learn some basic gardening skills! Help us weed, water, cultivate and otherwise tend to various horticultural spaces in the park.\n\nRegistration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle.",
       "lat": 40.709525,
       "lng": -73.836109,
       "url": "https://www.nycgovparks.org/reg/forest-highland/21026"
@@ -5188,7 +5188,7 @@
       "start": "2027-01-08",
       "end": "2027-01-08",
       "oneDay": true,
-      "desc": "Join NYC Parks and The Forest Park Trust for Forest Restoration Fridays this winter to engage in hands-on forest restoration.Date: 01/08/2027 Location: Forest Park (Queens) (opens in new tab) Myrtle Ave, Union Tpke, Park Lane S, Queens Phone: 7182354100 Description: Join NYC Parks and The Forest Park Trust for Forest Restoration Fridays this winter to engage in hands-on forest restoration work, including invasive species removal and trail restoration in our park. Registration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle. ProgramsPrograms by TypeRecreation CentersUrban Park RangersTeen ProgramsSenior Programs and ResourcesComputer ClassesSwim ProgramsAfterschool ProgramsAccessible ProgramsShape Up NYCSummer ProgramsYouth Sports Programs & Clinics Was this information helpful? Thank you for your feedback. (Optional) Please tell us how we can make this page more helpful. If you need a response, please use the Contact the Commissioner form instead.",
+      "desc": "Join NYC Parks and The Forest Park Trust for Forest Restoration Fridays to engage in hands-on forest restoration work, including invasive species removal and trail restoration in our park.\n\nRegistration is required. All tools will be provided, and no prior experience is needed. Just bring your enthusiasm. Please come dressed in sturdy, closed-toe shoes and bring your own water bottle.",
       "lat": 40.703765,
       "lng": -73.839665,
       "url": "https://www.nycgovparks.org/reg/forest-highland/21110"
@@ -5469,7 +5469,7 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 14,
+      "spots": 13,
       "unlimited": false,
       "regDeadline": "Registration ends on December 29th, 2026 at 06:00 PM",
       "start": "2026-12-29",
@@ -6422,7 +6422,7 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 92,
+      "spots": 91,
       "unlimited": false,
       "regDeadline": "Registration ends on December 26th, 2026 at 08:30 AM",
       "start": "2026-12-26",
@@ -6533,7 +6533,7 @@
       "cost": "Free",
       "ages": "18 yrs +",
       "minAge": 18,
-      "spots": 20,
+      "spots": 19,
       "unlimited": false,
       "regDeadline": "Registration ends on December 28th, 2026 at 05:30 PM",
       "start": "2026-12-28",
@@ -6734,5 +6734,5 @@
       "url": "https://nycparks.perfectmind.com/24936/Clients/BookMe4LandingPages/Class?widgetId=15f6af07-39c5-473e-b053-96653f77a406&embed=False&redirectedFromEmbededMode=False&classId=c4f995c0-ce19-43fb-96e3-4278b1c63d8c&occurrenceDate=20270104"
     }
   ],
-  "fetchedAt": "2026-12-25T06:32:30.590Z"
+  "fetchedAt": "2026-12-25T17:54:11.136Z"
 }
