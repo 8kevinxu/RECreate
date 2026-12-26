@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "id": "vol-a07Pi00003ys1mGIAQ",
-      "source": "sfrpd-volunteer",
-      "name": "Mount Davidson Volunteer Workparty",
-      "category": "philanthropy",
-      "tags": [
-        "nature"
-      ],
-      "location": "Mt. Davidson Park",
-      "when": "Sat · 9:30 AM - 12:00 PM",
-      "dropIn": false,
-      "cost": "Free",
-      "ages": "",
-      "minAge": 0,
-      "spots": 0,
-      "unlimited": false,
-      "start": "2026-12-26",
-      "end": "2027-05-22",
-      "activity": "Habitat Restoration",
-      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nExplore Mount Davidson Park. Join the Natural Resource Division enhancing the most diverse native scrub community in the City. This recurring monthly volunteer project is on the 4th Saturday of each month from 9:30-12noon. Mount Davidson is the highest peak in San Francisco offering spectacular views of San Francisco’s skyline, bay, and the surrounding coastal mountains. This park offers habitat for numerous resident and migratory birds, butterflies, and insects - awe inspiring all year. Please wear closed-toed shoes and dress in appropriate clothing for physical work. Everyone 14 years old and older is invited; anyone under 14 yo must be accompanied by a guardian. Tools and gloves will be provided. Please be punctual. \n\nMeet at the gate to the fire road on Dalewood Way",
-      "lat": 37.7383,
-      "lng": -122.45437,
-      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
-    },
-    {
       "id": "vol-a07Pi00003zJscrIAC",
       "source": "sfrpd-volunteer",
       "name": "GGP Conservatory Valley Volunteer Workparty",
@@ -570,6 +546,30 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     },
     {
+      "id": "vol-a07Pi00003ys1mGIAQ",
+      "source": "sfrpd-volunteer",
+      "name": "Mount Davidson Volunteer Workparty",
+      "category": "philanthropy",
+      "tags": [
+        "nature"
+      ],
+      "location": "Mt. Davidson Park",
+      "when": "Sat · 9:30 AM - 12:00 PM",
+      "dropIn": false,
+      "cost": "Free",
+      "ages": "",
+      "minAge": 0,
+      "spots": 15,
+      "unlimited": false,
+      "start": "2027-01-23",
+      "end": "2027-05-22",
+      "activity": "Habitat Restoration",
+      "desc": "Please RSVP by selecting 'Group Sign Up' even when you are not registering as a group.\n\nExplore Mount Davidson Park. Join the Natural Resource Division enhancing the most diverse native scrub community in the City. This recurring monthly volunteer project is on the 4th Saturday of each month from 9:30-12noon. Mount Davidson is the highest peak in San Francisco offering spectacular views of San Francisco’s skyline, bay, and the surrounding coastal mountains. This park offers habitat for numerous resident and migratory birds, butterflies, and insects - awe inspiring all year. Please wear closed-toed shoes and dress in appropriate clothing for physical work. Everyone 14 years old and older is invited; anyone under 14 yo must be accompanied by a guardian. Tools and gloves will be provided. Please be punctual. \n\nMeet at the gate to the fire road on Dalewood Way",
+      "lat": 37.7383,
+      "lng": -122.45437,
+      "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
+    },
+    {
       "id": "vol-a074U00001AcPxiQAF",
       "source": "sfrpd-volunteer",
       "name": "Alvord Lake Volunteer Project",
@@ -662,7 +662,7 @@
       "spots": 20,
       "unlimited": false,
       "start": "2027-01-28",
-      "end": "2027-05-27",
+      "end": "2027-06-24",
       "instructor": "Literacy for Environmental Justice",
       "activity": "Habitat Restoration",
       "desc": "Join the San Francisco Recreation and Parks Department, the Port of San Francisco and Literacy for Environmental Justice [LEJ] on the 4th Thursday of the month in the stewardship of Heron's Head Park. Heron's Head Park is home to over 100 species of birds and an off-the grid sustainable learning center. LEJ is a Bay View Hunter's Point environmental justice non-profit focusing on workforce development for local youth, providing free outdoor education for K-12 public schools, and land stewardship in their urban community Volunteer tasks include non-native invasive plant removal, horticultural maintenance, watering and planting (seasonally). No experience necessary.\n\nAll tools and materials provided.  Please wear close-toe shoes, long pants, long-sleeve shirts and bring a water bottle and sun hat. Minimum volunteer age of 6 years old. Children under 12 years old must be accompanied by an adult chaperone. \n\nIf you are a teacher interested in organizing a volunteer workparty for your school group, please submit your request by completing the Group Project Request Form: https://sfrpd.my.salesforce-sites.com/CaseIntakeForm. Alternatively, you may contact the RPD Volunteer Services Office by email at recparkvolunteer@sfgov.org.\n\nMeet at the entrance front porch of the EcoCenter",
@@ -746,5 +746,5 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     }
   ],
-  "fetchedAt": "2026-12-26T12:26:54.066Z"
+  "fetchedAt": "2026-12-26T21:24:18.526Z"
 }
