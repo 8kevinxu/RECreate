@@ -37,7 +37,7 @@
       "cost": "Free",
       "ages": "",
       "minAge": 0,
-      "spots": 8,
+      "spots": 7,
       "unlimited": false,
       "start": "2026-12-30",
       "end": "2026-12-30",
@@ -283,7 +283,7 @@
       "cost": "Free",
       "ages": "",
       "minAge": 0,
-      "spots": 25,
+      "spots": 24,
       "unlimited": false,
       "start": "2027-01-09",
       "end": "2027-06-12",
@@ -359,7 +359,7 @@
       "cost": "Free",
       "ages": "",
       "minAge": 0,
-      "spots": 8,
+      "spots": 7,
       "unlimited": false,
       "start": "2027-01-16",
       "end": "2027-06-19",
@@ -384,7 +384,7 @@
       "cost": "Free",
       "ages": "",
       "minAge": 0,
-      "spots": 26,
+      "spots": 25,
       "unlimited": false,
       "start": "2027-01-16",
       "end": "2027-06-19",
@@ -746,5 +746,5 @@
       "url": "https://sfrpd.my.salesforce-sites.com/SFRPDCalendar"
     }
   ],
-  "fetchedAt": "2026-12-27T12:41:26.929Z"
+  "fetchedAt": "2026-12-27T21:55:07.030Z"
 }
