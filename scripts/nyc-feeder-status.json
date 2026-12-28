@@ -1,7 +1,7 @@
 {
-  "lastRunAt": "2026-12-28T07:20:29.713Z",
-  "lastRunOk": true,
-  "lastRunStage": "done",
+  "lastRunAt": "2026-12-28T17:37:48.706Z",
+  "lastRunOk": false,
+  "lastRunStage": "git setup",
   "lastSuccessAt": "2026-12-28T07:20:29.713Z",
   "sourcesFailed": null
 }
