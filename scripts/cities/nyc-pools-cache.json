@@ -3680,12 +3680,12 @@
       "notice": "In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve.",
       "programs": [
         "lap",
+        "family",
+        "youth",
         "senior",
         "lessons",
-        "youth",
         "exercise",
-        "other",
-        "family"
+        "other"
       ],
       "fees": {
         "effective": "2026-01-01",
@@ -3738,7 +3738,33 @@
         }
       ],
       "sessions": [
-        [],
+        [
+          {
+            "kind": "lap",
+            "start": 495,
+            "end": 585
+          },
+          {
+            "kind": "family",
+            "start": 600,
+            "end": 675
+          },
+          {
+            "kind": "family",
+            "start": 690,
+            "end": 795
+          },
+          {
+            "kind": "youth",
+            "start": 810,
+            "end": 870
+          },
+          {
+            "kind": "lap",
+            "start": 885,
+            "end": 975
+          }
+        ],
         [
           {
             "kind": "lap",
@@ -6191,5 +6217,5 @@
     "checked": "2026-12-30",
     "source": "https://www.nycgovparks.org/facilities/outdoor-pools"
   },
-  "fetchedAt": "2026-12-30T05:43:30.442Z"
+  "fetchedAt": "2026-12-30T18:06:32.551Z"
 }
