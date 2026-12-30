@@ -3330,6 +3330,7 @@
       "desc": "Intermediate pool · 72' x 39' x 9'",
       "season": "Year-round (recreation center members)",
       "seasonal": false,
+      "notice": "In observance of New Year's Day, St. Mary's Recreation Center will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year's Eve.",
       "programs": [
         "senior",
         "lessons",
@@ -3905,6 +3906,11 @@
             "kind": "lap",
             "start": 420,
             "end": 495
+          },
+          {
+            "kind": "family",
+            "start": 525,
+            "end": 585
           },
           {
             "kind": "senior",
@@ -5160,6 +5166,11 @@
             "end": 840
           },
           {
+            "kind": "family",
+            "start": 840,
+            "end": 945
+          },
+          {
             "kind": "lap",
             "start": 960,
             "end": 1050
@@ -6177,8 +6188,8 @@
   "season": {
     "open": false,
     "label": "Closed for the season — NYC outdoor pools run late June through Labor Day",
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "source": "https://www.nycgovparks.org/facilities/outdoor-pools"
   },
-  "fetchedAt": "2026-12-29T18:24:10.864Z"
+  "fetchedAt": "2026-12-30T05:43:30.442Z"
 }
