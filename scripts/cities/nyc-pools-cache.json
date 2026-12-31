@@ -3319,6 +3319,80 @@
       ]
     },
     {
+      "id": "nyc-pool-brownsville-recreation-center-pool",
+      "name": "Brownsville Recreation Center Pool",
+      "address": "Linden and Mother Gaston Blvds. and Christopher Avenue",
+      "lat": 40.6563,
+      "lng": -73.9027,
+      "phone": "(718) 485-4633",
+      "indoor": true,
+      "accessible": false,
+      "desc": "Intermediate pool · 75' x 30' x 8'",
+      "season": "No pool sessions currently published",
+      "seasonal": false,
+      "notice": "In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve. Brownsville Recreation Center is open with limited access due to construction. The Golden Age side of the building is open, while the main side of the building is closed. There will be no access to the indoor pool and gymnasium at this time.",
+      "programs": [],
+      "fees": {
+        "effective": "2026-01-01",
+        "source": "https://www.nycgovparks.org/programs/recreation-centers/membership",
+        "note": "Recreation center membership — indoor pools are members-only",
+        "groups": [
+          {
+            "id": "youth",
+            "label": "Ages 24 and under",
+            "dropIn": 0,
+            "passes": [
+              [
+                "Annual membership",
+                0
+              ]
+            ]
+          },
+          {
+            "id": "adult",
+            "label": "Adults (25–61)",
+            "dropIn": 0,
+            "passes": [
+              [
+                "Annual membership",
+                150
+              ],
+              [
+                "Six months",
+                75
+              ]
+            ]
+          },
+          {
+            "id": "senior",
+            "label": "Seniors 62+, veterans, people with disabilities",
+            "dropIn": 0,
+            "passes": [
+              [
+                "Annual membership",
+                25
+              ]
+            ]
+          }
+        ]
+      },
+      "scheduleUrls": [
+        {
+          "label": "Pool schedule",
+          "url": "https://www.nycgovparks.org/facilities/recreationcenters/B270/schedule#Pool-schedule"
+        }
+      ],
+      "sessions": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
       "id": "nyc-pool-st-mary-s-recreation-center-pool",
       "name": "St. Mary's Recreation Center Pool",
       "address": "St. Ann's Avenue and E. 145th Street",
@@ -3515,80 +3589,6 @@
             "end": 930
           }
         ]
-      ]
-    },
-    {
-      "id": "nyc-pool-brownsville-recreation-center-pool",
-      "name": "Brownsville Recreation Center Pool",
-      "address": "Linden and Mother Gaston Blvds. and Christopher Avenue",
-      "lat": 40.6563,
-      "lng": -73.9027,
-      "phone": "(718) 485-4633",
-      "indoor": true,
-      "accessible": false,
-      "desc": "Intermediate pool · 75' x 30' x 8'",
-      "season": "No pool sessions currently published",
-      "seasonal": false,
-      "notice": "In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve. Brownsville Recreation Center is open with limited access due to construction. The Golden Age side of the building is open, while the main side of the building is closed. There will be no access to the indoor pool and gymnasium at this time.",
-      "programs": [],
-      "fees": {
-        "effective": "2026-01-01",
-        "source": "https://www.nycgovparks.org/programs/recreation-centers/membership",
-        "note": "Recreation center membership — indoor pools are members-only",
-        "groups": [
-          {
-            "id": "youth",
-            "label": "Ages 24 and under",
-            "dropIn": 0,
-            "passes": [
-              [
-                "Annual membership",
-                0
-              ]
-            ]
-          },
-          {
-            "id": "adult",
-            "label": "Adults (25–61)",
-            "dropIn": 0,
-            "passes": [
-              [
-                "Annual membership",
-                150
-              ],
-              [
-                "Six months",
-                75
-              ]
-            ]
-          },
-          {
-            "id": "senior",
-            "label": "Seniors 62+, veterans, people with disabilities",
-            "dropIn": 0,
-            "passes": [
-              [
-                "Annual membership",
-                25
-              ]
-            ]
-          }
-        ]
-      },
-      "scheduleUrls": [
-        {
-          "label": "Pool schedule",
-          "url": "https://www.nycgovparks.org/facilities/recreationcenters/B270/schedule#Pool-schedule"
-        }
-      ],
-      "sessions": [
-        [],
-        [],
-        [],
-        [],
-        [],
-        [],
-        []
       ]
     },
     {
@@ -4596,7 +4596,7 @@
       "desc": "Intermediate pool · 60' x 35' x 8'",
       "season": "Year-round (recreation center members)",
       "seasonal": false,
-      "notice": "In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve.",
+      "notice": "The elevator at this location is currently out of service. In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve.",
       "programs": [
         "lap",
         "lessons",
@@ -4919,7 +4919,7 @@
       "desc": "Intermediate pool · 54' x 50' x 12'",
       "season": "Year-round (recreation center members)",
       "seasonal": false,
-      "notice": "In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve.",
+      "notice": "The elevator at this location is currently out of service. In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve.",
       "programs": [
         "lap",
         "family",
@@ -5412,6 +5412,275 @@
       ]
     },
     {
+      "id": "nyc-pool-shirley-chisholm-recreation-center-pool",
+      "name": "Shirley Chisholm Recreation Center Pool",
+      "address": "Farragut Pl between E 31st Street and E 32nd Street",
+      "lat": 40.6381,
+      "lng": -73.9473,
+      "phone": "(718) 859-3937",
+      "indoor": true,
+      "accessible": true,
+      "desc": "Intermediate pool",
+      "season": "Year-round (recreation center members)",
+      "seasonal": false,
+      "notice": "In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve.",
+      "programs": [
+        "lap",
+        "family",
+        "other",
+        "lessons",
+        "exercise",
+        "youth"
+      ],
+      "fees": {
+        "effective": "2026-01-01",
+        "source": "https://www.nycgovparks.org/programs/recreation-centers/membership",
+        "note": "Recreation center membership — indoor pools are members-only",
+        "groups": [
+          {
+            "id": "youth",
+            "label": "Ages 24 and under",
+            "dropIn": 0,
+            "passes": [
+              [
+                "Annual membership",
+                0
+              ]
+            ]
+          },
+          {
+            "id": "adult",
+            "label": "Adults (25–61)",
+            "dropIn": 0,
+            "passes": [
+              [
+                "Annual membership",
+                150
+              ],
+              [
+                "Six months",
+                75
+              ]
+            ]
+          },
+          {
+            "id": "senior",
+            "label": "Seniors 62+, veterans, people with disabilities",
+            "dropIn": 0,
+            "passes": [
+              [
+                "Annual membership",
+                25
+              ]
+            ]
+          }
+        ]
+      },
+      "scheduleUrls": [
+        {
+          "label": "Pool schedule",
+          "url": "https://www.nycgovparks.org/facilities/recreationcenters/B250/schedule#Pool-schedule"
+        }
+      ],
+      "sessions": [
+        [
+          {
+            "kind": "lap",
+            "start": 480,
+            "end": 660
+          },
+          {
+            "kind": "family",
+            "start": 675,
+            "end": 840
+          },
+          {
+            "kind": "lap",
+            "start": 855,
+            "end": 945
+          },
+          {
+            "kind": "other",
+            "label": "Shirley Chisholm: Swim Prep",
+            "start": 900,
+            "end": 960
+          }
+        ],
+        [
+          {
+            "kind": "lap",
+            "start": 390,
+            "end": 585
+          },
+          {
+            "kind": "lessons",
+            "start": 600,
+            "end": 645
+          },
+          {
+            "kind": "lessons",
+            "start": 660,
+            "end": 705
+          },
+          {
+            "kind": "lessons",
+            "start": 720,
+            "end": 765
+          },
+          {
+            "kind": "family",
+            "start": 780,
+            "end": 885
+          }
+        ],
+        [
+          {
+            "kind": "lap",
+            "start": 390,
+            "end": 585
+          },
+          {
+            "kind": "lessons",
+            "start": 600,
+            "end": 645
+          },
+          {
+            "kind": "lessons",
+            "start": 660,
+            "end": 705
+          },
+          {
+            "kind": "lessons",
+            "start": 720,
+            "end": 765
+          },
+          {
+            "kind": "exercise",
+            "start": 780,
+            "end": 825
+          },
+          {
+            "kind": "other",
+            "label": "NYC Parks Lifeguard Qualifying Test",
+            "start": 840,
+            "end": 960
+          },
+          {
+            "kind": "lessons",
+            "start": 960,
+            "end": 1020
+          },
+          {
+            "kind": "lessons",
+            "start": 1020,
+            "end": 1110
+          },
+          {
+            "kind": "lap",
+            "start": 1125,
+            "end": 1290
+          }
+        ],
+        [
+          {
+            "kind": "lap",
+            "start": 390,
+            "end": 585
+          },
+          {
+            "kind": "lessons",
+            "start": 600,
+            "end": 645
+          },
+          {
+            "kind": "lessons",
+            "start": 660,
+            "end": 705
+          },
+          {
+            "kind": "lessons",
+            "start": 720,
+            "end": 765
+          },
+          {
+            "kind": "family",
+            "start": 780,
+            "end": 885
+          },
+          {
+            "kind": "lessons",
+            "start": 960,
+            "end": 1020
+          }
+        ],
+        [
+          {
+            "kind": "lap",
+            "start": 390,
+            "end": 585
+          },
+          {
+            "kind": "lessons",
+            "start": 600,
+            "end": 645
+          },
+          {
+            "kind": "lessons",
+            "start": 660,
+            "end": 705
+          },
+          {
+            "kind": "lessons",
+            "start": 720,
+            "end": 765
+          },
+          {
+            "kind": "exercise",
+            "start": 780,
+            "end": 825
+          },
+          {
+            "kind": "lessons",
+            "start": 960,
+            "end": 1020
+          }
+        ],
+        [],
+        [
+          {
+            "kind": "lap",
+            "start": 480,
+            "end": 585
+          },
+          {
+            "kind": "lessons",
+            "start": 600,
+            "end": 675
+          },
+          {
+            "kind": "lessons",
+            "start": 690,
+            "end": 720
+          },
+          {
+            "kind": "family",
+            "start": 720,
+            "end": 900
+          },
+          {
+            "kind": "lessons",
+            "start": 960,
+            "end": 1020
+          },
+          {
+            "kind": "youth",
+            "start": 1020,
+            "end": 1170
+          }
+        ]
+      ]
+    },
+    {
       "id": "nyc-pool-flushing-meadows-aquatics-center",
       "name": "Flushing Meadows Aquatics Center",
       "address": "Avery Avenue and 131 Street",
@@ -5810,6 +6079,11 @@
           },
           {
             "kind": "lessons",
+            "start": 780,
+            "end": 840
+          },
+          {
+            "kind": "lessons",
             "start": 960,
             "end": 1020
           },
@@ -5940,282 +6214,13 @@
           }
         ]
       ]
-    },
-    {
-      "id": "nyc-pool-shirley-chisholm-recreation-center-pool",
-      "name": "Shirley Chisholm Recreation Center Pool",
-      "address": "Farragut Pl between E 31st Street and E 32nd Street",
-      "lat": 40.6381,
-      "lng": -73.9473,
-      "phone": "(718) 859-3937",
-      "indoor": true,
-      "accessible": true,
-      "desc": "Intermediate pool",
-      "season": "Year-round (recreation center members)",
-      "seasonal": false,
-      "notice": "In observance of New Year’s Day, all recreation centers will be closed on Friday, January 1, 2027. Recreation Centers will open at their regularly scheduled hours and close at 5:00 p.m., on Thursday, December 31, 2026 for New Year’s Eve.",
-      "programs": [
-        "lap",
-        "family",
-        "other",
-        "lessons",
-        "exercise",
-        "youth"
-      ],
-      "fees": {
-        "effective": "2026-01-01",
-        "source": "https://www.nycgovparks.org/programs/recreation-centers/membership",
-        "note": "Recreation center membership — indoor pools are members-only",
-        "groups": [
-          {
-            "id": "youth",
-            "label": "Ages 24 and under",
-            "dropIn": 0,
-            "passes": [
-              [
-                "Annual membership",
-                0
-              ]
-            ]
-          },
-          {
-            "id": "adult",
-            "label": "Adults (25–61)",
-            "dropIn": 0,
-            "passes": [
-              [
-                "Annual membership",
-                150
-              ],
-              [
-                "Six months",
-                75
-              ]
-            ]
-          },
-          {
-            "id": "senior",
-            "label": "Seniors 62+, veterans, people with disabilities",
-            "dropIn": 0,
-            "passes": [
-              [
-                "Annual membership",
-                25
-              ]
-            ]
-          }
-        ]
-      },
-      "scheduleUrls": [
-        {
-          "label": "Pool schedule",
-          "url": "https://www.nycgovparks.org/facilities/recreationcenters/B250/schedule#Pool-schedule"
-        }
-      ],
-      "sessions": [
-        [
-          {
-            "kind": "lap",
-            "start": 480,
-            "end": 660
-          },
-          {
-            "kind": "family",
-            "start": 675,
-            "end": 840
-          },
-          {
-            "kind": "lap",
-            "start": 855,
-            "end": 945
-          },
-          {
-            "kind": "other",
-            "label": "Shirley Chisholm: Swim Prep",
-            "start": 900,
-            "end": 960
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 390,
-            "end": 585
-          },
-          {
-            "kind": "lessons",
-            "start": 600,
-            "end": 645
-          },
-          {
-            "kind": "lessons",
-            "start": 660,
-            "end": 705
-          },
-          {
-            "kind": "lessons",
-            "start": 720,
-            "end": 765
-          },
-          {
-            "kind": "family",
-            "start": 780,
-            "end": 885
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 390,
-            "end": 585
-          },
-          {
-            "kind": "lessons",
-            "start": 600,
-            "end": 645
-          },
-          {
-            "kind": "lessons",
-            "start": 660,
-            "end": 705
-          },
-          {
-            "kind": "lessons",
-            "start": 720,
-            "end": 765
-          },
-          {
-            "kind": "exercise",
-            "start": 780,
-            "end": 825
-          },
-          {
-            "kind": "other",
-            "label": "NYC Parks Lifeguard Qualifying Test",
-            "start": 840,
-            "end": 960
-          },
-          {
-            "kind": "lessons",
-            "start": 960,
-            "end": 1020
-          },
-          {
-            "kind": "lessons",
-            "start": 1020,
-            "end": 1110
-          },
-          {
-            "kind": "lap",
-            "start": 1125,
-            "end": 1290
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 390,
-            "end": 585
-          },
-          {
-            "kind": "lessons",
-            "start": 600,
-            "end": 645
-          },
-          {
-            "kind": "lessons",
-            "start": 660,
-            "end": 705
-          },
-          {
-            "kind": "lessons",
-            "start": 720,
-            "end": 765
-          },
-          {
-            "kind": "family",
-            "start": 780,
-            "end": 885
-          },
-          {
-            "kind": "lessons",
-            "start": 960,
-            "end": 1020
-          }
-        ],
-        [
-          {
-            "kind": "lap",
-            "start": 390,
-            "end": 585
-          },
-          {
-            "kind": "lessons",
-            "start": 600,
-            "end": 645
-          },
-          {
-            "kind": "lessons",
-            "start": 660,
-            "end": 705
-          },
-          {
-            "kind": "lessons",
-            "start": 720,
-            "end": 765
-          },
-          {
-            "kind": "exercise",
-            "start": 780,
-            "end": 825
-          },
-          {
-            "kind": "lessons",
-            "start": 960,
-            "end": 1020
-          }
-        ],
-        [],
-        [
-          {
-            "kind": "lap",
-            "start": 480,
-            "end": 585
-          },
-          {
-            "kind": "lessons",
-            "start": 600,
-            "end": 675
-          },
-          {
-            "kind": "lessons",
-            "start": 690,
-            "end": 720
-          },
-          {
-            "kind": "family",
-            "start": 720,
-            "end": 900
-          },
-          {
-            "kind": "lessons",
-            "start": 960,
-            "end": 1020
-          },
-          {
-            "kind": "youth",
-            "start": 1020,
-            "end": 1170
-          }
-        ]
-      ]
     }
   ],
   "season": {
     "open": false,
     "label": "Closed for the season — NYC outdoor pools run late June through Labor Day",
-    "checked": "2026-12-30",
+    "checked": "2026-12-31",
     "source": "https://www.nycgovparks.org/facilities/outdoor-pools"
   },
-  "fetchedAt": "2026-12-30T18:06:32.551Z"
+  "fetchedAt": "2026-12-31T05:28:33.187Z"
 }
